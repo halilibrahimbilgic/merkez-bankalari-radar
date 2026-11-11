@@ -20,6 +20,8 @@ export interface EmailContent {
   action?: { label: string; url: string };
   /** Eylemden sonra gelen küçük notlar (ör. "bu isteği siz yapmadıysanız"). */
   notes?: string[];
+  /** Notlardan sonra gelen küçük bağlantılar (ör. bildirim ayarları, çıkış). */
+  links?: { label: string; url: string }[];
 }
 
 /**
@@ -39,6 +41,7 @@ export function renderEmail(c: EmailContent): { subject: string; text: string; h
     ...c.paragraphs,
     ...(c.action ? [`${c.action.label}:\n${c.action.url}`] : []),
     ...(c.notes ?? []),
+    ...(c.links ?? []).map((l) => `${l.label}:\n${l.url}`),
     `--\n${footer}`,
   ].join("\n\n");
 
@@ -62,6 +65,13 @@ ${p(t("Düğme çalışmazsa bu adresi tarayıcınıza yapıştırın:", "If the
     : ""
 }
 ${(c.notes ?? []).map((s) => p(s, small)).join("\n")}
+${
+  c.links?.length
+    ? `<p style="margin:0 0 16px;${small}">${c.links
+        .map((l) => `<a href="${escapeHtml(l.url)}" style="color:#1d4ed8;">${escapeHtml(l.label)}</a>`)
+        .join(" · ")}</p>`
+    : ""
+}
 <hr style="border:0;border-top:1px solid #e5e7eb;margin:24px 0 16px;">
 ${p(footer, small)}
 </td></tr></table>

@@ -1168,7 +1168,17 @@ Her kod adımının başında ajan şunları okumalı: bu belgenin ilgili bölü
 
 ### Faz 4 — Bildirim
 
-**Adım 9 · "Zamanı geldi" mantığı ve karar şablonları** ✅
+**Adım 9 · "Zamanı geldi" mantığı ve karar şablonları** ✅ — *yapıldı (12 Kasım 2026)*
+- `src/lib/notify/due.ts` (`dueNotifications`), `src/lib/notify/emails.ts`
+  (`reminderEmail`, `resultEmail`), `tests/notify-due.test.ts`. Ortak iskelete
+  (`renderEmail`) küçük bağlantılar için `links` alanı eklendi.
+- Tasarımdan ayrılan yerler: çıkış adresi şablona parametre gelir (belirteç
+  Adım 11'de); hatırlatmada "şu anki faiz" satırı yok (Telegram'da var —
+  ikinci bir veri dosyası gerektirirdi, karar sayfası zaten gösteriyor);
+  Fed'de önceki oran da aralık olarak yazılır ("%3,50–3,75").
+- Gerçek `meetings.json` ile dört ayrı "şimdi" denendi: hatırlatmalar
+  Telegram'ın `--dry-run` çıktısıyla birebir aynı; sonuçta tek fark beklenen
+  tazelik sınırı (e-posta 24 saat, kanal 4 gün).
 - `due.ts`, hatırlatma ve sonuç şablonları (iki dil), `notify-due.test.ts`.
   Veritabanı ve gönderim yok.
 - **Bitti:** §11.2'deki `notify-due` vakaları yeşil; şablon testleri yeşil;
