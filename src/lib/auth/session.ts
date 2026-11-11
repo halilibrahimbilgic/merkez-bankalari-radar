@@ -1,6 +1,7 @@
 import "server-only";
 import { headers } from "next/headers";
 import { notFound, redirect } from "next/navigation";
+import { accountsEnabled } from "../db";
 import { localePath, type Lang } from "../i18n";
 import { getAuth } from "./auth";
 
@@ -16,9 +17,14 @@ export interface SessionUser {
  * sayfalarında çağrılmalı, ortak düzende (layout) asla: site ISR'dan çıkardı.
  */
 export async function getUser(): Promise<SessionUser | null> {
+  // headers() önce: derleme sırasındaki ön üretim burada durur ve sayfa
+  // dinamik işaretlenir. Kimlik örneği ondan sonra kurulur — e-posta sürücüsü
+  // gibi çalışma zamanı ayarları derlemede aranmaz (MAIL_DRIVER tanımsız bir
+  // derleme, ör. CI, /hesap yüzünden kırılıyordu).
+  const requestHeaders = await headers();
   const auth = getAuth();
   if (!auth) return null;
-  const session = await auth.api.getSession({ headers: await headers() });
+  const session = await auth.api.getSession({ headers: requestHeaders });
   return session ? { id: session.user.id, email: session.user.email } : null;
 }
 
@@ -28,7 +34,7 @@ export async function getUser(): Promise<SessionUser | null> {
  * (proxy bilinçli olarak dardır; bkz. src/proxy.ts).
  */
 export async function requireUser(lang: Lang): Promise<SessionUser> {
-  if (!getAuth()) notFound();
+  if (!accountsEnabled()) notFound();
   const user = await getUser();
   if (!user) redirect(localePath(lang, "/giris"));
   return user;

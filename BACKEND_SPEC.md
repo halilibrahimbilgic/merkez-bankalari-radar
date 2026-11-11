@@ -1149,7 +1149,16 @@ Her kod adımının başında ajan şunları okumalı: bu belgenin ilgili bölü
 
 ### Faz 3 — Banka takibi
 
-**Adım 8 · Takip ve ayarlar** ✅
+**Adım 8 · Takip ve ayarlar** ✅ — *yapıldı (11 Kasım 2026)*
+- Uygulamada tasarımdan ayrılan yerler: iki uç (`PUT …/follows`,
+  `PATCH …/settings`) ve iki form yerine **tek** uç ve tek form —
+  `PUT /api/account/preferences` tercihlerin tamamını (bankalar, iki anahtar,
+  e-posta dili) alır; mantık `src/lib/account/preferences.ts`. `GET
+  /api/account` yazılmadı: sayfa tercihi sunucuda doğrudan okur, uçun
+  tüketicisi yoktu (veri indirme Adım 13'te). `006` göçü üç tabloyu birden
+  kurar (`email_deliveries` Adım 10'da kullanılacak).
+- Bu adımda bulunan hata: `MAIL_DRIVER` tanımsız derlemede (CI) `/hesap` ön
+  üretimi derlemeyi kırıyordu; `getUser()` artık önce `headers()` çağırır.
 - `006_follows_notifications.sql`; `follows.ts`, `settings.ts`; `GET
   /api/account`, `PUT …/follows`, `PATCH …/settings`; `FollowsForm`,
   `SettingsForm`; `tests/db/follows.test.ts`.
