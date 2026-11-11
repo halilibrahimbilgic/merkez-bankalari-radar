@@ -1086,11 +1086,19 @@ Her kod adımının başında ajan şunları okumalı: bu belgenin ilgili bölü
 
 ### Faz 2 — Kimlik
 
-**Adım 2 · Better Auth çekirdeği ve Mailer iskeleti** ✅
+**Adım 2 · Better Auth çekirdeği ve Mailer iskeleti** ✅ — *yapıldı (11 Kasım 2026)*
 - `better-auth` (sürüm sabit), `005_auth.sql`, `auth.ts`, `session.ts`,
   `/api/auth/[...all]`, `Mailer` arayüzü + `console` ve `memory` sürücüleri,
   doğrulama ve sıfırlama şablonları (iki dilde) + `mail-templates.test.ts`.
   Arayüz yok.
+- Uygulamada tasarımdan ayrılan yerler: yapılandırma `auth/config.ts`'te
+  (bağımlılıkları parametre alır, testler aynısını kurar), tekil örnek
+  `auth/auth.ts`'te; `session.ts` ilk tüketicisiyle birlikte Adım 5'e kaldı;
+  curl ölçütü `tests/db/auth.test.ts` olarak otomatikleşti. Kitaplıkta
+  doğrulananlar (1.7.20): uç nokta adları §4.1'deki gibi; kayıtlı adresle
+  kayıt aynı yanıtı veriyor; 429 yanıtı `Retry-After` değil `X-Retry-After`
+  taşıyor; e-postanın dili bağlantıdaki `callbackURL`'den okunuyor
+  (`user_settings` gelene kadar tek kaynak).
 - **Bitti:** yerelde `curl` ile kayıt → terminalde doğrulama bağlantısı →
   bağlantı açılınca `emailVerified = true` → `curl` ile giriş çerez döndürüyor;
   doğrulanmamış hesap giriş yapamıyor; 6. hatalı giriş denemesi 429.
