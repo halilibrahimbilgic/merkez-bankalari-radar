@@ -1103,9 +1103,15 @@ Her kod adımının başında ajan şunları okumalı: bu belgenin ilgili bölü
   bağlantı açılınca `emailVerified = true` → `curl` ile giriş çerez döndürüyor;
   doğrulanmamış hesap giriş yapamıyor; 6. hatalı giriş denemesi 429.
 
-**Adım 3 · Kayıt ve giriş sayfaları** ✅
+**Adım 3 · Kayıt ve giriş sayfaları** ✅ — *yapıldı (11 Kasım 2026)*
 - `/kayit`, `/giris` (iki dil), `AuthForm`, `client.ts`; form hataları
   erişilebilir (`aria-describedby`, `role="alert"`); `robots.ts`; a11y listesi.
+- Uygulamada tasarımdan ayrılan yerler: `client.ts` yok — form kimlik uçlarına
+  düz `fetch` ile gider (kitaplığın istemcisi iki çağrı için fazladan paket
+  yüküydü); `robots.ts` değişmedi — sayfalar `/bu-hafta` gibi yalnızca
+  `noindex` (robots'ta kapatılan sayfa taranamadığı için `noindex`'i de
+  görülmez); a11y betiği artık 200 dönmeyen sayfada hata verir. Giriş sonrası
+  `/hesap`'a gidilir; o sayfa Adım 5'e kadar 404'tür.
 - **Bitti:** tarayıcıda kayıt → doğrulama → giriş akışı iki dilde çalışıyor;
   `npm run a11y` yeşil; `route-parity` yeşil; JS kapalıyken form anlamlı bir
   mesaj gösteriyor.

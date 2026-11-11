@@ -43,6 +43,11 @@ export function getPool(): Pool | null {
  */
 let accountsPool: Pool | null | undefined;
 
+/** Hesap özelliği açık mı — sayfalar kapalıyken 404 verir (bağlantı açmadan sorar). */
+export function accountsEnabled(): boolean {
+  return Boolean(process.env.ACCOUNTS_DATABASE_URL);
+}
+
 export function getAccountsPool(): Pool | null {
   if (accountsPool !== undefined) return accountsPool;
 

@@ -43,8 +43,14 @@ jobs:
       # Erişilebilirlik: siteyi derleyip gerçek tarayıcıda axe ile tara
       # (390 ve 1280 px; ciddi/kritik ihlal varsa kırmızı). Bkz. scripts/a11y-check.ts.
       - run: npx playwright install --with-deps chromium
+      # Hesap sayfaları (/giris, /kayit) yalnızca hesap veritabanı tanımlıyken
+      # derlenir; denetim onları da tarasın diye servis kabı gösterilir.
       - run: npx next build
+        env:
+          ACCOUNTS_DATABASE_URL: postgres://postgres:postgres@localhost:5432/postgres
       - name: Erişilebilirlik denetimi
+        env:
+          ACCOUNTS_DATABASE_URL: postgres://postgres:postgres@localhost:5432/postgres
         run: |
           npx next start -p 3000 &
           for i in $(seq 1 60); do curl -sf -o /dev/null http://localhost:3000/rss.xml && break; sleep 1; done

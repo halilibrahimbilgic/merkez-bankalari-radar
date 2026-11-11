@@ -29,7 +29,9 @@ async function firstDecisionPath(): Promise<string> {
 }
 
 async function main() {
-  const paths = ["/", "/takvim", "/faiz-olasiligi", await firstDecisionPath()];
+  // /giris ve /kayit yalnızca hesap özelliği açık derlendiyse vardır
+  // (ACCOUNTS_DATABASE_URL; CI'da ci.yml tanımlar).
+  const paths = ["/", "/takvim", "/faiz-olasiligi", await firstDecisionPath(), "/giris", "/kayit"];
   const browser = await chromium.launch();
   let blocking = 0;
 
@@ -37,7 +39,9 @@ async function main() {
     const context = await browser.newContext({ viewport: { width: vp.width, height: vp.height } });
     for (const path of paths) {
       const page = await context.newPage();
-      await page.goto(`${BASE}${path}`, { waitUntil: "networkidle" });
+      const response = await page.goto(`${BASE}${path}`, { waitUntil: "networkidle" });
+      // 404 sayfası da ihlalsizdir: sayfa yoksa denetim sessizce geçmesin.
+      if (!response?.ok()) throw new Error(`${path} → HTTP ${response?.status()}`);
       const { violations } = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]).analyze();
       const bad = violations.filter((v) => BLOCKING.has(v.impact ?? ""));
       console.log(`${bad.length === 0 ? "✓" : "✗"}  ${vp.name.padEnd(7)} ${path}  (${violations.length} ihlal, ${bad.length} ciddi/kritik)`);
