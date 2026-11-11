@@ -15,7 +15,7 @@ export function MobileMenu({
   label,
   navLabel,
 }: {
-  items: { href: string; label: string }[];
+  items: { href: string; label: string; prefetch?: boolean }[];
   label: string;
   navLabel: string;
 }) {
@@ -55,6 +55,7 @@ export function MobileMenu({
           <Link
             key={item.href}
             href={item.href}
+            prefetch={item.prefetch}
             onClick={close}
             aria-current={item.href === pathname ? "page" : undefined}
             className="inline-flex min-h-11 items-center text-sm text-muted hover:text-accent aria-[current=page]:font-medium aria-[current=page]:text-foreground"

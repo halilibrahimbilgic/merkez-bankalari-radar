@@ -1116,15 +1116,23 @@ Her kod adımının başında ajan şunları okumalı: bu belgenin ilgili bölü
   `npm run a11y` yeşil; `route-parity` yeşil; JS kapalıyken form anlamlı bir
   mesaj gösteriyor.
 
-**Adım 4 · Şifre sıfırlama sayfaları** ✅
-- `/sifre-sifirla`, `/sifre-yenile`.
+**Adım 4 · Şifre sıfırlama sayfaları** ✅ — *yapıldı (11 Kasım 2026)*
+- `/sifre-sifirla`, `/sifre-yenile`. Dört kimlik sayfası tek görünümde
+  (`AuthPages.tsx`), formların hepsi `AuthForm`'un bir kipi.
 - **Bitti:** kayıtlı ve kayıtsız adres için ekran ve yanıt süresi ayırt
   edilemiyor; belirteç ikinci kullanımda reddediliyor; sıfırlamadan sonra eski
   oturum çerezi geçersiz.
 
-**Adım 5 · Hesap sayfası iskeleti, çıkış, menü bağlantısı** ✅
+**Adım 5 · Hesap sayfası iskeleti, çıkış, menü bağlantısı** ✅ — *yapıldı (11 Kasım 2026)*
 - `/hesap` (e-posta, şifre değiştir, çıkış), `requireUser()`, `http.ts` +
   testi, `SiteShell`'e sabit "Hesap" bağlantısı.
+- Uygulamada tasarımdan ayrılan yerler: `http.ts` ilk tüketicisiyle (kendi
+  API uçlarımız) Adım 8'e kaldı. "Hesap" masaüstünde metin değil **simge**
+  (dil ve tema düğmelerinin yanında), telefonda menü listesinin son öğesi:
+  onuncu metin bağlantısı Türkçe menüyü 1024 px'te ikinci satıra düşürüyordu.
+  Simgeye yer açmak için özellik açıkken masaüstü bağlantı araları 16'dan
+  12 px'e indi (ölçüldü: Türkçede 5 px boşluk, eskisiyle aynı). Bağlantıda
+  ön yükleme kapalı (`prefetch={false}`): sayfa dinamik.
 - **Bitti:** oturumsuz `/hesap` → `/giris`'e yönleniyor; `next build`
   çıktısında ana sayfa, `/takvim` ve `/karar/[id]` hâlâ statik/ISR (dinamiğe
   düşen tek yeni sayfa `/hesap`); 390 px'te menü taşmıyor.

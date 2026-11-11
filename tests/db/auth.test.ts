@@ -195,6 +195,31 @@ test("başka kaynaktan gelen çerezli istek reddedilir (CSRF)", { skip: NO_DB },
   assert.equal(res.status, 403);
 });
 
+test("şifre değiştirme: mevcut şifre şart, diğer oturumlar kapanır", { skip: NO_DB }, async () => {
+  const here = cookieOf(await signIn(NEW_PASSWORD));
+  const elsewhere = cookieOf(await signIn(NEW_PASSWORD));
+  const change = (currentPassword: string) =>
+    call(auth, "/change-password", {
+      cookie: here,
+      body: { currentPassword, newPassword: "degismis-uzun-bir-sifre", revokeOtherSessions: true },
+    });
+
+  const wrong = await change("yanlis-sifre-123");
+  assert.equal(wrong.status, 400);
+  // Form bu kodu "mevcut şifre hatalı" diye gösterir (form-errors.ts).
+  assert.equal((await wrong.json()).code, "INVALID_PASSWORD");
+
+  assert.equal((await change(NEW_PASSWORD)).status, 200);
+  const other = await call(auth, "/get-session", { cookie: elsewhere });
+  assert.equal(await other.json(), null, "başka cihazdaki oturum kapanmalı");
+
+  // Oturumsuz istek şifre değiştiremez.
+  const anon = await call(auth, "/change-password", {
+    body: { currentPassword: "degismis-uzun-bir-sifre", newPassword: "bir-baska-uzun-sifre" },
+  });
+  assert.equal(anon.status, 401);
+});
+
 test("istek sınırı: dakikada beşten fazla giriş denemesi 429", { skip: NO_DB }, async () => {
   const limited = createAuth({
     pool: db.pool,

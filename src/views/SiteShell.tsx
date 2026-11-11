@@ -9,6 +9,7 @@ import { ThemeToggle } from "@/components/ThemeToggle";
 import { rssHref } from "@/lib/calendar-links";
 import { L, languageAlternates, localePath, type Lang } from "@/lib/i18n";
 import { SITE_URL, TELEGRAM_URL } from "@/lib/site";
+import { accountsEnabled } from "@/lib/db";
 import { THEME_KEY } from "@/lib/theme";
 import "../app/globals.css";
 
@@ -78,6 +79,14 @@ export function SiteShell({ lang, children }: { lang: Lang; children: React.Reac
     { href: p("/skor"), label: t("Şahin/Güvercin", "Hawk/Dove") },
     { href: p("/rehber"), label: t("Rehber", "Guide") },
   ];
+  // Hesap bağlantısı sabittir, oturuma göre değişmez: değişseydi bu düzen çerez
+  // okur ve sitenin tamamı ISR'dan çıkardı. Oturum yoksa /hesap girişe yönlendirir.
+  // Ön yükleme kapalı: sayfa dinamik, her ziyaretçide boşuna fonksiyon çalışırdı.
+  // Masaüstünde simgedir, telefonda menü listesinin son öğesi. Türkçe menüde
+  // 1024 px'te yalnızca 5 px boşluk vardı; simgenin 40 px'i bağlantı araları
+  // 16'dan 12 px'e, grup boşluğu 8'den 0'a indirilerek açıldı (ölçüldü: yine
+  // 5 px kalıyor). Özellik kapalıyken aralıklar eskisi gibidir.
+  const account = accountsEnabled() ? { href: p("/hesap"), label: t("Hesap", "Account"), prefetch: false } : null;
 
   return (
     <html
@@ -132,15 +141,33 @@ export function SiteShell({ lang, children }: { lang: Lang; children: React.Reac
               </span>
             </Link>
 
-            <div className="order-2 ml-auto flex items-center gap-1 sm:order-3 sm:ml-2">
+            <div className={`order-2 ml-auto flex items-center gap-1 sm:order-3 sm:ml-2 ${account ? "lg:ml-0" : ""}`}>
               <LangSwitch lang={lang} />
               <ThemeToggle lang={lang} />
-              <MobileMenu items={nav} label={t("Menü", "Menu")} navLabel={t("Ana gezinme", "Main navigation")} />
+              {account && (
+                <Link
+                  href={account.href}
+                  prefetch={false}
+                  aria-label={account.label}
+                  title={account.label}
+                  className="hidden h-9 w-9 shrink-0 items-center justify-center rounded-lg text-muted hover:bg-surface-sunken hover:text-accent sm:inline-flex"
+                >
+                  <svg aria-hidden width={18} height={18} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round">
+                    <circle cx="12" cy="8" r="4" />
+                    <path d="M4 20c0-3.3 3.6-6 8-6s8 2.7 8 6" />
+                  </svg>
+                </Link>
+              )}
+              <MobileMenu
+                items={account ? [...nav, account] : nav}
+                label={t("Menü", "Menu")}
+                navLabel={t("Ana gezinme", "Main navigation")}
+              />
             </div>
 
             <nav
               aria-label={t("Ana gezinme", "Main navigation")}
-              className="hidden gap-x-4 gap-y-1 text-sm text-muted sm:order-2 sm:ml-auto sm:flex sm:flex-wrap"
+              className={`hidden gap-x-4 gap-y-1 text-sm text-muted sm:order-2 sm:ml-auto sm:flex sm:flex-wrap ${account ? "lg:gap-x-3" : ""}`}
             >
               {nav.map((item) => (
                 <Link

@@ -9,6 +9,8 @@ test("kimlik hatası formdaki duruma çevrilir", () => {
   assert.equal(authErrorKind(403, "EMAIL_NOT_VERIFIED"), "unverified");
   assert.equal(authErrorKind(400, "PASSWORD_TOO_SHORT"), "password");
   assert.equal(authErrorKind(400, "INVALID_EMAIL"), "email");
+  assert.equal(authErrorKind(400, "INVALID_TOKEN"), "token");
+  assert.equal(authErrorKind(400, "INVALID_PASSWORD"), "credentials");
   assert.equal(authErrorKind(500), "generic");
 });
 
