@@ -1137,7 +1137,7 @@ Her kod adımının başında ajan şunları okumalı: bu belgenin ilgili bölü
   çıktısında ana sayfa, `/takvim` ve `/karar/[id]` hâlâ statik/ISR (dinamiğe
   düşen tek yeni sayfa `/hesap`); 390 px'te menü taşmıyor.
 
-**Adım 6 · Resend sürücüsü** ✅ (kod) + 👤 (gelen kutusu denemesi)
+**Adım 6 · Resend sürücüsü** ✅ (kod) + 👤 (gelen kutusu denemesi) — *kod yapıldı (11 Kasım 2026); gerçek anahtarla gönderim denenmedi*
 - `resend.ts` (`fetch`, idempotency başlığı, hata sınıflaması), sürücü seçimi.
 - **Bitti:** sahte `fetch` ile birim testi (başarı, 429, 5xx, 4xx); gerçek
   anahtarla kendi adresinize doğrulama e-postası ulaşıyor ve spam'de değil.
