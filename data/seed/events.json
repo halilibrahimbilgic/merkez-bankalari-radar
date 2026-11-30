@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T05:02:17.562Z",
+  "fetchedAt": "2026-11-30T16:29:27.389Z",
   "events": [
     {
       "id": "ecb-2026-11-30-nqp0fm",
@@ -34,13 +34,13 @@
       "url": "https://multimedia.europarl.europa.eu/en/webstreaming/committee-on-economic-and-monetary-affairs-ordinary-meeting_20261201-1430-COMMITTEE-ECON"
     },
     {
-      "id": "ecb-2026-12-01-rqux6o",
+      "id": "ecb-2026-12-01-5k2n0v",
       "bankCode": "ecb",
       "at": "2026-12-01T14:50:00.000Z",
       "timeTbd": false,
-      "kind": "speech",
+      "kind": "discussion",
       "speaker": "Piero Cipollone",
-      "title": "Remote remarks by Mr Cipollone at seminar on the digital euro organised by Università Roma Tre in Rome, Italy",
+      "title": "Virtual participation by Mr Cipollone in conversation with students on the digital euro organised by Università Roma Tre in Rome, Italy",
       "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
     },
     {
