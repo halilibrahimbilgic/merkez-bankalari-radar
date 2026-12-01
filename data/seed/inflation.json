@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T16:29:38.431Z",
+  "fetchedAt": "2026-12-01T23:23:58.467Z",
   "readings": [
     {
       "bankCode": "fed",
@@ -9,8 +9,9 @@
     },
     {
       "bankCode": "ecb",
-      "period": "2026-10",
-      "yoy": 4,
+      "period": "2026-11",
+      "yoy": 3.7,
+      "flash": true,
       "sourceUrl": "https://data.ecb.europa.eu/data/datasets/HICP"
     },
     {

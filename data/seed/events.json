@@ -1,28 +1,6 @@
 {
-  "fetchedAt": "2026-11-30T16:29:27.389Z",
+  "fetchedAt": "2026-12-01T23:23:48.094Z",
   "events": [
-    {
-      "id": "ecb-2026-11-30-nqp0fm",
-      "bankCode": "ecb",
-      "at": "2026-11-30T14:30:00.000Z",
-      "timeTbd": false,
-      "kind": "testimony",
-      "speaker": "Christine Lagarde",
-      "role": "President",
-      "title": "Introductory statement by Ms Lagarde at ECON Hearing before the Committee on Economic and Monetary Affairs (ECON) of the European Parliament in Brussels, Belgium",
-      "url": "https://multimedia.europarl.europa.eu/en/webstreaming/committee-on-economic-and-monetary-affairs-ordinary-meeting_20261130-1430-COMMITTEE-ECON"
-    },
-    {
-      "id": "ecb-2026-11-30-15fkh9u",
-      "bankCode": "ecb",
-      "at": "2026-11-30T16:30:00.000Z",
-      "timeTbd": false,
-      "kind": "testimony",
-      "speaker": "Christine Lagarde",
-      "role": "President",
-      "title": "Introductory statement by Ms Lagarde in her capacity as ESRB Chair at Hearing before the Committee on Economic and Monetary Affairs (ECON) in Brussels, Belgium",
-      "url": "https://multimedia.europarl.europa.eu/en/webstreaming/committee-on-economic-and-monetary-affairs-ordinary-meeting_20261130-1430-COMMITTEE-ECON"
-    },
     {
       "id": "ecb-2026-12-01-19w726i",
       "bankCode": "ecb",
