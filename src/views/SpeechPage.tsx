@@ -161,6 +161,14 @@ export async function SpeechPage({ lang, id }: { lang: Lang; id: string }) {
             )}
           </p>
         )}
+        {speech.scoredVia === "assistant" && (
+          <p className="prose-width mt-2">
+            {t(
+              "Bu skor, API veya abonelik erişimi bulunmadığından bir yapay zekâ asistanı oturumunda aynı prompt, ölçek ve kurallarla üretildi.",
+              "This score was produced in an AI assistant session rather than the batch job, using the same prompt, scale and rules, because no API or subscription access was available.",
+            )}
+          </p>
+        )}
         <p className="mt-2">
           {bankName(bank, lang)} ({bankFullName(bank, lang)}) · {bankCountry(bank, lang)}
         </p>
