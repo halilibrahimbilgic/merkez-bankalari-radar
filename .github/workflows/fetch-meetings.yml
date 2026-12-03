@@ -78,8 +78,9 @@ jobs:
         if: ${{ !cancelled() }}
       # Skorlama, API anahtarı yerine Claude aboneliğiyle yapılır
       # (CLAUDE_CODE_OAUTH_TOKEN, `claude setup-token` ile üretilir).
-      # Token yoksa ya da abonelik limiti dolduysa adımlar başarısız olur ama
-      # diğer veriler yine commit'lenir; konuşmalar siteye skorsuz düşer.
+      # Hata gizlenmez: token yoksa, süresi dolduysa ya da model çıktı
+      # üretmezse iş kırmızı biter. Veri yine commit'lenir (aşağıdaki adımlar
+      # `!cancelled()` ile çalışır); kırmızı, skorlama birikiminin alarmıdır.
       - name: Skorlanacak konuşmaları hazırla
         id: export
         if: ${{ !cancelled() && env.HAS_CLAUDE_TOKEN == 'true' }}
@@ -89,7 +90,6 @@ jobs:
           { git diff; git ls-files --others --exclude-standard; } | sha256sum > "$RUNNER_TEMP/before.sha"
       - name: Konuşmaları Claude ile skorla
         if: ${{ !cancelled() && steps.export.outputs.pending > 0 }}
-        continue-on-error: true
         uses: anthropics/claude-code-action@4fa93a88de49bbef68b10eb15aabedf28ca0e1ed # v1.0.271
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
@@ -109,7 +109,6 @@ jobs:
             --disallowedTools "Bash,WebFetch,WebSearch,NotebookEdit"
       - name: Skorları doğrula ve içe aktar
         if: ${{ !cancelled() && steps.export.outputs.pending > 0 }}
-        continue-on-error: true
         run: |
           # Model .scoring dışında bir şeye dokunduysa (ör. içe aktarma
           # script'ini değiştirdiyse) hiçbir şey çalıştırılmaz ve commit'lenmez.
@@ -148,3 +147,9 @@ jobs:
             git pull -q --rebase
             git push
           fi
+      # Skorlama birikimi sessiz kalmasın: skorsuz konuşma varsa iş kırmızı
+      # biter. Veri yukarıda commit'lendiği için alarm veri kaybına yol açmaz.
+      # Kural: beklenen > 0, gelen 0 ise kırmızı (bkz. scripts/check-scoring.ts).
+      - name: Skorlama birikimini denetle
+        if: ${{ !cancelled() }}
+        run: npm run score:check

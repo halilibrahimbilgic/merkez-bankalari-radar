@@ -93,8 +93,8 @@ async function main() {
 
   if (ok > 0) await writeFile(SEED, JSON.stringify(store, null, 2) + "\n", "utf8");
   console.log(`\n→ ${ok} skor işlendi${failed ? `, ${failed} başarısız` : ""}.`);
-  // Workflow'da bu adım continue-on-error: veri yine commit'lensin diye. Bu
-  // yüzden eksik skor burada açıkça duyurulur (V-2), yoksa adım yeşil görünür.
+  // Eksik skor gizlenmez: adım hata koduyla biter, iş kırmızıya döner.
+  // (Cron'da ayrıca scripts/check-scoring.ts birikimi denetler.)
   const summary = `Skorlama: beklenen ${expected}, gelen ${ok}.`;
   if (ok < expected) console.log(`::warning title=Skorlama eksik::${summary} Konuşmalar siteye skorsuz düşecek.`);
   if (process.env.GITHUB_STEP_SUMMARY) {
