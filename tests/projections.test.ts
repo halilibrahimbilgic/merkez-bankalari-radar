@@ -67,4 +67,15 @@ test("Enflasyon Raporu: yıl sonu tahminleri ve ara hedefler (virgül ayraç, on
   const decimal = text.replace("2026 yıl sonunda yüzde 28;", "2026 yıl sonunda yüzde 27,5;");
   assert.equal(parseTcmbForecast(decimal).forecasts["2026"], 27.5);
   assert.throws(() => parseTcmbForecast("Enflasyon raporu metni değişti."), /tahmin cümlesi bulunamadı/);
+  test("Enflasyon Raporu 2026-IV: yeni ara hedef cümlesi", () => {
+  const text =
+    "Enflasyon ara hedefi 2026 yılı için yüzde 24 olarak korunurken; " +
+    "2027 ve 2028 yılları için sırasıyla yüzde 21 ve yüzde 13,5 olarak belirlenmiştir. " +
+    "Enflasyonun, 2026 yıl sonunda yüzde 29,5; 2027 yıl sonunda ise yüzde 21 olarak gerçekleşeceği tahmin edilmektedir. " +
+    "2028 yıl sonunda yüzde 13,5’e, 2029 yılında yüzde 9’a geriledikten sonra enflasyonun orta vadede ";
+  assert.deepEqual(parseTcmbForecast(text), {
+    forecasts: { "2026": 29.5, "2027": 21, "2028": 13.5 },
+    targets: { "2026": 24, "2027": 21, "2028": 13.5 },
+  });
+});
 });
