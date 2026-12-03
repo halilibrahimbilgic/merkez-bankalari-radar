@@ -46,7 +46,7 @@ export interface Meeting {
   sourceUrl?: string;
 }
 
-export type ScoredVia = "api" | "session" | "claude-code";
+export type ScoredVia = "api" | "session" | "claude-code" | "assistant";
 
 export interface Speech {
   id: string;

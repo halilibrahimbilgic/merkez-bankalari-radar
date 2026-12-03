@@ -11,10 +11,18 @@
 import { appendFile, readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { CLAUDE_CODE_MODEL, parseScoreOutput, PROMPT_VERSION } from "../src/lib/score";
-import type { Speech } from "../src/lib/types";
+import type { ScoredVia, Speech } from "../src/lib/types";
 
 const SEED = path.join(process.cwd(), "data", "seed", "speeches.json");
 const DIR = path.join(process.cwd(), ".scoring");
+
+/**
+ * Skor üretim yolunu kaydet. Varsayılan, cron'daki Claude Code akışıdır;
+ * abonelik/API erişimi olmadan bir asistan oturumunda üretildiğinde
+ * SCORE_VIA=assistant SCORE_MODEL=... ile çağrılır.
+ */
+const SCORE_VIA = (process.env.SCORE_VIA ?? "claude-code") as ScoredVia;
+const SCORE_MODEL = process.env.SCORE_MODEL ?? `claude-code/${CLAUDE_CODE_MODEL}`;
 
 async function list(dir: string, ext: string): Promise<string[]> {
   try {
@@ -66,10 +74,10 @@ async function main() {
       speech.scoreRationaleEn = result.scoreRationaleEn;
       speech.titleTr = result.titleTr;
       if (result.contextTr) speech.contextTr = result.contextTr;
-      speech.model = `claude-code/${CLAUDE_CODE_MODEL}`;
+      speech.model = SCORE_MODEL;
       speech.promptVersion = PROMPT_VERSION;
       speech.scoredAt = new Date().toISOString();
-      speech.scoredVia = "claude-code";
+      speech.scoredVia = SCORE_VIA;
       ok++;
 
       const sign = result.hawkDoveScore > 0 ? "+" : "";
