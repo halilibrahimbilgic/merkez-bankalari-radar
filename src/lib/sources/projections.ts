@@ -109,13 +109,15 @@ export function parseTcmbForecast(text: string): { forecasts: Record<string, num
     forecasts[m[1]] = num(m[2]);
   }
 
-  const tm = t.match(/ara hedefleri,?\s*([\d\s,ve]+?)\s*yılları için sırasıyla\s*((?:yüzde \d+(?:,\d+)?(?:,\s*|\s+ve\s+)?)+)/);
-  if (!tm) throw new Error("Enflasyon Raporu: ara hedef cümlesi bulunamadı — kalıp değişmiş olabilir");
-  const years = tm[1].match(/\d{4}/g) ?? [];
-  const values = [...tm[2].matchAll(/yüzde (\d+(?:,\d+)?)/g)].map((m) => num(m[1]));
-  if (years.length === 0 || years.length !== values.length) throw new Error("Enflasyon Raporu: ara hedef yılları ve oranları eşleşmedi");
+  const ti = t.search(/ara hedef[^.]{0,200}?yüzde/);
+  if (ti === -1) throw new Error("Enflasyon Raporu: ara hedef cümlesi bulunamadı — kalıp değişmiş olabilir");
+  const sentence = t.slice(ti).split(/\.\s/)[0];
+  const years = [...new Set([...sentence.matchAll(/\b20\d{2}\b/g)].map((m) => m[0]))];
+  const values = [...sentence.matchAll(/yüzde\s+(\d+(?:,\d+)?)/g)].map((m) => num(m[1]));
+  if (years.length < 2 || years.length !== values.length) {
+    throw new Error("Enflasyon Raporu: ara hedef yılları ve oranları eşleşmedi");
+  }
   const targets = Object.fromEntries(years.map((y, i) => [y, values[i]]));
-
   const all = [...Object.values(forecasts), ...Object.values(targets)];
   if (Object.keys(forecasts).length === 0 || all.some((v) => !(v > 0 && v < 100))) {
     throw new Error("Enflasyon Raporu: tahminler okunamadı ya da olağan dışı");
