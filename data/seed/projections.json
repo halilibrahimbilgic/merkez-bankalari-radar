@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T05:02:53.493Z",
+  "fetchedAt": "2026-12-03T00:58:37.345Z",
   "fed": {
     "releasedOn": "2026-09-16",
     "years": [
@@ -31,18 +31,18 @@
     "longerRun": 3.2
   },
   "tcmb": {
-    "report": "2026-III",
-    "publishedOn": "2026-08-13",
-    "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Yayinlar/Raporlar/Enflasyon+Raporu/2026/Enflasyon+Raporu+2026+-+III",
+    "report": "2026-IV",
+    "publishedOn": "2026-11-12",
+    "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Yayinlar/Raporlar/Enflasyon+Raporu/2026/Enflasyon+Raporu+2026+-+IV",
     "forecasts": {
-      "2026": 28,
-      "2027": 15,
-      "2028": 9
+      "2026": 29.5,
+      "2027": 21,
+      "2028": 13.5
     },
     "targets": {
       "2026": 24,
-      "2027": 15,
-      "2028": 9
+      "2027": 21,
+      "2028": 13.5
     }
   }
 }
