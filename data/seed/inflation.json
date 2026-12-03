@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T01:23:02.504Z",
+  "fetchedAt": "2026-12-03T07:32:19.040Z",
   "readings": [
     {
       "bankCode": "fed",
@@ -16,8 +16,8 @@
     },
     {
       "bankCode": "tcmb",
-      "period": "2026-10",
-      "yoy": 29.77,
+      "period": "2026-11",
+      "yoy": 30.08,
       "sourceUrl": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri/Tuketici+Fiyatlari"
     },
     {
