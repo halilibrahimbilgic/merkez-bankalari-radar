@@ -23,6 +23,7 @@
     "telegram:post": "tsx scripts/post-telegram.ts",
     "news:fetch": "tsx scripts/news-fetch.ts",
     "news:import": "tsx scripts/news-import.ts",
+    "news:check": "tsx scripts/check-news.ts",
     "fetch:inflation": "tsx scripts/fetch-inflation.ts",
     "statements:fetch": "tsx scripts/fetch-statements.ts",
     "statements:import": "tsx scripts/statements-import.ts",

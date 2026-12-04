@@ -153,3 +153,9 @@ jobs:
       - name: Skorlama birikimini denetle
         if: ${{ !cancelled() }}
         run: npm run score:check
+      # Haber akışı da sessiz kalmasın: en yeni haber 48 saatten eskiyse iş
+      # kırmızı biter. news.yml model hatasını tolere ettiği için alarm burada,
+      # günde bir kez verilir (bkz. scripts/check-news.ts).
+      - name: Haber akışını denetle
+        if: ${{ !cancelled() }}
+        run: npm run news:check
