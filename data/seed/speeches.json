@@ -1,6 +1,45 @@
 {
-  "fetchedAt": "2026-11-27T05:02:48.476Z",
+  "fetchedAt": "2026-12-04T05:03:19.089Z",
   "speeches": [
+    {
+      "id": "20261203-resilience-age-shocks-lessons-central-and-eastern-europe",
+      "contextEn": "Speech by Mr Boris Vujčić, Vice-President of the European Central Bank, at the Conference on European Economic Integration (CEEI) 2026, Vienna, 24 November 2026.",
+      "textLicense": "ecb",
+      "bankCode": "ecb",
+      "speakerName": "Boris Vujčić",
+      "title": "Resilience in an age of shocks - lessons from central and eastern Europe",
+      "speechDate": "2026-12-03",
+      "sourceUrl": "https://www.bis.org/speeches/20261203-resilience-age-shocks-lessons-central-and-eastern-europe"
+    },
+    {
+      "id": "20261203-economic-mixdown",
+      "contextEn": "Remarks by Mr John C Williams, President and Chief Executive Officer of the Federal Reserve Bank of New York, at the University of Mount Saint Vincent, New York City, 23 November 2026.",
+      "bankCode": "fed",
+      "speakerName": "John C. Williams",
+      "title": "The economic mixdown",
+      "speechDate": "2026-12-03",
+      "sourceUrl": "https://www.bis.org/speeches/20261203-economic-mixdown"
+    },
+    {
+      "id": "20261203-modernizing-banking-supervision-shared-agenda-americas",
+      "contextEn": "Speech (via pre-recorded video) by Ms Michelle W Bowman, Vice Chair for Supervision of the Board of Governors of the Federal Reserve System, at the Association of Supervisors of Banks of the Americas (ASBA)-Basel Committee on Banking Supervision (BCBS)-Financial Stability Institute (FSI) High-Level Meeting for the Americas on Banking Supervision, hosted by the Central Bank of Brazil, Brasília, 25 November 2026.",
+      "textLicense": "frb-public-domain",
+      "bankCode": "fed",
+      "speakerName": "Michelle W Bowman",
+      "title": "Modernizing banking supervision - a shared agenda for the Americas",
+      "speechDate": "2026-12-03",
+      "sourceUrl": "https://www.bis.org/speeches/20261203-modernizing-banking-supervision-shared-agenda-americas"
+    },
+    {
+      "id": "20261203-us-economy-global-context",
+      "contextEn": "Speech by Ms Lisa D Cook, Member of the Board of Governors of the Federal Reserve System, at the XXIX Annual Conference of the Central Bank of Chile, Santiago de Chile, 20 November 2026.",
+      "textLicense": "frb-public-domain",
+      "bankCode": "fed",
+      "speakerName": "Lisa D Cook",
+      "title": "The US economy in global context",
+      "speechDate": "2026-12-03",
+      "sourceUrl": "https://www.bis.org/speeches/20261203-us-economy-global-context"
+    },
     {
       "id": "20261126-investing-americas-underserved-communities",
       "contextEn": "Speech by Mr Michael S Barr, Member of the Board of Governors of the Federal Reserve System, at the conference “Making missing markets: catalyzing capital and igniting innovation”, organised by the Federal Reserve Bank of New York, New York City, 18 November 2026.",
