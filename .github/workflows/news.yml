@@ -37,14 +37,19 @@ jobs:
       - run: npm ci
       - name: Akışları oku
         id: fetch
-        if: ${{ env.HAS_CLAUDE_TOKEN == 'true' }}
+        # Token'dan bağımsız: akışlar ve bekleyen öğe sayısı her koşuda okunur.
+        # Token yoksa öğeler işlenmez ve günlük işteki news:check kırmızıya
+        # döner (bkz. scripts/check-news.ts).
         run: |
           npm run news:fetch
           { git diff; git ls-files --others --exclude-standard; } | sha256sum > "$RUNNER_TEMP/before.sha"
       # Skorlamadaki aynı korumalar: haber metni üçüncü taraf içerik (prompt
       # injection yüzeyi) — yazma yalnızca .news/out, kabuk ve ağ yok.
       - name: Haberleri Claude ile özetle
-        if: ${{ steps.fetch.outputs.pending > 0 }}
+        if: ${{ env.HAS_CLAUDE_TOKEN == 'true' && steps.fetch.outputs.pending > 0 }}
+        # Yarım saatte bir kırmızıya dönmesin: hata burada tolere edilir, ama
+        # sessiz de kalmaz — adım sonunda ::warning:: düşülür ve haber 48
+        # saatten fazla eskirse günlük işteki news:check kırmızı biter.
         continue-on-error: true
         uses: anthropics/claude-code-action@4fa93a88de49bbef68b10eb15aabedf28ca0e1ed # v1.0.271
         with:
@@ -70,7 +75,7 @@ jobs:
             exit 1
           fi
           if [ ! -f .news/out/batch.json ]; then
-            echo "Model çıktı üretmedi; öğeler bir sonraki koşuda yeniden denenecek."
+            echo "::warning title=Haber özetlenemedi::Model çıktı üretmedi; öğeler bir sonraki koşuda yeniden denenecek."
             exit 0
           fi
           npm run news:import
