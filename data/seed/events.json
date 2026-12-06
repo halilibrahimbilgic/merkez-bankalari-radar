@@ -1,26 +1,6 @@
 {
-  "fetchedAt": "2026-12-05T05:02:17.293Z",
+  "fetchedAt": "2026-12-06T05:02:24.531Z",
   "events": [
-    {
-      "id": "ecb-2026-12-04-uosqmk",
-      "bankCode": "ecb",
-      "at": "2026-12-04T08:15:00.000Z",
-      "timeTbd": false,
-      "kind": "speech",
-      "speaker": "Boris Vujčić",
-      "title": "Opening remarks by Mr Vujčić at Adopt AI International Summit in Paris, France",
-      "url": "https://adoptai.artefact.com/content/inscription"
-    },
-    {
-      "id": "ecb-2026-12-04-8zuxpj",
-      "bankCode": "ecb",
-      "at": "2026-12-04T13:00:00.000Z",
-      "timeTbd": false,
-      "kind": "testimony",
-      "speaker": "Philip R. Lane",
-      "title": "Participation by Mr Lane in high-level panel \"The next decade of the EU’s economic governance framework: the role of independent fiscal institutions\" at 10th Anniversary of European Fiscal Board’s Annual Conference \"Fiscal policy in turbulent times\" in Brussels, Belgium",
-      "url": "https://webcast.ec.europa.eu/the-annual-conference-of-the-efb-2026-12-04"
-    },
     {
       "id": "ecb-2026-12-05-8ohw64",
       "bankCode": "ecb",
