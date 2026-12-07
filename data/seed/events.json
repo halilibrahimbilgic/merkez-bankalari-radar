@@ -1,16 +1,6 @@
 {
-  "fetchedAt": "2026-12-06T05:02:24.531Z",
+  "fetchedAt": "2026-12-07T05:02:40.711Z",
   "events": [
-    {
-      "id": "ecb-2026-12-05-8ohw64",
-      "bankCode": "ecb",
-      "at": "2026-12-05T16:00:00.000Z",
-      "timeTbd": false,
-      "kind": "discussion",
-      "speaker": "Philip R. Lane",
-      "title": "Participation by Mr Lane in \"Conversation on Financial Volatility and Global Risks\" at 5th CEPR Paris Symposium in Paris, France",
-      "url": "https://cepr.org/system/files/2026-10/CEPR_Paris_Symposium_2026_Agenda.pdf"
-    },
     {
       "id": "ecb-2026-12-07-hqwkl1",
       "bankCode": "ecb",
