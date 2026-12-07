@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-07T05:03:10.508Z",
-  "sourceModified": "Fri, 04 Dec 2026 17:54:20 GMT",
-  "asOf": "2026-12-03",
+  "fetchedAt": "2026-12-07T16:32:15.274Z",
+  "sourceModified": "Mon, 07 Dec 2026 16:17:20 GMT",
+  "asOf": "2026-12-04",
   "targetRange": {
     "lowerBps": 375,
     "upperBps": 400
@@ -13,71 +13,71 @@
         {
           "lowerBps": 400,
           "upperBps": 425,
-          "probabilityPct": 15.88
+          "probabilityPct": 17.06
         },
         {
           "lowerBps": 425,
           "upperBps": 450,
-          "probabilityPct": 78.55
-        },
-        {
-          "lowerBps": 450,
-          "upperBps": 475,
-          "probabilityPct": 3.84
+          "probabilityPct": 81.22
         }
       ],
-      "p25Bps": 426.38,
-      "meanBps": 429.98,
-      "modeBps": 429.4,
-      "p75Bps": 433.05,
-      "probCutPct": 0.3,
-      "probHikePct": 98.48
+      "p25Bps": 426.14,
+      "meanBps": 428.73,
+      "modeBps": 428.86,
+      "p75Bps": 431.33,
+      "probCutPct": 0.01,
+      "probHikePct": 99.48
     },
     {
       "startDate": "2027-03-17",
       "buckets": [
         {
+          "lowerBps": 350,
+          "upperBps": 375,
+          "probabilityPct": 0.7
+        },
+        {
           "lowerBps": 375,
           "upperBps": 400,
-          "probabilityPct": 2.02
+          "probabilityPct": 1.84
         },
         {
           "lowerBps": 400,
           "upperBps": 425,
-          "probabilityPct": 7.87
+          "probabilityPct": 8.18
         },
         {
           "lowerBps": 425,
           "upperBps": 450,
-          "probabilityPct": 17.64
+          "probabilityPct": 21.91
         },
         {
           "lowerBps": 450,
           "upperBps": 475,
-          "probabilityPct": 36.01
+          "probabilityPct": 36.84
         },
         {
           "lowerBps": 475,
           "upperBps": 500,
-          "probabilityPct": 23.46
+          "probabilityPct": 20.12
         },
         {
           "lowerBps": 500,
           "upperBps": 525,
-          "probabilityPct": 5.88
+          "probabilityPct": 4.1
         },
         {
           "lowerBps": 525,
           "upperBps": 550,
-          "probabilityPct": 2.92
+          "probabilityPct": 2.36
         }
       ],
-      "p25Bps": 444.87,
-      "meanBps": 460.49,
-      "modeBps": 468.01,
-      "p75Bps": 481.6,
-      "probCutPct": 2.48,
-      "probHikePct": 95.5
+      "p25Bps": 441.16,
+      "meanBps": 456.99,
+      "modeBps": 464.78,
+      "p75Bps": 477.56,
+      "probCutPct": 2.85,
+      "probHikePct": 95.31
     },
     {
       "startDate": "2027-06-16",
@@ -85,80 +85,80 @@
         {
           "lowerBps": 275,
           "upperBps": 300,
-          "probabilityPct": 0.45
+          "probabilityPct": 0.61
         },
         {
           "lowerBps": 300,
           "upperBps": 325,
-          "probabilityPct": 0.95
+          "probabilityPct": 1.25
         },
         {
           "lowerBps": 325,
           "upperBps": 350,
-          "probabilityPct": 1.73
+          "probabilityPct": 2.02
         },
         {
           "lowerBps": 350,
           "upperBps": 375,
-          "probabilityPct": 2.53
+          "probabilityPct": 2.54
         },
         {
           "lowerBps": 375,
           "upperBps": 400,
-          "probabilityPct": 3.33
+          "probabilityPct": 3.19
         },
         {
           "lowerBps": 400,
           "upperBps": 425,
-          "probabilityPct": 5.44
+          "probabilityPct": 5.89
         },
         {
           "lowerBps": 425,
           "upperBps": 450,
-          "probabilityPct": 10.43
+          "probabilityPct": 11.91
         },
         {
           "lowerBps": 450,
           "upperBps": 475,
-          "probabilityPct": 16.38
+          "probabilityPct": 17.74
         },
         {
           "lowerBps": 475,
           "upperBps": 500,
-          "probabilityPct": 18.41
+          "probabilityPct": 18.19
         },
         {
           "lowerBps": 500,
           "upperBps": 525,
-          "probabilityPct": 15.15
+          "probabilityPct": 14
         },
         {
           "lowerBps": 525,
           "upperBps": 550,
-          "probabilityPct": 9.9
+          "probabilityPct": 9.07
         },
         {
           "lowerBps": 550,
           "upperBps": 575,
-          "probabilityPct": 5.64
+          "probabilityPct": 5.18
         },
         {
           "lowerBps": 575,
           "upperBps": 600,
-          "probabilityPct": 3.07
+          "probabilityPct": 2.69
         },
         {
           "lowerBps": 600,
           "upperBps": 625,
-          "probabilityPct": 1.72
+          "probabilityPct": 1.41
         }
       ],
-      "p25Bps": 445.67,
-      "meanBps": 476.94,
-      "modeBps": 483.4,
-      "p75Bps": 520.75,
-      "probCutPct": 8.07,
-      "probHikePct": 88.6
+      "p25Bps": 441.88,
+      "meanBps": 472.46,
+      "modeBps": 476.18,
+      "p75Bps": 515.76,
+      "probCutPct": 8.65,
+      "probHikePct": 88.15
     },
     {
       "startDate": "2027-09-15",
@@ -166,7 +166,7 @@
         {
           "lowerBps": 175,
           "upperBps": 200,
-          "probabilityPct": 0.27
+          "probabilityPct": 0.25
         },
         {
           "lowerBps": 200,
@@ -176,241 +176,241 @@
         {
           "lowerBps": 225,
           "upperBps": 250,
-          "probabilityPct": 0.39
+          "probabilityPct": 0.46
         },
         {
           "lowerBps": 250,
           "upperBps": 275,
-          "probabilityPct": 0.7
+          "probabilityPct": 0.85
         },
         {
           "lowerBps": 275,
           "upperBps": 300,
-          "probabilityPct": 1.27
+          "probabilityPct": 1.47
         },
         {
           "lowerBps": 300,
           "upperBps": 325,
-          "probabilityPct": 2.01
+          "probabilityPct": 2.12
         },
         {
           "lowerBps": 325,
           "upperBps": 350,
-          "probabilityPct": 2.69
+          "probabilityPct": 2.58
         },
         {
           "lowerBps": 350,
           "upperBps": 375,
-          "probabilityPct": 3.15
+          "probabilityPct": 2.93
         },
         {
           "lowerBps": 375,
           "upperBps": 400,
-          "probabilityPct": 3.82
+          "probabilityPct": 3.89
         },
         {
           "lowerBps": 400,
           "upperBps": 425,
-          "probabilityPct": 5.53
+          "probabilityPct": 6.28
         },
         {
           "lowerBps": 425,
           "upperBps": 450,
-          "probabilityPct": 8.62
+          "probabilityPct": 9.88
         },
         {
           "lowerBps": 450,
           "upperBps": 475,
-          "probabilityPct": 11.91
+          "probabilityPct": 12.91
         },
         {
           "lowerBps": 475,
           "upperBps": 500,
-          "probabilityPct": 13.35
+          "probabilityPct": 13.42
         },
         {
           "lowerBps": 500,
           "upperBps": 525,
-          "probabilityPct": 12.09
+          "probabilityPct": 11.37
         },
         {
           "lowerBps": 525,
           "upperBps": 550,
-          "probabilityPct": 9.34
+          "probabilityPct": 8.52
         },
         {
           "lowerBps": 550,
           "upperBps": 575,
-          "probabilityPct": 6.78
+          "probabilityPct": 6.29
         },
         {
           "lowerBps": 575,
           "upperBps": 600,
-          "probabilityPct": 4.98
+          "probabilityPct": 4.75
         },
         {
           "lowerBps": 600,
           "upperBps": 625,
-          "probabilityPct": 3.62
+          "probabilityPct": 3.43
         },
         {
           "lowerBps": 625,
           "upperBps": 650,
-          "probabilityPct": 2.43
+          "probabilityPct": 2.22
         },
         {
           "lowerBps": 650,
           "upperBps": 675,
-          "probabilityPct": 1.47
-        },
-        {
-          "lowerBps": 675,
-          "upperBps": 700,
-          "probabilityPct": 0.84
+          "probabilityPct": 1.27
         }
       ],
-      "p25Bps": 433.54,
-      "meanBps": 480.87,
-      "modeBps": 487.7,
-      "p75Bps": 541.73,
-      "probCutPct": 13.1,
-      "probHikePct": 83.08
+      "p25Bps": 429.51,
+      "meanBps": 475.35,
+      "modeBps": 478.95,
+      "p75Bps": 535.54,
+      "probCutPct": 13.33,
+      "probHikePct": 82.78
     },
     {
       "startDate": "2027-12-15",
       "buckets": [
         {
+          "lowerBps": 100,
+          "upperBps": 125,
+          "probabilityPct": 0.46
+        },
+        {
           "lowerBps": 125,
           "upperBps": 150,
-          "probabilityPct": 0.49
+          "probabilityPct": 0.43
         },
         {
           "lowerBps": 150,
           "upperBps": 175,
-          "probabilityPct": 0.48
+          "probabilityPct": 0.41
         },
         {
           "lowerBps": 175,
           "upperBps": 200,
-          "probabilityPct": 0.49
+          "probabilityPct": 0.43
         },
         {
           "lowerBps": 200,
           "upperBps": 225,
-          "probabilityPct": 0.57
+          "probabilityPct": 0.54
         },
         {
           "lowerBps": 225,
           "upperBps": 250,
-          "probabilityPct": 0.78
+          "probabilityPct": 0.79
         },
         {
           "lowerBps": 250,
           "upperBps": 275,
-          "probabilityPct": 1.16
+          "probabilityPct": 1.2
         },
         {
           "lowerBps": 275,
           "upperBps": 300,
-          "probabilityPct": 1.69
+          "probabilityPct": 1.73
         },
         {
           "lowerBps": 300,
           "upperBps": 325,
-          "probabilityPct": 2.29
+          "probabilityPct": 2.32
         },
         {
           "lowerBps": 325,
           "upperBps": 350,
-          "probabilityPct": 2.89
+          "probabilityPct": 2.99
         },
         {
           "lowerBps": 350,
           "upperBps": 375,
-          "probabilityPct": 3.54
+          "probabilityPct": 3.86
         },
         {
           "lowerBps": 375,
           "upperBps": 400,
-          "probabilityPct": 4.5
+          "probabilityPct": 5.17
         },
         {
           "lowerBps": 400,
           "upperBps": 425,
-          "probabilityPct": 6.04
+          "probabilityPct": 7
         },
         {
           "lowerBps": 425,
           "upperBps": 450,
-          "probabilityPct": 8.09
+          "probabilityPct": 8.97
         },
         {
           "lowerBps": 450,
           "upperBps": 475,
-          "probabilityPct": 10.04
+          "probabilityPct": 10.38
         },
         {
           "lowerBps": 475,
           "upperBps": 500,
-          "probabilityPct": 11
+          "probabilityPct": 10.64
         },
         {
           "lowerBps": 500,
           "upperBps": 525,
-          "probabilityPct": 10.47
+          "probabilityPct": 9.71
         },
         {
           "lowerBps": 525,
           "upperBps": 550,
-          "probabilityPct": 8.73
+          "probabilityPct": 8.07
         },
         {
           "lowerBps": 550,
           "upperBps": 575,
-          "probabilityPct": 6.56
+          "probabilityPct": 6.27
         },
         {
           "lowerBps": 575,
           "upperBps": 600,
-          "probabilityPct": 4.67
+          "probabilityPct": 4.64
         },
         {
           "lowerBps": 600,
           "upperBps": 625,
-          "probabilityPct": 3.34
+          "probabilityPct": 3.3
         },
         {
           "lowerBps": 625,
           "upperBps": 650,
-          "probabilityPct": 2.46
+          "probabilityPct": 2.27
         },
         {
           "lowerBps": 650,
           "upperBps": 675,
-          "probabilityPct": 1.84
+          "probabilityPct": 1.53
         },
         {
           "lowerBps": 675,
           "upperBps": 700,
-          "probabilityPct": 1.37
+          "probabilityPct": 1.05
         },
         {
           "lowerBps": 700,
           "upperBps": 725,
-          "probabilityPct": 1
+          "probabilityPct": 0.76
         },
         {
           "lowerBps": 725,
           "upperBps": 750,
-          "probabilityPct": 0.72
+          "probabilityPct": 0.58
         }
       ],
-      "p25Bps": 416.23,
-      "meanBps": 477.01,
-      "modeBps": 491.25,
-      "p75Bps": 547.89,
-      "probCutPct": 16.8,
-      "probHikePct": 78.71
+      "p25Bps": 409.77,
+      "meanBps": 470.51,
+      "modeBps": 479.93,
+      "p75Bps": 542.39,
+      "probCutPct": 17.33,
+      "probHikePct": 77.5
     },
     {
       "startDate": "2028-03-15",
@@ -418,349 +418,42 @@
         {
           "lowerBps": 100,
           "upperBps": 125,
-          "probabilityPct": 0.47
+          "probabilityPct": 0.51
         },
         {
           "lowerBps": 125,
           "upperBps": 150,
-          "probabilityPct": 0.57
+          "probabilityPct": 0.62
         },
         {
           "lowerBps": 150,
           "upperBps": 175,
-          "probabilityPct": 0.69
-        },
-        {
-          "lowerBps": 175,
-          "upperBps": 200,
-          "probabilityPct": 0.86
-        },
-        {
-          "lowerBps": 200,
-          "upperBps": 225,
-          "probabilityPct": 1.06
-        },
-        {
-          "lowerBps": 225,
-          "upperBps": 250,
-          "probabilityPct": 1.31
-        },
-        {
-          "lowerBps": 250,
-          "upperBps": 275,
-          "probabilityPct": 1.59
-        },
-        {
-          "lowerBps": 275,
-          "upperBps": 300,
-          "probabilityPct": 1.92
-        },
-        {
-          "lowerBps": 300,
-          "upperBps": 325,
-          "probabilityPct": 2.35
-        },
-        {
-          "lowerBps": 325,
-          "upperBps": 350,
-          "probabilityPct": 2.97
-        },
-        {
-          "lowerBps": 350,
-          "upperBps": 375,
-          "probabilityPct": 3.91
-        },
-        {
-          "lowerBps": 375,
-          "upperBps": 400,
-          "probabilityPct": 5.23
-        },
-        {
-          "lowerBps": 400,
-          "upperBps": 425,
-          "probabilityPct": 6.82
-        },
-        {
-          "lowerBps": 425,
-          "upperBps": 450,
-          "probabilityPct": 8.34
-        },
-        {
-          "lowerBps": 450,
-          "upperBps": 475,
-          "probabilityPct": 9.34
-        },
-        {
-          "lowerBps": 475,
-          "upperBps": 500,
-          "probabilityPct": 9.46
-        },
-        {
-          "lowerBps": 500,
-          "upperBps": 525,
-          "probabilityPct": 8.7
-        },
-        {
-          "lowerBps": 525,
-          "upperBps": 550,
-          "probabilityPct": 7.36
-        },
-        {
-          "lowerBps": 550,
-          "upperBps": 575,
-          "probabilityPct": 5.89
-        },
-        {
-          "lowerBps": 575,
-          "upperBps": 600,
-          "probabilityPct": 4.59
-        },
-        {
-          "lowerBps": 600,
-          "upperBps": 625,
-          "probabilityPct": 3.56
-        },
-        {
-          "lowerBps": 625,
-          "upperBps": 650,
-          "probabilityPct": 2.78
-        },
-        {
-          "lowerBps": 650,
-          "upperBps": 675,
-          "probabilityPct": 2.14
-        },
-        {
-          "lowerBps": 675,
-          "upperBps": 700,
-          "probabilityPct": 1.59
-        },
-        {
-          "lowerBps": 700,
-          "upperBps": 725,
-          "probabilityPct": 1.13
-        },
-        {
-          "lowerBps": 725,
-          "upperBps": 750,
           "probabilityPct": 0.77
-        }
-      ],
-      "p25Bps": 399.75,
-      "meanBps": 470.49,
-      "modeBps": 478.17,
-      "p75Bps": 549.68,
-      "probCutPct": 19.83,
-      "probHikePct": 74.94
-    },
-    {
-      "startDate": "2028-06-21",
-      "buckets": [
-        {
-          "lowerBps": 100,
-          "upperBps": 125,
-          "probabilityPct": 0.49
-        },
-        {
-          "lowerBps": 125,
-          "upperBps": 150,
-          "probabilityPct": 0.64
-        },
-        {
-          "lowerBps": 150,
-          "upperBps": 175,
-          "probabilityPct": 0.82
         },
         {
           "lowerBps": 175,
           "upperBps": 200,
-          "probabilityPct": 1.03
+          "probabilityPct": 0.95
         },
         {
           "lowerBps": 200,
           "upperBps": 225,
-          "probabilityPct": 1.26
+          "probabilityPct": 1.16
         },
         {
           "lowerBps": 225,
           "upperBps": 250,
-          "probabilityPct": 1.52
+          "probabilityPct": 1.4
         },
         {
           "lowerBps": 250,
           "upperBps": 275,
-          "probabilityPct": 1.82
+          "probabilityPct": 1.66
         },
         {
           "lowerBps": 275,
           "upperBps": 300,
-          "probabilityPct": 2.18
-        },
-        {
-          "lowerBps": 300,
-          "upperBps": 325,
-          "probabilityPct": 2.68
-        },
-        {
-          "lowerBps": 325,
-          "upperBps": 350,
-          "probabilityPct": 3.39
-        },
-        {
-          "lowerBps": 350,
-          "upperBps": 375,
-          "probabilityPct": 4.38
-        },
-        {
-          "lowerBps": 375,
-          "upperBps": 400,
-          "probabilityPct": 5.63
-        },
-        {
-          "lowerBps": 400,
-          "upperBps": 425,
-          "probabilityPct": 6.96
-        },
-        {
-          "lowerBps": 425,
-          "upperBps": 450,
-          "probabilityPct": 8.1
-        },
-        {
-          "lowerBps": 450,
-          "upperBps": 475,
-          "probabilityPct": 8.72
-        },
-        {
-          "lowerBps": 475,
-          "upperBps": 500,
-          "probabilityPct": 8.62
-        },
-        {
-          "lowerBps": 500,
-          "upperBps": 525,
-          "probabilityPct": 7.83
-        },
-        {
-          "lowerBps": 525,
-          "upperBps": 550,
-          "probabilityPct": 6.6
-        },
-        {
-          "lowerBps": 550,
-          "upperBps": 575,
-          "probabilityPct": 5.26
-        },
-        {
-          "lowerBps": 575,
-          "upperBps": 600,
-          "probabilityPct": 4.07
-        },
-        {
-          "lowerBps": 600,
-          "upperBps": 625,
-          "probabilityPct": 3.14
-        },
-        {
-          "lowerBps": 625,
-          "upperBps": 650,
-          "probabilityPct": 2.48
-        },
-        {
-          "lowerBps": 650,
-          "upperBps": 675,
-          "probabilityPct": 2
-        },
-        {
-          "lowerBps": 675,
-          "upperBps": 700,
-          "probabilityPct": 1.64
-        },
-        {
-          "lowerBps": 700,
-          "upperBps": 725,
-          "probabilityPct": 1.33
-        },
-        {
-          "lowerBps": 725,
-          "upperBps": 750,
-          "probabilityPct": 1.06
-        },
-        {
-          "lowerBps": 750,
-          "upperBps": 775,
-          "probabilityPct": 0.83
-        },
-        {
-          "lowerBps": 775,
-          "upperBps": 800,
-          "probabilityPct": 0.64
-        },
-        {
-          "lowerBps": 800,
-          "upperBps": 825,
-          "probabilityPct": 0.48
-        }
-      ],
-      "p25Bps": 386.6,
-      "meanBps": 464.41,
-      "modeBps": 471.64,
-      "p75Bps": 549.88,
-      "probCutPct": 22.56,
-      "probHikePct": 71.82
-    },
-    {
-      "startDate": "2028-09-20",
-      "buckets": [
-        {
-          "lowerBps": 50,
-          "upperBps": 75,
-          "probabilityPct": 0.56
-        },
-        {
-          "lowerBps": 75,
-          "upperBps": 100,
-          "probabilityPct": 0.7
-        },
-        {
-          "lowerBps": 100,
-          "upperBps": 125,
-          "probabilityPct": 0.86
-        },
-        {
-          "lowerBps": 125,
-          "upperBps": 150,
-          "probabilityPct": 1.03
-        },
-        {
-          "lowerBps": 150,
-          "upperBps": 175,
-          "probabilityPct": 1.19
-        },
-        {
-          "lowerBps": 175,
-          "upperBps": 200,
-          "probabilityPct": 1.31
-        },
-        {
-          "lowerBps": 200,
-          "upperBps": 225,
-          "probabilityPct": 1.41
-        },
-        {
-          "lowerBps": 225,
-          "upperBps": 250,
-          "probabilityPct": 1.49
-        },
-        {
-          "lowerBps": 250,
-          "upperBps": 275,
-          "probabilityPct": 1.63
-        },
-        {
-          "lowerBps": 275,
-          "upperBps": 300,
-          "probabilityPct": 1.89
+          "probabilityPct": 1.97
         },
         {
           "lowerBps": 300,
@@ -770,62 +463,208 @@
         {
           "lowerBps": 325,
           "upperBps": 350,
-          "probabilityPct": 3.24
+          "probabilityPct": 3.1
         },
         {
           "lowerBps": 350,
           "upperBps": 375,
-          "probabilityPct": 4.4
+          "probabilityPct": 4.19
         },
         {
           "lowerBps": 375,
           "upperBps": 400,
-          "probabilityPct": 5.77
+          "probabilityPct": 5.7
         },
         {
           "lowerBps": 400,
           "upperBps": 425,
-          "probabilityPct": 7.09
+          "probabilityPct": 7.42
         },
         {
           "lowerBps": 425,
           "upperBps": 450,
-          "probabilityPct": 8.04
+          "probabilityPct": 8.9
         },
         {
           "lowerBps": 450,
           "upperBps": 475,
-          "probabilityPct": 8.4
+          "probabilityPct": 9.67
         },
         {
           "lowerBps": 475,
           "upperBps": 500,
-          "probabilityPct": 8.1
+          "probabilityPct": 9.45
         },
         {
           "lowerBps": 500,
           "upperBps": 525,
-          "probabilityPct": 7.27
+          "probabilityPct": 8.38
         },
         {
           "lowerBps": 525,
           "upperBps": 550,
-          "probabilityPct": 6.14
+          "probabilityPct": 6.87
         },
         {
           "lowerBps": 550,
           "upperBps": 575,
-          "probabilityPct": 4.97
+          "probabilityPct": 5.36
         },
         {
           "lowerBps": 575,
           "upperBps": 600,
-          "probabilityPct": 3.92
+          "probabilityPct": 4.11
         },
         {
           "lowerBps": 600,
           "upperBps": 625,
-          "probabilityPct": 3.05
+          "probabilityPct": 3.18
+        },
+        {
+          "lowerBps": 625,
+          "upperBps": 650,
+          "probabilityPct": 2.47
+        },
+        {
+          "lowerBps": 650,
+          "upperBps": 675,
+          "probabilityPct": 1.91
+        },
+        {
+          "lowerBps": 675,
+          "upperBps": 700,
+          "probabilityPct": 1.44
+        },
+        {
+          "lowerBps": 700,
+          "upperBps": 725,
+          "probabilityPct": 1.04
+        },
+        {
+          "lowerBps": 725,
+          "upperBps": 750,
+          "probabilityPct": 0.73
+        }
+      ],
+      "p25Bps": 393.37,
+      "meanBps": 462.89,
+      "modeBps": 469.42,
+      "p75Bps": 540.71,
+      "probCutPct": 20.97,
+      "probHikePct": 73.32
+    },
+    {
+      "startDate": "2028-06-21",
+      "buckets": [
+        {
+          "lowerBps": 75,
+          "upperBps": 100,
+          "probabilityPct": 0.43
+        },
+        {
+          "lowerBps": 100,
+          "upperBps": 125,
+          "probabilityPct": 0.56
+        },
+        {
+          "lowerBps": 125,
+          "upperBps": 150,
+          "probabilityPct": 0.71
+        },
+        {
+          "lowerBps": 150,
+          "upperBps": 175,
+          "probabilityPct": 0.88
+        },
+        {
+          "lowerBps": 175,
+          "upperBps": 200,
+          "probabilityPct": 1.06
+        },
+        {
+          "lowerBps": 200,
+          "upperBps": 225,
+          "probabilityPct": 1.26
+        },
+        {
+          "lowerBps": 225,
+          "upperBps": 250,
+          "probabilityPct": 1.49
+        },
+        {
+          "lowerBps": 250,
+          "upperBps": 275,
+          "probabilityPct": 1.77
+        },
+        {
+          "lowerBps": 275,
+          "upperBps": 300,
+          "probabilityPct": 2.18
+        },
+        {
+          "lowerBps": 300,
+          "upperBps": 325,
+          "probabilityPct": 2.81
+        },
+        {
+          "lowerBps": 325,
+          "upperBps": 350,
+          "probabilityPct": 3.72
+        },
+        {
+          "lowerBps": 350,
+          "upperBps": 375,
+          "probabilityPct": 4.93
+        },
+        {
+          "lowerBps": 375,
+          "upperBps": 400,
+          "probabilityPct": 6.33
+        },
+        {
+          "lowerBps": 400,
+          "upperBps": 425,
+          "probabilityPct": 7.66
+        },
+        {
+          "lowerBps": 425,
+          "upperBps": 450,
+          "probabilityPct": 8.58
+        },
+        {
+          "lowerBps": 450,
+          "upperBps": 475,
+          "probabilityPct": 8.82
+        },
+        {
+          "lowerBps": 475,
+          "upperBps": 500,
+          "probabilityPct": 8.32
+        },
+        {
+          "lowerBps": 500,
+          "upperBps": 525,
+          "probabilityPct": 7.26
+        },
+        {
+          "lowerBps": 525,
+          "upperBps": 550,
+          "probabilityPct": 5.96
+        },
+        {
+          "lowerBps": 550,
+          "upperBps": 575,
+          "probabilityPct": 4.71
+        },
+        {
+          "lowerBps": 575,
+          "upperBps": 600,
+          "probabilityPct": 3.69
+        },
+        {
+          "lowerBps": 600,
+          "upperBps": 625,
+          "probabilityPct": 2.92
         },
         {
           "lowerBps": 625,
@@ -835,55 +674,216 @@
         {
           "lowerBps": 650,
           "upperBps": 675,
-          "probabilityPct": 1.82
+          "probabilityPct": 1.93
         },
         {
           "lowerBps": 675,
           "upperBps": 700,
-          "probabilityPct": 1.41
+          "probabilityPct": 1.57
         },
         {
           "lowerBps": 700,
           "upperBps": 725,
-          "probabilityPct": 1.1
+          "probabilityPct": 1.26
         },
         {
           "lowerBps": 725,
           "upperBps": 750,
-          "probabilityPct": 0.88
+          "probabilityPct": 0.99
         },
         {
           "lowerBps": 750,
           "upperBps": 775,
-          "probabilityPct": 0.74
+          "probabilityPct": 0.76
         },
         {
           "lowerBps": 775,
           "upperBps": 800,
-          "probabilityPct": 0.64
+          "probabilityPct": 0.58
+        }
+      ],
+      "p25Bps": 379.44,
+      "meanBps": 456.12,
+      "modeBps": 457.85,
+      "p75Bps": 541.35,
+      "probCutPct": 23.98,
+      "probHikePct": 69.69
+    },
+    {
+      "startDate": "2028-09-20",
+      "buckets": [
+        {
+          "lowerBps": 50,
+          "upperBps": 75,
+          "probabilityPct": 0.65
+        },
+        {
+          "lowerBps": 75,
+          "upperBps": 100,
+          "probabilityPct": 0.8
+        },
+        {
+          "lowerBps": 100,
+          "upperBps": 125,
+          "probabilityPct": 0.95
+        },
+        {
+          "lowerBps": 125,
+          "upperBps": 150,
+          "probabilityPct": 1.09
+        },
+        {
+          "lowerBps": 150,
+          "upperBps": 175,
+          "probabilityPct": 1.2
+        },
+        {
+          "lowerBps": 175,
+          "upperBps": 200,
+          "probabilityPct": 1.29
+        },
+        {
+          "lowerBps": 200,
+          "upperBps": 225,
+          "probabilityPct": 1.36
+        },
+        {
+          "lowerBps": 225,
+          "upperBps": 250,
+          "probabilityPct": 1.45
+        },
+        {
+          "lowerBps": 250,
+          "upperBps": 275,
+          "probabilityPct": 1.64
+        },
+        {
+          "lowerBps": 275,
+          "upperBps": 300,
+          "probabilityPct": 2.01
+        },
+        {
+          "lowerBps": 300,
+          "upperBps": 325,
+          "probabilityPct": 2.67
+        },
+        {
+          "lowerBps": 325,
+          "upperBps": 350,
+          "probabilityPct": 3.66
+        },
+        {
+          "lowerBps": 350,
+          "upperBps": 375,
+          "probabilityPct": 4.95
+        },
+        {
+          "lowerBps": 375,
+          "upperBps": 400,
+          "probabilityPct": 6.33
+        },
+        {
+          "lowerBps": 400,
+          "upperBps": 425,
+          "probabilityPct": 7.53
+        },
+        {
+          "lowerBps": 425,
+          "upperBps": 450,
+          "probabilityPct": 8.26
+        },
+        {
+          "lowerBps": 450,
+          "upperBps": 475,
+          "probabilityPct": 8.34
+        },
+        {
+          "lowerBps": 475,
+          "upperBps": 500,
+          "probabilityPct": 7.8
+        },
+        {
+          "lowerBps": 500,
+          "upperBps": 525,
+          "probabilityPct": 6.84
+        },
+        {
+          "lowerBps": 525,
+          "upperBps": 550,
+          "probabilityPct": 5.7
+        },
+        {
+          "lowerBps": 550,
+          "upperBps": 575,
+          "probabilityPct": 4.61
+        },
+        {
+          "lowerBps": 575,
+          "upperBps": 600,
+          "probabilityPct": 3.66
+        },
+        {
+          "lowerBps": 600,
+          "upperBps": 625,
+          "probabilityPct": 2.87
+        },
+        {
+          "lowerBps": 625,
+          "upperBps": 650,
+          "probabilityPct": 2.22
+        },
+        {
+          "lowerBps": 650,
+          "upperBps": 675,
+          "probabilityPct": 1.7
+        },
+        {
+          "lowerBps": 675,
+          "upperBps": 700,
+          "probabilityPct": 1.29
+        },
+        {
+          "lowerBps": 700,
+          "upperBps": 725,
+          "probabilityPct": 0.98
+        },
+        {
+          "lowerBps": 725,
+          "upperBps": 750,
+          "probabilityPct": 0.78
+        },
+        {
+          "lowerBps": 750,
+          "upperBps": 775,
+          "probabilityPct": 0.65
+        },
+        {
+          "lowerBps": 775,
+          "upperBps": 800,
+          "probabilityPct": 0.57
         },
         {
           "lowerBps": 800,
           "upperBps": 825,
-          "probabilityPct": 0.56
+          "probabilityPct": 0.52
         },
         {
           "lowerBps": 825,
           "upperBps": 850,
-          "probabilityPct": 0.5
+          "probabilityPct": 0.47
         },
         {
           "lowerBps": 850,
           "upperBps": 875,
-          "probabilityPct": 0.45
+          "probabilityPct": 0.43
         }
       ],
-      "p25Bps": 377.9,
-      "meanBps": 460.2,
-      "modeBps": 463.36,
-      "p75Bps": 549,
-      "probCutPct": 24.4,
-      "probHikePct": 69.83
+      "p25Bps": 369.72,
+      "meanBps": 451.72,
+      "modeBps": 452.8,
+      "p75Bps": 540.83,
+      "probCutPct": 26.16,
+      "probHikePct": 67.51
     },
     {
       "startDate": "2028-12-20",
@@ -891,384 +891,7 @@
         {
           "lowerBps": 25,
           "upperBps": 50,
-          "probabilityPct": 0.52
-        },
-        {
-          "lowerBps": 50,
-          "upperBps": 75,
-          "probabilityPct": 0.6
-        },
-        {
-          "lowerBps": 75,
-          "upperBps": 100,
-          "probabilityPct": 0.7
-        },
-        {
-          "lowerBps": 100,
-          "upperBps": 125,
-          "probabilityPct": 0.84
-        },
-        {
-          "lowerBps": 125,
-          "upperBps": 150,
-          "probabilityPct": 1.02
-        },
-        {
-          "lowerBps": 150,
-          "upperBps": 175,
-          "probabilityPct": 1.24
-        },
-        {
-          "lowerBps": 175,
-          "upperBps": 200,
-          "probabilityPct": 1.47
-        },
-        {
-          "lowerBps": 200,
-          "upperBps": 225,
-          "probabilityPct": 1.7
-        },
-        {
-          "lowerBps": 225,
-          "upperBps": 250,
-          "probabilityPct": 1.89
-        },
-        {
-          "lowerBps": 250,
-          "upperBps": 275,
-          "probabilityPct": 2.04
-        },
-        {
-          "lowerBps": 275,
-          "upperBps": 300,
-          "probabilityPct": 2.22
-        },
-        {
-          "lowerBps": 300,
-          "upperBps": 325,
-          "probabilityPct": 2.53
-        },
-        {
-          "lowerBps": 325,
-          "upperBps": 350,
-          "probabilityPct": 3.11
-        },
-        {
-          "lowerBps": 350,
-          "upperBps": 375,
-          "probabilityPct": 4.05
-        },
-        {
-          "lowerBps": 375,
-          "upperBps": 400,
-          "probabilityPct": 5.28
-        },
-        {
-          "lowerBps": 400,
-          "upperBps": 425,
-          "probabilityPct": 6.62
-        },
-        {
-          "lowerBps": 425,
-          "upperBps": 450,
-          "probabilityPct": 7.75
-        },
-        {
-          "lowerBps": 450,
-          "upperBps": 475,
-          "probabilityPct": 8.32
-        },
-        {
-          "lowerBps": 475,
-          "upperBps": 500,
-          "probabilityPct": 8.18
-        },
-        {
-          "lowerBps": 500,
-          "upperBps": 525,
-          "probabilityPct": 7.34
-        },
-        {
-          "lowerBps": 525,
-          "upperBps": 550,
-          "probabilityPct": 6.06
-        },
-        {
-          "lowerBps": 550,
-          "upperBps": 575,
-          "probabilityPct": 4.65
-        },
-        {
-          "lowerBps": 575,
-          "upperBps": 600,
-          "probabilityPct": 3.41
-        },
-        {
-          "lowerBps": 600,
-          "upperBps": 625,
-          "probabilityPct": 2.48
-        },
-        {
-          "lowerBps": 625,
-          "upperBps": 650,
-          "probabilityPct": 1.89
-        },
-        {
-          "lowerBps": 650,
-          "upperBps": 675,
-          "probabilityPct": 1.57
-        },
-        {
-          "lowerBps": 675,
-          "upperBps": 700,
-          "probabilityPct": 1.4
-        },
-        {
-          "lowerBps": 700,
-          "upperBps": 725,
-          "probabilityPct": 1.31
-        },
-        {
-          "lowerBps": 725,
-          "upperBps": 750,
-          "probabilityPct": 1.23
-        },
-        {
-          "lowerBps": 750,
-          "upperBps": 775,
-          "probabilityPct": 1.12
-        },
-        {
-          "lowerBps": 775,
-          "upperBps": 800,
-          "probabilityPct": 0.99
-        },
-        {
-          "lowerBps": 800,
-          "upperBps": 825,
-          "probabilityPct": 0.83
-        },
-        {
-          "lowerBps": 825,
-          "upperBps": 850,
-          "probabilityPct": 0.68
-        },
-        {
-          "lowerBps": 850,
-          "upperBps": 875,
-          "probabilityPct": 0.53
-        }
-      ],
-      "p25Bps": 368.1,
-      "meanBps": 457.45,
-      "modeBps": 470.03,
-      "p75Bps": 546.41,
-      "probCutPct": 26.23,
-      "probHikePct": 68.49
-    },
-    {
-      "startDate": "2029-03-21",
-      "buckets": [
-        {
-          "lowerBps": 0,
-          "upperBps": 25,
-          "probabilityPct": 0.44
-        },
-        {
-          "lowerBps": 25,
-          "upperBps": 50,
           "probabilityPct": 0.54
-        },
-        {
-          "lowerBps": 50,
-          "upperBps": 75,
-          "probabilityPct": 0.67
-        },
-        {
-          "lowerBps": 75,
-          "upperBps": 100,
-          "probabilityPct": 0.83
-        },
-        {
-          "lowerBps": 100,
-          "upperBps": 125,
-          "probabilityPct": 1.04
-        },
-        {
-          "lowerBps": 125,
-          "upperBps": 150,
-          "probabilityPct": 1.26
-        },
-        {
-          "lowerBps": 150,
-          "upperBps": 175,
-          "probabilityPct": 1.46
-        },
-        {
-          "lowerBps": 175,
-          "upperBps": 200,
-          "probabilityPct": 1.62
-        },
-        {
-          "lowerBps": 200,
-          "upperBps": 225,
-          "probabilityPct": 1.72
-        },
-        {
-          "lowerBps": 225,
-          "upperBps": 250,
-          "probabilityPct": 1.78
-        },
-        {
-          "lowerBps": 250,
-          "upperBps": 275,
-          "probabilityPct": 1.87
-        },
-        {
-          "lowerBps": 275,
-          "upperBps": 300,
-          "probabilityPct": 2.08
-        },
-        {
-          "lowerBps": 300,
-          "upperBps": 325,
-          "probabilityPct": 2.52
-        },
-        {
-          "lowerBps": 325,
-          "upperBps": 350,
-          "probabilityPct": 3.27
-        },
-        {
-          "lowerBps": 350,
-          "upperBps": 375,
-          "probabilityPct": 4.32
-        },
-        {
-          "lowerBps": 375,
-          "upperBps": 400,
-          "probabilityPct": 5.53
-        },
-        {
-          "lowerBps": 400,
-          "upperBps": 425,
-          "probabilityPct": 6.69
-        },
-        {
-          "lowerBps": 425,
-          "upperBps": 450,
-          "probabilityPct": 7.51
-        },
-        {
-          "lowerBps": 450,
-          "upperBps": 475,
-          "probabilityPct": 7.79
-        },
-        {
-          "lowerBps": 475,
-          "upperBps": 500,
-          "probabilityPct": 7.46
-        },
-        {
-          "lowerBps": 500,
-          "upperBps": 525,
-          "probabilityPct": 6.63
-        },
-        {
-          "lowerBps": 525,
-          "upperBps": 550,
-          "probabilityPct": 5.52
-        },
-        {
-          "lowerBps": 550,
-          "upperBps": 575,
-          "probabilityPct": 4.38
-        },
-        {
-          "lowerBps": 575,
-          "upperBps": 600,
-          "probabilityPct": 3.41
-        },
-        {
-          "lowerBps": 600,
-          "upperBps": 625,
-          "probabilityPct": 2.69
-        },
-        {
-          "lowerBps": 625,
-          "upperBps": 650,
-          "probabilityPct": 2.2
-        },
-        {
-          "lowerBps": 650,
-          "upperBps": 675,
-          "probabilityPct": 1.88
-        },
-        {
-          "lowerBps": 675,
-          "upperBps": 700,
-          "probabilityPct": 1.66
-        },
-        {
-          "lowerBps": 700,
-          "upperBps": 725,
-          "probabilityPct": 1.46
-        },
-        {
-          "lowerBps": 725,
-          "upperBps": 750,
-          "probabilityPct": 1.27
-        },
-        {
-          "lowerBps": 750,
-          "upperBps": 775,
-          "probabilityPct": 1.07
-        },
-        {
-          "lowerBps": 775,
-          "upperBps": 800,
-          "probabilityPct": 0.87
-        },
-        {
-          "lowerBps": 800,
-          "upperBps": 825,
-          "probabilityPct": 0.69
-        },
-        {
-          "lowerBps": 825,
-          "upperBps": 850,
-          "probabilityPct": 0.54
-        },
-        {
-          "lowerBps": 850,
-          "upperBps": 875,
-          "probabilityPct": 0.42
-        },
-        {
-          "lowerBps": 875,
-          "upperBps": 900,
-          "probabilityPct": 0.34
-        }
-      ],
-      "p25Bps": 360.99,
-      "meanBps": 455.51,
-      "modeBps": 461.38,
-      "p75Bps": 551.62,
-      "probCutPct": 27.56,
-      "probHikePct": 66.9
-    },
-    {
-      "startDate": "2029-06-20",
-      "buckets": [
-        {
-          "lowerBps": 0,
-          "upperBps": 25,
-          "probabilityPct": 0.49
-        },
-        {
-          "lowerBps": 25,
-          "upperBps": 50,
-          "probabilityPct": 0.59
         },
         {
           "lowerBps": 50,
@@ -1278,17 +901,203 @@
         {
           "lowerBps": 75,
           "upperBps": 100,
-          "probabilityPct": 0.87
+          "probabilityPct": 0.92
         },
         {
           "lowerBps": 100,
           "upperBps": 125,
-          "probabilityPct": 1.06
+          "probabilityPct": 1.13
         },
         {
           "lowerBps": 125,
           "upperBps": 150,
-          "probabilityPct": 1.24
+          "probabilityPct": 1.32
+        },
+        {
+          "lowerBps": 150,
+          "upperBps": 175,
+          "probabilityPct": 1.46
+        },
+        {
+          "lowerBps": 175,
+          "upperBps": 200,
+          "probabilityPct": 1.54
+        },
+        {
+          "lowerBps": 200,
+          "upperBps": 225,
+          "probabilityPct": 1.56
+        },
+        {
+          "lowerBps": 225,
+          "upperBps": 250,
+          "probabilityPct": 1.59
+        },
+        {
+          "lowerBps": 250,
+          "upperBps": 275,
+          "probabilityPct": 1.72
+        },
+        {
+          "lowerBps": 275,
+          "upperBps": 300,
+          "probabilityPct": 2.06
+        },
+        {
+          "lowerBps": 300,
+          "upperBps": 325,
+          "probabilityPct": 2.72
+        },
+        {
+          "lowerBps": 325,
+          "upperBps": 350,
+          "probabilityPct": 3.72
+        },
+        {
+          "lowerBps": 350,
+          "upperBps": 375,
+          "probabilityPct": 5
+        },
+        {
+          "lowerBps": 375,
+          "upperBps": 400,
+          "probabilityPct": 6.32
+        },
+        {
+          "lowerBps": 400,
+          "upperBps": 425,
+          "probabilityPct": 7.39
+        },
+        {
+          "lowerBps": 425,
+          "upperBps": 450,
+          "probabilityPct": 7.96
+        },
+        {
+          "lowerBps": 450,
+          "upperBps": 475,
+          "probabilityPct": 7.89
+        },
+        {
+          "lowerBps": 475,
+          "upperBps": 500,
+          "probabilityPct": 7.25
+        },
+        {
+          "lowerBps": 500,
+          "upperBps": 525,
+          "probabilityPct": 6.26
+        },
+        {
+          "lowerBps": 525,
+          "upperBps": 550,
+          "probabilityPct": 5.18
+        },
+        {
+          "lowerBps": 550,
+          "upperBps": 575,
+          "probabilityPct": 4.21
+        },
+        {
+          "lowerBps": 575,
+          "upperBps": 600,
+          "probabilityPct": 3.42
+        },
+        {
+          "lowerBps": 600,
+          "upperBps": 625,
+          "probabilityPct": 2.81
+        },
+        {
+          "lowerBps": 625,
+          "upperBps": 650,
+          "probabilityPct": 2.31
+        },
+        {
+          "lowerBps": 650,
+          "upperBps": 675,
+          "probabilityPct": 1.89
+        },
+        {
+          "lowerBps": 675,
+          "upperBps": 700,
+          "probabilityPct": 1.52
+        },
+        {
+          "lowerBps": 700,
+          "upperBps": 725,
+          "probabilityPct": 1.21
+        },
+        {
+          "lowerBps": 725,
+          "upperBps": 750,
+          "probabilityPct": 0.97
+        },
+        {
+          "lowerBps": 750,
+          "upperBps": 775,
+          "probabilityPct": 0.8
+        },
+        {
+          "lowerBps": 775,
+          "upperBps": 800,
+          "probabilityPct": 0.68
+        },
+        {
+          "lowerBps": 800,
+          "upperBps": 825,
+          "probabilityPct": 0.6
+        },
+        {
+          "lowerBps": 825,
+          "upperBps": 850,
+          "probabilityPct": 0.53
+        },
+        {
+          "lowerBps": 850,
+          "upperBps": 875,
+          "probabilityPct": 0.47
+        }
+      ],
+      "p25Bps": 360.49,
+      "meanBps": 448.98,
+      "modeBps": 447.07,
+      "p75Bps": 543.17,
+      "probCutPct": 28.06,
+      "probHikePct": 65.62
+    },
+    {
+      "startDate": "2029-03-21",
+      "buckets": [
+        {
+          "lowerBps": 0,
+          "upperBps": 25,
+          "probabilityPct": 0.48
+        },
+        {
+          "lowerBps": 25,
+          "upperBps": 50,
+          "probabilityPct": 0.57
+        },
+        {
+          "lowerBps": 50,
+          "upperBps": 75,
+          "probabilityPct": 0.69
+        },
+        {
+          "lowerBps": 75,
+          "upperBps": 100,
+          "probabilityPct": 0.85
+        },
+        {
+          "lowerBps": 100,
+          "upperBps": 125,
+          "probabilityPct": 1.03
+        },
+        {
+          "lowerBps": 125,
+          "upperBps": 150,
+          "probabilityPct": 1.23
         },
         {
           "lowerBps": 150,
@@ -1303,178 +1112,173 @@
         {
           "lowerBps": 200,
           "upperBps": 225,
-          "probabilityPct": 1.7
+          "probabilityPct": 1.67
         },
         {
           "lowerBps": 225,
           "upperBps": 250,
-          "probabilityPct": 1.82
+          "probabilityPct": 1.76
         },
         {
           "lowerBps": 250,
           "upperBps": 275,
-          "probabilityPct": 2
+          "probabilityPct": 1.92
         },
         {
           "lowerBps": 275,
           "upperBps": 300,
-          "probabilityPct": 2.31
+          "probabilityPct": 2.25
         },
         {
           "lowerBps": 300,
           "upperBps": 325,
-          "probabilityPct": 2.84
+          "probabilityPct": 2.85
         },
         {
           "lowerBps": 325,
           "upperBps": 350,
-          "probabilityPct": 3.61
+          "probabilityPct": 3.77
         },
         {
           "lowerBps": 350,
           "upperBps": 375,
-          "probabilityPct": 4.58
+          "probabilityPct": 4.95
         },
         {
           "lowerBps": 375,
           "upperBps": 400,
-          "probabilityPct": 5.63
+          "probabilityPct": 6.18
         },
         {
           "lowerBps": 400,
           "upperBps": 425,
-          "probabilityPct": 6.55
+          "probabilityPct": 7.19
         },
         {
           "lowerBps": 425,
           "upperBps": 450,
-          "probabilityPct": 7.14
+          "probabilityPct": 7.73
         },
         {
           "lowerBps": 450,
           "upperBps": 475,
-          "probabilityPct": 7.25
+          "probabilityPct": 7.67
         },
         {
           "lowerBps": 475,
           "upperBps": 500,
-          "probabilityPct": 6.87
+          "probabilityPct": 7.03
         },
         {
           "lowerBps": 500,
           "upperBps": 525,
-          "probabilityPct": 6.1
+          "probabilityPct": 6.01
         },
         {
           "lowerBps": 525,
           "upperBps": 550,
-          "probabilityPct": 5.14
+          "probabilityPct": 4.88
         },
         {
           "lowerBps": 550,
           "upperBps": 575,
-          "probabilityPct": 4.18
+          "probabilityPct": 3.87
         },
         {
           "lowerBps": 575,
           "upperBps": 600,
-          "probabilityPct": 3.37
+          "probabilityPct": 3.1
         },
         {
           "lowerBps": 600,
           "upperBps": 625,
-          "probabilityPct": 2.75
+          "probabilityPct": 2.58
         },
         {
           "lowerBps": 625,
           "upperBps": 650,
-          "probabilityPct": 2.31
+          "probabilityPct": 2.23
         },
         {
           "lowerBps": 650,
           "upperBps": 675,
-          "probabilityPct": 2.01
+          "probabilityPct": 1.98
         },
         {
           "lowerBps": 675,
           "upperBps": 700,
-          "probabilityPct": 1.77
+          "probabilityPct": 1.75
         },
         {
           "lowerBps": 700,
           "upperBps": 725,
-          "probabilityPct": 1.55
+          "probabilityPct": 1.5
         },
         {
           "lowerBps": 725,
           "upperBps": 750,
-          "probabilityPct": 1.33
+          "probabilityPct": 1.24
         },
         {
           "lowerBps": 750,
           "upperBps": 775,
-          "probabilityPct": 1.12
+          "probabilityPct": 0.99
         },
         {
           "lowerBps": 775,
           "upperBps": 800,
-          "probabilityPct": 0.91
+          "probabilityPct": 0.76
         },
         {
           "lowerBps": 800,
           "upperBps": 825,
-          "probabilityPct": 0.73
+          "probabilityPct": 0.58
         },
         {
           "lowerBps": 825,
           "upperBps": 850,
-          "probabilityPct": 0.58
+          "probabilityPct": 0.44
         },
         {
           "lowerBps": 850,
           "upperBps": 875,
-          "probabilityPct": 0.46
+          "probabilityPct": 0.34
         },
         {
           "lowerBps": 875,
           "upperBps": 900,
-          "probabilityPct": 0.36
-        },
-        {
-          "lowerBps": 900,
-          "upperBps": 925,
-          "probabilityPct": 0.29
+          "probabilityPct": 0.28
         }
       ],
-      "p25Bps": 351.91,
-      "meanBps": 454.06,
-      "modeBps": 455.43,
-      "p75Bps": 555.69,
-      "probCutPct": 29.27,
-      "probHikePct": 65.1
+      "p25Bps": 353.53,
+      "meanBps": 447.58,
+      "modeBps": 447.19,
+      "p75Bps": 544.35,
+      "probCutPct": 29.32,
+      "probHikePct": 64.5
     },
     {
-      "startDate": "2029-09-19",
+      "startDate": "2029-06-20",
       "buckets": [
         {
           "lowerBps": 0,
           "upperBps": 25,
-          "probabilityPct": 0.71
+          "probabilityPct": 0.62
         },
         {
           "lowerBps": 25,
           "upperBps": 50,
-          "probabilityPct": 0.85
+          "probabilityPct": 0.74
         },
         {
           "lowerBps": 50,
           "upperBps": 75,
-          "probabilityPct": 0.97
+          "probabilityPct": 0.86
         },
         {
           "lowerBps": 75,
           "upperBps": 100,
-          "probabilityPct": 1.07
+          "probabilityPct": 1
         },
         {
           "lowerBps": 100,
@@ -1484,132 +1288,132 @@
         {
           "lowerBps": 125,
           "upperBps": 150,
-          "probabilityPct": 1.14
+          "probabilityPct": 1.25
         },
         {
           "lowerBps": 150,
           "upperBps": 175,
-          "probabilityPct": 1.14
+          "probabilityPct": 1.36
         },
         {
           "lowerBps": 175,
           "upperBps": 200,
-          "probabilityPct": 1.15
+          "probabilityPct": 1.44
         },
         {
           "lowerBps": 200,
           "upperBps": 225,
-          "probabilityPct": 1.24
+          "probabilityPct": 1.52
         },
         {
           "lowerBps": 225,
           "upperBps": 250,
-          "probabilityPct": 1.46
+          "probabilityPct": 1.65
         },
         {
           "lowerBps": 250,
           "upperBps": 275,
-          "probabilityPct": 1.89
+          "probabilityPct": 1.88
         },
         {
           "lowerBps": 275,
           "upperBps": 300,
-          "probabilityPct": 2.55
+          "probabilityPct": 2.32
         },
         {
           "lowerBps": 300,
           "upperBps": 325,
-          "probabilityPct": 3.44
+          "probabilityPct": 3.01
         },
         {
           "lowerBps": 325,
           "upperBps": 350,
-          "probabilityPct": 4.48
+          "probabilityPct": 3.96
         },
         {
           "lowerBps": 350,
           "upperBps": 375,
-          "probabilityPct": 5.51
+          "probabilityPct": 5.08
         },
         {
           "lowerBps": 375,
           "upperBps": 400,
-          "probabilityPct": 6.35
+          "probabilityPct": 6.19
         },
         {
           "lowerBps": 400,
           "upperBps": 425,
-          "probabilityPct": 6.84
+          "probabilityPct": 7.05
         },
         {
           "lowerBps": 425,
           "upperBps": 450,
-          "probabilityPct": 6.89
+          "probabilityPct": 7.48
         },
         {
           "lowerBps": 450,
           "upperBps": 475,
-          "probabilityPct": 6.53
+          "probabilityPct": 7.37
         },
         {
           "lowerBps": 475,
           "upperBps": 500,
-          "probabilityPct": 5.87
+          "probabilityPct": 6.77
         },
         {
           "lowerBps": 500,
           "upperBps": 525,
-          "probabilityPct": 5.08
+          "probabilityPct": 5.85
         },
         {
           "lowerBps": 525,
           "upperBps": 550,
-          "probabilityPct": 4.31
+          "probabilityPct": 4.82
         },
         {
           "lowerBps": 550,
           "upperBps": 575,
-          "probabilityPct": 3.66
+          "probabilityPct": 3.87
         },
         {
           "lowerBps": 575,
           "upperBps": 600,
-          "probabilityPct": 3.17
+          "probabilityPct": 3.11
         },
         {
           "lowerBps": 600,
           "upperBps": 625,
-          "probabilityPct": 2.8
+          "probabilityPct": 2.55
         },
         {
           "lowerBps": 625,
           "upperBps": 650,
-          "probabilityPct": 2.5
+          "probabilityPct": 2.15
         },
         {
           "lowerBps": 650,
           "upperBps": 675,
-          "probabilityPct": 2.21
+          "probabilityPct": 1.86
         },
         {
           "lowerBps": 675,
           "upperBps": 700,
-          "probabilityPct": 1.91
+          "probabilityPct": 1.62
         },
         {
           "lowerBps": 700,
           "upperBps": 725,
-          "probabilityPct": 1.6
+          "probabilityPct": 1.4
         },
         {
           "lowerBps": 725,
           "upperBps": 750,
-          "probabilityPct": 1.3
+          "probabilityPct": 1.19
         },
         {
           "lowerBps": 750,
           "upperBps": 775,
-          "probabilityPct": 1.04
+          "probabilityPct": 0.99
         },
         {
           "lowerBps": 775,
@@ -1629,7 +1433,203 @@
         {
           "lowerBps": 850,
           "upperBps": 875,
-          "probabilityPct": 0.45
+          "probabilityPct": 0.43
+        },
+        {
+          "lowerBps": 875,
+          "upperBps": 900,
+          "probabilityPct": 0.35
+        },
+        {
+          "lowerBps": 900,
+          "upperBps": 925,
+          "probabilityPct": 0.3
+        }
+      ],
+      "p25Bps": 348.57,
+      "meanBps": 447.06,
+      "modeBps": 444.78,
+      "p75Bps": 545.19,
+      "probCutPct": 30.34,
+      "probHikePct": 63.48
+    },
+    {
+      "startDate": "2029-09-19",
+      "buckets": [
+        {
+          "lowerBps": 0,
+          "upperBps": 25,
+          "probabilityPct": 0.71
+        },
+        {
+          "lowerBps": 25,
+          "upperBps": 50,
+          "probabilityPct": 0.85
+        },
+        {
+          "lowerBps": 50,
+          "upperBps": 75,
+          "probabilityPct": 0.98
+        },
+        {
+          "lowerBps": 75,
+          "upperBps": 100,
+          "probabilityPct": 1.08
+        },
+        {
+          "lowerBps": 100,
+          "upperBps": 125,
+          "probabilityPct": 1.16
+        },
+        {
+          "lowerBps": 125,
+          "upperBps": 150,
+          "probabilityPct": 1.19
+        },
+        {
+          "lowerBps": 150,
+          "upperBps": 175,
+          "probabilityPct": 1.21
+        },
+        {
+          "lowerBps": 175,
+          "upperBps": 200,
+          "probabilityPct": 1.25
+        },
+        {
+          "lowerBps": 200,
+          "upperBps": 225,
+          "probabilityPct": 1.36
+        },
+        {
+          "lowerBps": 225,
+          "upperBps": 250,
+          "probabilityPct": 1.6
+        },
+        {
+          "lowerBps": 250,
+          "upperBps": 275,
+          "probabilityPct": 2.04
+        },
+        {
+          "lowerBps": 275,
+          "upperBps": 300,
+          "probabilityPct": 2.7
+        },
+        {
+          "lowerBps": 300,
+          "upperBps": 325,
+          "probabilityPct": 3.58
+        },
+        {
+          "lowerBps": 325,
+          "upperBps": 350,
+          "probabilityPct": 4.58
+        },
+        {
+          "lowerBps": 350,
+          "upperBps": 375,
+          "probabilityPct": 5.57
+        },
+        {
+          "lowerBps": 375,
+          "upperBps": 400,
+          "probabilityPct": 6.37
+        },
+        {
+          "lowerBps": 400,
+          "upperBps": 425,
+          "probabilityPct": 6.82
+        },
+        {
+          "lowerBps": 425,
+          "upperBps": 450,
+          "probabilityPct": 6.85
+        },
+        {
+          "lowerBps": 450,
+          "upperBps": 475,
+          "probabilityPct": 6.49
+        },
+        {
+          "lowerBps": 475,
+          "upperBps": 500,
+          "probabilityPct": 5.84
+        },
+        {
+          "lowerBps": 500,
+          "upperBps": 525,
+          "probabilityPct": 5.05
+        },
+        {
+          "lowerBps": 525,
+          "upperBps": 550,
+          "probabilityPct": 4.27
+        },
+        {
+          "lowerBps": 550,
+          "upperBps": 575,
+          "probabilityPct": 3.61
+        },
+        {
+          "lowerBps": 575,
+          "upperBps": 600,
+          "probabilityPct": 3.08
+        },
+        {
+          "lowerBps": 600,
+          "upperBps": 625,
+          "probabilityPct": 2.68
+        },
+        {
+          "lowerBps": 625,
+          "upperBps": 650,
+          "probabilityPct": 2.35
+        },
+        {
+          "lowerBps": 650,
+          "upperBps": 675,
+          "probabilityPct": 2.06
+        },
+        {
+          "lowerBps": 675,
+          "upperBps": 700,
+          "probabilityPct": 1.78
+        },
+        {
+          "lowerBps": 700,
+          "upperBps": 725,
+          "probabilityPct": 1.51
+        },
+        {
+          "lowerBps": 725,
+          "upperBps": 750,
+          "probabilityPct": 1.25
+        },
+        {
+          "lowerBps": 750,
+          "upperBps": 775,
+          "probabilityPct": 1.01
+        },
+        {
+          "lowerBps": 775,
+          "upperBps": 800,
+          "probabilityPct": 0.82
+        },
+        {
+          "lowerBps": 800,
+          "upperBps": 825,
+          "probabilityPct": 0.66
+        },
+        {
+          "lowerBps": 825,
+          "upperBps": 850,
+          "probabilityPct": 0.54
+        },
+        {
+          "lowerBps": 850,
+          "upperBps": 875,
+          "probabilityPct": 0.46
         },
         {
           "lowerBps": 875,
@@ -1639,30 +1639,25 @@
         {
           "lowerBps": 900,
           "upperBps": 925,
-          "probabilityPct": 0.37
+          "probabilityPct": 0.36
         },
         {
           "lowerBps": 925,
           "upperBps": 950,
-          "probabilityPct": 0.35
+          "probabilityPct": 0.33
         },
         {
           "lowerBps": 950,
           "upperBps": 975,
-          "probabilityPct": 0.34
-        },
-        {
-          "lowerBps": 975,
-          "upperBps": 1000,
-          "probabilityPct": 0.32
+          "probabilityPct": 0.31
         }
       ],
-      "p25Bps": 345.79,
-      "meanBps": 454.08,
-      "modeBps": 427.95,
-      "p75Bps": 561.81,
-      "probCutPct": 31.34,
-      "probHikePct": 62.32
+      "p25Bps": 339.22,
+      "meanBps": 447.01,
+      "modeBps": 426.89,
+      "p75Bps": 554.17,
+      "probCutPct": 32.67,
+      "probHikePct": 60.97
     },
     {
       "startDate": "2029-12-19",
@@ -1670,12 +1665,12 @@
         {
           "lowerBps": 0,
           "upperBps": 25,
-          "probabilityPct": 1.13
+          "probabilityPct": 1.15
         },
         {
           "lowerBps": 25,
           "upperBps": 50,
-          "probabilityPct": 1.43
+          "probabilityPct": 1.44
         },
         {
           "lowerBps": 50,
@@ -1685,230 +1680,215 @@
         {
           "lowerBps": 75,
           "upperBps": 100,
-          "probabilityPct": 2.2
+          "probabilityPct": 2.17
         },
         {
           "lowerBps": 100,
           "upperBps": 125,
-          "probabilityPct": 2.66
+          "probabilityPct": 2.59
         },
         {
           "lowerBps": 125,
           "upperBps": 150,
-          "probabilityPct": 3.13
+          "probabilityPct": 3.01
         },
         {
           "lowerBps": 150,
           "upperBps": 175,
-          "probabilityPct": 3.58
+          "probabilityPct": 3.4
         },
         {
           "lowerBps": 175,
           "upperBps": 200,
-          "probabilityPct": 3.95
+          "probabilityPct": 3.72
         },
         {
           "lowerBps": 200,
           "upperBps": 225,
-          "probabilityPct": 4.21
+          "probabilityPct": 3.94
         },
         {
           "lowerBps": 225,
           "upperBps": 250,
-          "probabilityPct": 4.34
+          "probabilityPct": 4.04
         },
         {
           "lowerBps": 250,
           "upperBps": 275,
-          "probabilityPct": 4.33
+          "probabilityPct": 4.03
         },
         {
           "lowerBps": 275,
           "upperBps": 300,
-          "probabilityPct": 4.19
+          "probabilityPct": 3.9
         },
         {
           "lowerBps": 300,
           "upperBps": 325,
-          "probabilityPct": 3.96
+          "probabilityPct": 3.68
         },
         {
           "lowerBps": 325,
           "upperBps": 350,
-          "probabilityPct": 3.67
+          "probabilityPct": 3.4
         },
         {
           "lowerBps": 350,
           "upperBps": 375,
-          "probabilityPct": 3.36
+          "probabilityPct": 3.1
         },
         {
           "lowerBps": 375,
           "upperBps": 400,
-          "probabilityPct": 3.06
+          "probabilityPct": 2.81
         },
         {
           "lowerBps": 400,
           "upperBps": 425,
-          "probabilityPct": 2.79
+          "probabilityPct": 2.55
         },
         {
           "lowerBps": 425,
           "upperBps": 450,
-          "probabilityPct": 2.55
+          "probabilityPct": 2.32
         },
         {
           "lowerBps": 450,
           "upperBps": 475,
-          "probabilityPct": 2.35
+          "probabilityPct": 2.13
         },
         {
           "lowerBps": 475,
           "upperBps": 500,
-          "probabilityPct": 2.17
+          "probabilityPct": 1.99
         },
         {
           "lowerBps": 500,
           "upperBps": 525,
-          "probabilityPct": 2.03
+          "probabilityPct": 1.87
         },
         {
           "lowerBps": 525,
           "upperBps": 550,
-          "probabilityPct": 1.91
+          "probabilityPct": 1.79
         },
         {
           "lowerBps": 550,
           "upperBps": 575,
-          "probabilityPct": 1.82
+          "probabilityPct": 1.73
         },
         {
           "lowerBps": 575,
           "upperBps": 600,
-          "probabilityPct": 1.74
+          "probabilityPct": 1.7
         },
         {
           "lowerBps": 600,
           "upperBps": 625,
-          "probabilityPct": 1.68
+          "probabilityPct": 1.7
         },
         {
           "lowerBps": 625,
           "upperBps": 650,
-          "probabilityPct": 1.64
+          "probabilityPct": 1.72
         },
         {
           "lowerBps": 650,
           "upperBps": 675,
-          "probabilityPct": 1.6
+          "probabilityPct": 1.76
         },
         {
           "lowerBps": 675,
           "upperBps": 700,
-          "probabilityPct": 1.57
+          "probabilityPct": 1.82
         },
         {
           "lowerBps": 700,
           "upperBps": 725,
-          "probabilityPct": 1.54
+          "probabilityPct": 1.89
         },
         {
           "lowerBps": 725,
           "upperBps": 750,
-          "probabilityPct": 1.51
+          "probabilityPct": 1.94
         },
         {
           "lowerBps": 750,
           "upperBps": 775,
-          "probabilityPct": 1.47
+          "probabilityPct": 1.98
         },
         {
           "lowerBps": 775,
           "upperBps": 800,
-          "probabilityPct": 1.42
+          "probabilityPct": 1.98
         },
         {
           "lowerBps": 800,
           "upperBps": 825,
-          "probabilityPct": 1.35
+          "probabilityPct": 1.94
         },
         {
           "lowerBps": 825,
           "upperBps": 850,
-          "probabilityPct": 1.27
+          "probabilityPct": 1.85
         },
         {
           "lowerBps": 850,
           "upperBps": 875,
-          "probabilityPct": 1.19
+          "probabilityPct": 1.71
         },
         {
           "lowerBps": 875,
           "upperBps": 900,
-          "probabilityPct": 1.09
+          "probabilityPct": 1.54
         },
         {
           "lowerBps": 900,
           "upperBps": 925,
-          "probabilityPct": 0.99
+          "probabilityPct": 1.34
         },
         {
           "lowerBps": 925,
           "upperBps": 950,
-          "probabilityPct": 0.88
+          "probabilityPct": 1.14
         },
         {
           "lowerBps": 950,
           "upperBps": 975,
-          "probabilityPct": 0.78
+          "probabilityPct": 0.94
         },
         {
           "lowerBps": 975,
           "upperBps": 1000,
-          "probabilityPct": 0.68
+          "probabilityPct": 0.75
         },
         {
           "lowerBps": 1000,
           "upperBps": 1025,
-          "probabilityPct": 0.6
+          "probabilityPct": 0.59
         },
         {
           "lowerBps": 1025,
           "upperBps": 1050,
-          "probabilityPct": 0.51
+          "probabilityPct": 0.46
         },
         {
           "lowerBps": 1050,
           "upperBps": 1075,
-          "probabilityPct": 0.44
+          "probabilityPct": 0.35
         },
         {
           "lowerBps": 1075,
           "upperBps": 1100,
-          "probabilityPct": 0.38
-        },
-        {
-          "lowerBps": 1100,
-          "upperBps": 1125,
-          "probabilityPct": 0.33
-        },
-        {
-          "lowerBps": 1125,
-          "upperBps": 1150,
-          "probabilityPct": 0.28
-        },
-        {
-          "lowerBps": 1150,
-          "upperBps": 1175,
-          "probabilityPct": 0.24
+          "probabilityPct": 0.27
         }
       ],
-      "p25Bps": 195.14,
-      "meanBps": 454,
-      "modeBps": 247.56,
-      "p75Bps": 610.7,
-      "probCutPct": 53.85,
-      "probHikePct": 43.09
+      "p25Bps": 199.53,
+      "meanBps": 447,
+      "modeBps": 246.22,
+      "p75Bps": 671.67,
+      "probCutPct": 51.16,
+      "probHikePct": 46.03
     }
   ]
 }
