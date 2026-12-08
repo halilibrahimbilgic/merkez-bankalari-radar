@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T16:32:04.189Z",
+  "fetchedAt": "2026-12-08T03:32:10.499Z",
   "statements": [
     {
       "meetingId": "boe-2025-12-18",
@@ -1475,6 +1475,20 @@
         "promptVersion": "2",
         "summarizedAt": "2026-11-03T03:32:44.977Z"
       }
+    },
+    {
+      "meetingId": "rba-2026-12-08",
+      "bankCode": "rba",
+      "urls": {
+        "en": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
+      },
+      "langs": [
+        "en"
+      ],
+      "publishable": true,
+      "fetchedAt": "2026-12-08T03:32:10.497Z",
+      "rate": 4.85,
+      "previousId": "rba-2026-11-03"
     },
     {
       "meetingId": "tcmb-2025-12-11",
