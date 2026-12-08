@@ -1,6 +1,35 @@
 {
-  "fetchedAt": "2026-12-04T05:03:19.089Z",
+  "fetchedAt": "2026-12-08T16:10:11.954Z",
   "speeches": [
+    {
+      "id": "20261208-hearing-committee-economic-and-monetary-affairs-european-parliament",
+      "contextEn": "Speech by Ms Christine Lagarde, President of the European Central Bank, at the Hearing of the Committee on Economic and Monetary Affairs of the European Parliament, Brussels, 30 November 2026.",
+      "textLicense": "ecb",
+      "bankCode": "ecb",
+      "speakerName": "Christine Lagarde",
+      "title": "Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+      "speechDate": "2026-12-08",
+      "sourceUrl": "https://www.bis.org/speeches/20261208-hearing-committee-economic-and-monetary-affairs-european-parliament"
+    },
+    {
+      "id": "20261208-supervision-and-regulation",
+      "contextEn": "Speech by Ms Michelle W Bowman, Vice Chair for Supervision of the Board of Governors of the Federal Reserve System, before the Committee on Financial Services, US House of Representatives, Washington DC, 1 December 2026.",
+      "textLicense": "frb-public-domain",
+      "bankCode": "fed",
+      "speakerName": "Michelle W Bowman",
+      "title": "Supervision and regulation",
+      "speechDate": "2026-12-08",
+      "sourceUrl": "https://www.bis.org/speeches/20261208-supervision-and-regulation"
+    },
+    {
+      "id": "20261208-sparks-catching-and-damp-squibs-where-could-we-be-really-wrong",
+      "contextEn": "Speech by Ms Sarah Breeden, Deputy Governor for Financial Stability of the Bank of England, at the Society of Professional Economists Annual Conference, London, 1 December 2026.",
+      "bankCode": "boe",
+      "speakerName": "Sarah Breeden",
+      "title": "Sparks catching and damp squibs - where could we be really wrong?",
+      "speechDate": "2026-12-08",
+      "sourceUrl": "https://www.bis.org/speeches/20261208-sparks-catching-and-damp-squibs-where-could-we-be-really-wrong"
+    },
     {
       "id": "20261203-resilience-age-shocks-lessons-central-and-eastern-europe",
       "contextEn": "Speech by Mr Boris Vujčić, Vice-President of the European Central Bank, at the Conference on European Economic Integration (CEEI) 2026, Vienna, 24 November 2026.",
@@ -39,6 +68,15 @@
       "title": "The US economy in global context",
       "speechDate": "2026-12-03",
       "sourceUrl": "https://www.bis.org/speeches/20261203-us-economy-global-context"
+    },
+    {
+      "id": "20261208-experience-central-bank-management-during-wartime-context-economic-and-financial-ties-spillovers-and-global-shocks",
+      "contextEn": "Address by Andriy Pyshnyy, Governor of the National Bank of Ukraine, at the European Central Bank General Council seminar “Economic and financial ties and spillovers between EU (potential) candidates and the euro area/EU”, Frankfurt am Main, 26 November 2026.",
+      "bankCode": "ecb",
+      "speakerName": "Andriy Pyshnyy",
+      "title": "Experience in central bank management during wartime in the context of economic and financial ties, spillovers, and global shocks from Ukraine’s perspective",
+      "speechDate": "2026-11-30",
+      "sourceUrl": "https://www.bis.org/speeches/20261208-experience-central-bank-management-during-wartime-context-economic-and-financial-ties-spillovers-and-global-shocks"
     },
     {
       "id": "20261126-investing-americas-underserved-communities",
