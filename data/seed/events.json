@@ -1,16 +1,6 @@
 {
-  "fetchedAt": "2026-12-08T16:09:41.823Z",
+  "fetchedAt": "2026-12-09T05:02:53.553Z",
   "events": [
-    {
-      "id": "ecb-2026-12-07-hqwkl1",
-      "bankCode": "ecb",
-      "at": "2026-12-07T15:45:00.000Z",
-      "timeTbd": false,
-      "kind": "speech",
-      "speaker": "Claudia Buch",
-      "title": "Opening remarks and participation in panel by Ms Buch at 5th CEPR Paris Symposium in Paris, France",
-      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
-    },
     {
       "id": "ecb-2026-12-09-ydydng",
       "bankCode": "ecb",
@@ -109,6 +99,15 @@
       "kind": "cpi",
       "title": "CPI",
       "url": "https://www.stat.go.jp/english/data/cpi/1582.html"
+    },
+    {
+      "id": "fed-2026-12-30-1vp5sqm",
+      "bankCode": "fed",
+      "at": "2026-12-30T19:00:00.000Z",
+      "timeTbd": false,
+      "kind": "minutes",
+      "title": "FOMC Minutes",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
     }
   ]
 }
