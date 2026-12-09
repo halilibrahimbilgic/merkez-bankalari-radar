@@ -1019,8 +1019,11 @@
       "meetingAt": "2026-12-09T19:00:00.000Z",
       "timeTbd": false,
       "type": "projections",
-      "status": "scheduled",
-      "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      "status": "done",
+      "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "decisionRate": 4.25,
+      "decisionRateLower": 4,
+      "previousRate": 4
     },
     {
       "id": "tcmb-2026-12-10",
