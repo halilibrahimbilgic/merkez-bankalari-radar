@@ -1,6 +1,65 @@
 {
-  "fetchedAt": "2026-12-08T16:10:11.954Z",
+  "fetchedAt": "2026-12-10T20:31:29.772Z",
   "speeches": [
+    {
+      "id": "20261210-statement-european-central-bank-general-council-seminar",
+      "contextEn": "Statement by Mr Gent Sejko, Governor of the Bank of Albania, at the European Central Bank General Council Seminar, Frankfurt am Main, 26 November 2026.",
+      "bankCode": "ecb",
+      "speakerName": "Gent Sejko",
+      "title": "Statement - European Central Bank General Council Seminar",
+      "speechDate": "2026-12-10",
+      "sourceUrl": "https://www.bis.org/speeches/20261210-statement-european-central-bank-general-council-seminar"
+    },
+    {
+      "id": "20261210-hearing-committee-economic-and-monetary-affairs-european-parliament",
+      "contextEn": "Introductory statement by Prof Claudia Buch, Chair of the Supervisory Board of the European Central Bank, at the Hearing of the Committee on Economic and Monetary Affairs of the European Parliament, Brussels, 1 December 2026.",
+      "textLicense": "ecb",
+      "bankCode": "ecb",
+      "speakerName": "Claudia Buch",
+      "title": "Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+      "speechDate": "2026-12-10",
+      "sourceUrl": "https://www.bis.org/speeches/20261210-hearing-committee-economic-and-monetary-affairs-european-parliament"
+    },
+    {
+      "id": "20261210-why-financial-literacy-matters-europes-future",
+      "contextEn": "Keynote speech by Ms Christine Lagarde, President of the European Central Bank, at EMERGE Europe 2026, hosted by the Financial Health Network, Amsterdam, 2 December 2026.",
+      "textLicense": "ecb",
+      "bankCode": "ecb",
+      "speakerName": "Christine Lagarde",
+      "title": "Why financial literacy matters for Europe’s future",
+      "speechDate": "2026-12-10",
+      "sourceUrl": "https://www.bis.org/speeches/20261210-why-financial-literacy-matters-europes-future"
+    },
+    {
+      "id": "20261210-japans-economy-and-monetary-policy",
+      "contextEn": "Speech by Mr Kazuo Ueda, Governor of the Bank of Japan, at a meeting with business leaders, Nagoya, 30 November 2026.",
+      "textLicense": "boj",
+      "bankCode": "boj",
+      "speakerName": "Kazuo Ueda",
+      "title": "Japan's economy and monetary policy",
+      "speechDate": "2026-12-10",
+      "sourceUrl": "https://www.bis.org/speeches/20261210-japans-economy-and-monetary-policy"
+    },
+    {
+      "id": "20261210-euro-yield-curve-2026-versus-2019",
+      "contextEn": "Guest lecture by Philip R Lane, Member of the Executive Board of the European Central Bank, at the Frankfurt School of Finance &amp; Management, Frankfurt am Main, 2 December 2026.",
+      "textLicense": "ecb",
+      "bankCode": "ecb",
+      "speakerName": "Philip R Lane",
+      "title": "The euro yield curve - 2026 versus 2019",
+      "speechDate": "2026-12-10",
+      "sourceUrl": "https://www.bis.org/speeches/20261210-euro-yield-curve-2026-versus-2019"
+    },
+    {
+      "id": "20261210-effective-macroprudential-policy-uncertain-world",
+      "contextEn": "Speech by Mr Boris Vujčić, Vice-President of the European Central Bank, at the ECB Conference on Financial Stability and Macroprudential Policy 2026, Frankfurt am Main, 2 December 2026.",
+      "textLicense": "ecb",
+      "bankCode": "ecb",
+      "speakerName": "Boris Vujčić",
+      "title": "Effective macroprudential policy in an uncertain world",
+      "speechDate": "2026-12-10",
+      "sourceUrl": "https://www.bis.org/speeches/20261210-effective-macroprudential-policy-uncertain-world"
+    },
     {
       "id": "20261208-hearing-committee-economic-and-monetary-affairs-european-parliament",
       "contextEn": "Speech by Ms Christine Lagarde, President of the European Central Bank, at the Hearing of the Committee on Economic and Monetary Affairs of the European Parliament, Brussels, 30 November 2026.",

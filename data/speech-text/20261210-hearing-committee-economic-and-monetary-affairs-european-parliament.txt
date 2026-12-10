@@ -1,0 +1,297 @@
+SPEECH
+Hearing of the Committee on Economic and
+Monetary Affairs of the European Parliament
+Introductory statement by Claudia Buch, Chair of the Supervisory
+Board of the ECB, at the Hearing of the Committee on Economic
+and Monetary Affairs of the European Parliament
+Brussels, 1 December 2026
+In November the ECB published the results of this year’s Supervisory Review and Evaluation Process
+(SREP), together with its supervisory priorities for 2027-29.[ ] The euro area banking sector remains
+broadly resilient in terms of capitalisation, liquidity and profitability. But resilience does not mean
+immunity to shocks. Banks need to be able to absorb unexpected losses and continue providing
+services, including in difficult times.
+To safeguard resilience in the most efficient, effective and risk-based way, ECB Banking Supervision is
+implementing a broad set of reforms. A package of regulatory reforms can further promote
+competitiveness through market integration and the removal of undue complexities.
+Results of the 2026 Supervisory Review and
+Evaluation Process
+The SREP assesses banks’ exposure to risks and their ability to manage risks. This year’s results
+show that the banking sector is broadly stable, reflected in an unchanged overall SREP score.[ ] At the
+same time, governance, credit risk management and operational resilience remain areas of attention
+for many banks. We address these in our supervisory priorities.
+Overall capital requirements and guidance remain broadly unchanged. For banks directly supervised
+by the ECB, the Common Equity Tier 1 (CET1) capital requirements and guidance for 2027 stand at
+11.3% of risk-weighted assets, compared with 11.2% in 2026. The average Pillar 2 requirement (P2R)
+stands at 1.2%.[ ]
+A new methodology to calculate the P2R links requirements more closely to risks and addresses
+overlaps with Pillar 1. With the implementation of Basel III, credit and operational risk are now better
+captured in Pillar 1, potentially leading to higher Pillar 1 requirements. For around two-thirds of the
+banks, however, Pillar 1 requirements remained stable or even fell. For the remaining one-third of
+banks, Pillar 1 requirements increased modestly as a result of CRR III implementing the final Basel III,
+and we addressed overlaps by lowering Pillar 2 requirements.
+With an actual aggregate CET1 capital ratio of around 16%, banks supervised by the ECB currently
+have capital levels well above the requirements, buffers and guidance applicable next year. The
+1
+2
+3
+leverage ratio provides a safeguard against excessive leverage. It stood at 5.8%, above the 3%
+minimum, and at 4.7% for global systemically important banks.[ ]
+At the current juncture, capital requirements are not constraining aggregate bank lending, which has
+instead been shaped primarily by higher risks and weaker credit demand.[ ]
+Geopolitical shocks have so far hardly affected the quality of banks’ assets. Non-performing loans
+stand at 2.2% of total loans.[ ] Nevertheless, pockets of vulnerability around commercial real estate,
+consumer credit and lending to businesses exposed to higher energy costs or supply chain disruptions
+require attention.[ ]
+Overall, the banking sector has benefited from the resilience of the economy during recent shock
+episodes. Fiscal policy, the relatively strong balance sheets of households and firms and investments
+related to artificial intelligence (AI) have supported growth. Banks’ risk weights have even declined in
+recent years.[ ]
+However, the effects of shocks on banks’ balance sheets can emerge with a considerable lag. ECB
+analysis of oil supply shocks suggests that corporate default risk can peak about a year after the
+shock.[ ]
+Moreover, the impact of future shocks on banks may be less benign, as risks to financial stability are
+currently elevated. A sudden repricing in financial markets, limited fiscal policy space to buffer shocks
+and higher financing costs could lead to an amplification of shocks in the financial system. Banks
+would be affected, not least through their exposure to non-bank financial intermediaries.[ ]
+Supervisory priorities for 2027-29
+Our supervisory priorities address the vulnerabilities of banks given the risk environment.
+Strengthening banks’ financial resilience to geopolitical risks and macro-financial shocks is our first
+priority.
+Banks need prudent lending standards and sound capital planning that take adverse scenarios into
+account. We are reviewing banks’ underwriting standards and the implementation of capital
+requirements under the revised Capital Requirements Regulation (CRR III) to ensure that risks are
+properly priced and managed. We closely monitor banks’ interlinkages with non-bank financial
+intermediaries. While the direct exposure of euro area banks to AI-related activities currently remains
+contained, we assess the dynamics of these exposures and lending standards carefully. In the area of
+climate and nature-related risks, we engage with banks on the development of prudential transition
+plans.
+Our second priority is to strengthen banks’ operational resilience and risk management, including risk
+data aggregation and risk reporting.
+Sound digitalisation strategies are key for banks’ future competitiveness. More than 90% of banks
+under our supervision use AI tools to improve efficiency and service provision.[ ]
+4
+5
+6
+7
+8
+9
+10
+11
+But banks also identify cyber risk and data security as major drivers of operational risk.[ ] Around 40%
+of the disruptions reported under the Digital Operational Resilience Act are related to third-party
+providers.[ ] Banks thus need to address weaknesses in cybersecurity, third-party risk management
+and business continuity.
+Moreover, advanced AI models can help attackers exploit cyber vulnerabilities more quickly. In July
+this year, we asked banks to develop action plans for addressing AI-enabled cybersecurity threats. We
+are now reviewing the plans, which had to be submitted by the end of October. We will share good
+practices with the industry so that they can continue strengthening their cyber resilience frameworks,
+and we will publish our overall results.[ ]
+Progress with supervisory reforms
+Good supervision is about promoting banks’ resilience in the most efficient, effective and risk-based
+way possible. This year, we have made significant progress with the comprehensive reform of
+European banking supervision.[ ]
+Decisions are now taken faster, without compromising prudential standards. SREP outcomes are
+communicated six weeks earlier than before. Approvals for capital-related transactions and
+securitisations now take weeks rather than months, aided by more standardised reporting templates
+and digital processes. This also makes it possible to better track and address bank-level or system-
+wide risk concentrations.[ ]
+The way we follow up on supervisory findings is more effective and risk-based. Less severe findings
+need to be remediated by the banks. More material findings trigger deeper supervisory assessment
+that can lead to escalation of measures taken where necessary. We are reviewing the stock of open
+findings to close prudentially less relevant ones and to prioritise the remediation of issues with the
+greatest prudential impact.[ ]
+In addition, we have streamlined our supervisory guidance, discontinuing 40 out of around 100 related
+documents and clarifying their non-binding nature.[ ]
+Finally, we are applying proportionality more systematically, tailoring the intensity of our supervisory
+assessments to banks’ risk profiles.[ ]
+A policy package to strengthen European
+banking markets
+The European Commission’s communication on the competitiveness of the EU banking sector
+provides an opportunity to implement a reform package to deepen the Single Market and streamline
+the European regulatory framework, while preserving banks’ resilience.[ ]
+12
+13
+14
+15
+16
+17
+18
+19
+20
+Completing the banking union would be a catalyst for integration. Currently, fragmented markets
+prevent banks from achieving the scale that is often needed to develop sound, long-term digital
+business models. Fragmentation also limits efficient risk sharing.
+This calls for a common European deposit insurance framework, more flexible allocation of capital and
+liquidity across borders within banking groups – with strong safeguards – and a European solution to
+provide liquidity in resolution.
+There is scope for streamlining regulations and harmonising national rules. This could significantly
+reduce the costs of providing banking services.[ ] Last year, the ECB Governing Council’s High-Level
+Task Force on Simplification proposed ways to remove undue complexities in the regulatory
+framework, reduce reporting costs and enhance proportionality.[ ]
+Safeguarding banks’ resilience remains essential. Amid heightened risks to financial stability, the
+European banking sector needs to be able to withstand shocks. Compliance with international
+prudential standards – including the Basel III output floor – is critical to maintain resilience and market
+confidence in European banks. Supervisors need to retain the tools needed to address emerging risks.
+[ ] Loosening prudential or supervisory standards would weaken the ability of banks to provide
+services to households and businesses, particularly in times of stress.
+21
+22
+23
+1.
+ECB (2026), , 19 November; ECB (2026),
+, 19 November.
+2.
+ECB (2026), , 19 November. The average SREP score was 2.5,
+unchanged from last year. Scores improved for around 8% of banks and worsened for around 7%.
+Over a five-year period, overall scores changed for more than half of the banks.
+3.
+This number refers to the requirement to be met with CET1. The Pillar 2 requirement in total capital
+(comprising CET1, Additional Tier 1 and Tier 2) stands at 2%. The overall total capital requirement and
+guidance stands at 15.7%. The total capital ratio stood at 20.1% in the second quarter of 2026.
+4.
+These figures refer to banks directly supervised by the ECB and are for Q2 2026.
+5.
+ECB (2026), , 27 October. See also Buch,
+Claudia (2026), “
+”, introductory statement, Brussels, 2 July, and Buch, Claudia (2026), “
+”, speech at the press conference on the 2026 SREP results and the supervisory priorities
+for 2027-29, Frankfurt am Main, 19 November.
+Aggregated results of the 2026 SREP Supervisory priorities
+2027-29
+Aggregated results of the 2026 SREP
+The euro area bank lending survey – Third quarter of 2026
+Hearing of the Committee on Economic and Monetary Affairs of the European
+Parliament Introductory
+statement
+6.
+This figure is the non-performing loans ratio, excluding cash balances at central banks and other
+demand deposits, for the 2nd quarter of 2026.
+7.
+Fahr, Stephan, Franceschi, Emanuele, Krusec, Dejan and Pancaro, Cosimo (2026), “
+”, Financial Stability Review,
+ECB, 18 November.
+8.
+Buch, Claudia (2026), “ ”, speech at the press conference on the 2026 SREP
+results and the supervisory priorities for 2027-29, Frankfurt am Main, 19 November.
+9.
+This analysis includes the disruption of oil supplies through the Strait of Hormuz. See Fahr, Stephan,
+Franceschi, Emanuele, Krusec, Dejan and Pancaro, Cosimo (2026), “
+”, Financial Stability Review, ECB, 18
+November.
+10.
+ECB (2026), , 18 November; ECB (2026), , 19
+November.
+11.
+As reported via our annual Short-Term Exercise (STE); data from the end of 2025.
+12.
+See Chart 3.10, panel b, of ECB (2026), , November, based on ECB
+calculations using the European Banking Authority’s Risk Assessment Questionnaire (see Question 22
+in EBA (2026), , June). Cyber risk and data
+security was the most frequently cited driver of operational risk among euro area banks in every
+survey round between September 2024 and March 2026.
+13.
+This figure is based on an internal ECB analysis of incidents reported by significant institutions.
+14.
+Buch, Claudia (2026), “ ”, keynote
+speech at the annual Foreign Bankers’ Association of the Netherlands conference, Amsterdam, 22
+September; ECB (2026), , 7 July.
+15.
+The effects of oil
+supply shocks on corporate resilience, bank asset quality and lending
+Introductory statement
+The effects of oil supply shocks
+on corporate resilience, bank asset quality and lending
+Financial Stability Review Supervisory priorities 2027-29
+Financial Stability Review
+Risk Assessment Questionnaire – Graphs / Spring 2026
+Digital innovation: hindrance or booster for banks’ business models?
+Dear CEO letter on addressing AI-enabled cybersecurity threats
+The reform was preceded by an independent review; see Dahlgren, Sarah, Himino, Ryozo, Restoy,
+Fernando and Rogers, Carolyn (2023),
+, April. The reform agenda is described in ECB (2025),
+, December.
+16.
+ECB (2025), “ ”, press release, 19
+December. See also Section 3.3 of ECB (2025),
+, December.
+17.
+Narring, Florian, Catarineu Rabell, Eva, Petritz, Erika and Woulfe, Stephen (2026), “
+”, Supervision Newsletter, ECB, 12 August.
+18.
+This includes supervisory guides, reports, letters and methodologies; see ECB (2026), “
+”, press release, 26 June, and
+Elderson, Frank (2026), “ ”, The Supervision Blog, ECB,
+26 June. The figure of around 100 publications excludes publications that remain in the inventory but
+have already been identified as outdated. A broader inventory count, previously reported as around
+130, includes these publications.
+19.
+ECB (2026), “ ”, press
+release, 26 June; Buch, Claudia (2026),
+, 9 November.
+20.
+European Commission (2026),
+, communication on the competitiveness of the EU banking sector, 17 July; Buch,
+Claudia (2026),
+, 9 November.
+21.
+See Bernasconi, R. et al. (2025), “What is the untapped potential of the EU Single Market?”, Economic
+Bulletin, Issue 8, ECB; Capelle, D., Fernandes, A., Krüger, J.J. and McAdam, P. (2026), “Barriers to a
+European Banking Union”, Working Paper Series, No 3249, ECB, Frankfurt am Main, July; de
+Guindos, L. (2026), “Deepening financial integration to support Europe’s prosperity”, keynote speech
+Assessment of the European Central Bank’s Supervisory
+Review and Evaluation Process – Report by the Expert Group to the Chair of the Supervisory Board of
+the ECB Streamlining supervision, safeguarding
+resilience: the ECB’s agenda for more effective, efficient and risk-based European banking
+supervision
+ECB launches fast-track assessments for capital and securitisation
+Guide on the notification of significant risk transfer
+and implicit support for securitisations
+Timely
+remediation for more resilient banks
+ECB
+streamlines supervisory guidance to improve clarity and transparency
+Simpler guidance, more effective supervision
+ECB streamlines supervisory guidance to improve clarity and transparency
+Written overview for the exchange of views of the Chair of the
+Supervisory Board of the ECB with the Eurogroup
+Commission outlines measures to strengthen Europe’s banking sector
+and support growth
+Written overview for the exchange of views of the Chair of the Supervisory Board of
+the ECB with the Eurogroup
+at the joint conference of the European Commission and the European Central Bank on European
+Financial Integration, 7 May; ECB (2026), Eurosystem response to the EU Commission’s targeted
+consultation on the competitiveness of the EU banking sector, April; Figueiras, I. et al. (2021), “Bank
+mergers and acquisitions in the euro area: drivers and implications for bank performance”, Financial
+Stability Review, ECB, November; and Vujčić, B. (2026), “Resilience, integration and competitiveness:
+building the future of European banking”, keynote speech at the tenth annual conference of the
+European Systemic Risk Board, 2 October.
+22.
+See ECB, “ ”, and High-Level Task Force
+on Simplification (2025),
+, ECB, 11 December.
+23.
+High-Level Task Force on Simplification (2025),
+, ECB, 11 December; Buch, Claudia (2026),
+, 9
+November; and Buch, Claudia (2026), “ ”, speech at the press conference on the
+2026 SREP results and the supervisory priorities for 2027-29, Frankfurt am Main, 19 November.
+What was the ECB High-Level Task Force on Simplification?
+Simplification of the European prudential regulatory, supervisory and
+reporting framework
+Simplification of the European prudential regulatory,
+supervisory and reporting framework Written overview for
+the exchange of views of the Chair of the Supervisory Board of the ECB with the Eurogroup
+Introductory statement
+CONTACT
+European Central Bank
+Directorate General Communications
+Reproduction is permitted provided that the source is acknowledged.
+Sonnemannstrasse 20
+
+60314 Frankfurt am Main, Germany
+
+ +49 69 1344 7455
+ media@ecb.europa.eu
+Media contacts
+Copyright 2026,
+European Central Bank

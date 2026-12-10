@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T05:01:58.506Z",
+  "fetchedAt": "2026-12-10T20:30:22.126Z",
   "meetings": [
     {
       "id": "fed-2021-01-27",
@@ -1122,7 +1122,7 @@
       "bankCode": "fed",
       "meetingAt": "2027-03-17T18:00:00.000Z",
       "timeTbd": false,
-      "type": "rate_decision",
+      "type": "projections",
       "status": "scheduled",
       "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     },
@@ -1230,7 +1230,7 @@
       "bankCode": "fed",
       "meetingAt": "2027-06-09T18:00:00.000Z",
       "timeTbd": false,
-      "type": "rate_decision",
+      "type": "projections",
       "status": "scheduled",
       "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     },
@@ -1338,7 +1338,7 @@
       "bankCode": "fed",
       "meetingAt": "2027-09-15T18:00:00.000Z",
       "timeTbd": false,
-      "type": "rate_decision",
+      "type": "projections",
       "status": "scheduled",
       "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     },
@@ -1419,7 +1419,7 @@
       "bankCode": "fed",
       "meetingAt": "2027-11-17T19:00:00.000Z",
       "timeTbd": false,
-      "type": "rate_decision",
+      "type": "projections",
       "status": "scheduled",
       "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     },
