@@ -1,34 +1,34 @@
 {
-  "fetchedAt": "2026-12-09T18:39:28.465Z",
+  "fetchedAt": "2026-12-10T05:02:59.324Z",
   "fed": {
-    "releasedOn": "2026-09-16",
+    "releasedOn": "2026-12-09",
     "years": [
       {
         "year": 2026,
         "median": 4.1,
-        "low": 3.9,
-        "high": 4.4
+        "low": 4.1,
+        "high": 4.1
       },
       {
         "year": 2027,
-        "median": 4.1,
-        "low": 3.1,
-        "high": 4.4
+        "median": 4.6,
+        "low": 3.6,
+        "high": 4.9
       },
       {
         "year": 2028,
-        "median": 3.9,
-        "low": 3.1,
-        "high": 4.1
+        "median": 4.1,
+        "low": 3.6,
+        "high": 4.9
       },
       {
         "year": 2029,
         "median": 3.6,
-        "low": 2.9,
-        "high": 3.9
+        "low": 3.1,
+        "high": 4.1
       }
     ],
-    "longerRun": 3.2
+    "longerRun": 3.4
   },
   "tcmb": {
     "report": "2026-IV",
