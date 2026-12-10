@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T19:02:15.162Z",
+  "fetchedAt": "2026-12-10T11:02:14.333Z",
   "statements": [
     {
       "meetingId": "boe-2025-12-18",
@@ -1814,6 +1814,22 @@
         "promptVersion": "2",
         "summarizedAt": "2026-10-22T11:02:30.421Z"
       }
+    },
+    {
+      "meetingId": "tcmb-2026-12-10",
+      "bankCode": "tcmb",
+      "urls": {
+        "tr": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Basin/2026/DUY2026-53",
+        "en": "https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu/Announcements/Press+Releases/2026/ANO2026-53"
+      },
+      "langs": [
+        "tr",
+        "en"
+      ],
+      "publishable": true,
+      "fetchedAt": "2026-12-10T11:02:14.331Z",
+      "rate": 36,
+      "previousId": "tcmb-2026-10-22"
     }
   ]
 }

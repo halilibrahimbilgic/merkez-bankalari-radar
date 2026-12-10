@@ -1031,8 +1031,10 @@
       "meetingAt": "2026-12-10T11:00:00.000Z",
       "timeTbd": false,
       "type": "rate_decision",
-      "status": "scheduled",
-      "sourceUrl": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Takvim"
+      "status": "done",
+      "sourceUrl": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Takvim",
+      "decisionRate": 36,
+      "previousRate": 36
     },
     {
       "id": "boe-2026-12-17",
