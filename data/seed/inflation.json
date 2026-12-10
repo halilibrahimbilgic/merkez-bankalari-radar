@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-10T05:02:48.321Z",
+  "fetchedAt": "2026-12-10T14:32:37.531Z",
   "readings": [
     {
       "bankCode": "fed",
-      "period": "2026-09",
-      "yoy": 3.74,
+      "period": "2026-11",
+      "yoy": 3.68,
       "sourceUrl": "https://fred.stlouisfed.org/series/CPIAUCNS"
     },
     {
