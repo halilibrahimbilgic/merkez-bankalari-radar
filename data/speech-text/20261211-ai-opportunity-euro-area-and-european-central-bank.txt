@@ -1,0 +1,210 @@
+SPEECH
+The AI opportunity for the euro area and the
+ECB
+Speech by Boris Vujčić, Vice-President of the ECB, at the Adopt AI
+International Summit
+Paris, 4 December 2026
+Until recently, the debate surrounding artificial intelligence (AI) centred on whether the technology
+would deliver measurable benefits. But that debate has largely been overtaken by events.
+This summit itself makes this change abundantly clear.
+We are gathered here today not to speculate about possible applications of AI, but to demonstrate and
+discuss how it is already being put to work. It is fascinating to see so many firms and institutions
+showcasing, in concrete terms, how they are reorganising their operations to realise productivity gains.
+This shift in the discourse alters the nature of the inquiry.
+Once adoption is underway, the relevant questions concern the structure and implications of what is
+being adopted. Who controls the models, computing infrastructure and other critical inputs? How
+widely and effectively is it being deployed across firms? And how do firm-level developments translate
+into aggregate economic outcomes?
+These questions matter because the economic benefits of AI will depend on both where the
+technology is built and on the capacity of our economy to adopt and distribute the technology. They
+also matter for central banks because these developments will ultimately reshape the economic
+environment in which monetary policy operates.
+It is these questions, and what we can and cannot yet say about them, that I want to discuss this
+morning. But I also want to remain faithful to the spirit of this summit by illustrating how the ECB is
+itself adopting AI, and what we have learned from the process so far.
+Strategic autonomy and rapid adoption must go hand in hand
+It is no secret that Europe remains heavily dependent on technologies developed elsewhere.
+Frontier models are developed mainly in the United States and China, and firms rely predominantly on
+a small number of mostly non-European generative AI vendors and service providers (Slide 2, left-
+hand side).[ ] As a result, euro area payments to owners of US-based intellectual property have more
+than doubled since 2020 (Slide 2, right-hand side).
+The same is true of the computing infrastructure needed to develop and deploy AI. The United States
+hosts around 75% of the global high-performance AI computing capacity (Slide 3).[ ] China accounts
+for around 15% and Europe for less than 5%.
+This dependence is not without risks.
+1
+2
+In June, a US export-control directive led Anthropic to suspend access to two of its most advanced
+models, Europe included. As AI becomes increasingly embedded in our economy, such a cut-off could
+prove highly disruptive.
+So, Europe needs to build the infrastructure necessary to develop, train and deploy AI systems on its
+own terms – from energy, chips and computing power to the software, services and skills that bring AI
+into everyday use.
+The goal should not be technological autarky. It should be to preserve Europe’s ability to choose and
+to compete, ensuring that we are not critically dependent on a small number of external providers for
+technologies that will become increasingly central to our economies.
+This is one of the reasons why the ECB is advancing the digital euro: to retain access to a means of
+payment that cannot simply be switched off by someone else.
+These risks, however, should not be a reason for Europe to hold back on adopting AI. We cannot wait
+until every component of the AI value chain has been developed in Europe. The technology is
+advancing rapidly and its benefits will accrue disproportionally to those who learn to use it first and
+most effectively.
+ECB staff estimates show that swift and broad adoption could add 0.3 to 0.4 percentage points per
+year to euro area productivity growth over the next decade (Slide 4). With slower adoption, the gains
+would be roughly halved. For an economy where productivity growth has long been weak and whose
+working-age population is set to decline, that difference matters.
+Put simply, we cannot afford to repeat the experience of the 1990s and 2000s, when Europe was slow
+to adopt and exploit new digital technologies at scale.
+AI is reshaping the economic and financial landscape of monetary
+policy
+There are encouraging signs that this time could be different.
+Digital investment has expanded by 73% in real terms since 2014, increasing from 2.3% to 3.3% of
+euro area GDP by the first half of 2026 (Slide 5, left-hand side). This year, euro area firms are set to
+devote already around 10% of their total investment to AI. As a result, AI-related bank borrowing
+already accounts for roughly a quarter of credit growth to firms – a substantial share.
+This investment is translating into tangible adoption, with technology-intensive banks at the forefront of
+this transformation. Today, nearly nine in ten significant euro area banks already use generative AI.[ ]
+But adoption extends well beyond the banking sector. More than half of euro area workers now use AI
+in their jobs, twice the share recorded in 2024 (Slide 5, right-hand side). The typical user reports to
+save around three hours a week.[ ]
+And Europe is not merely a passive consumer of AI technologies. On the contrary, it is playing an
+important role in the global AI supply chain.
+European companies supply some of the critical technologies and hardware needed to build and
+operate AI infrastructure. We can see this in the rapid growth of AI-related exports, particularly core
+data centre goods (Slide 6, left-hand side).
+3
+4
+One prominent example is, of course, ASML, whose advanced lithography machines are essential for
+manufacturing the cutting-edge semiconductors that underpin AI development. Over 85% of
+microchips manufactured worldwide rely on Dutch technology during at least part of their production
+process.[ ] Meanwhile, the ultra-precise optics used by ASML are provided by German manufacturer
+Zeiss.
+This gives Europe a strong position to build on.
+The upshot is that the global AI boom is becoming increasingly visible in euro area economic activity.
+Since the beginning of the year, AI-related demand has made a tangible contribution to growth,
+particularly in information and communication services (Slide 6, right-hand side).
+At the same time, the AI build-out has also left a significant imprint on financial markets. The enormous
+capital needs of hyperscalers have contributed to upward pressure on interest rates, not only in the
+Unites States but also in the euro area (Slide 7, left-hand side).
+In addition, stretched valuations in US equity markets pose risks to global financial stability.[ ] These
+risks are also relevant for the euro area, given the significant exposure the region’s households have
+built to US technology stocks in recent years (Slide 7, right-hand side).
+The AI build-out is therefore shaping the policy environment in which central banks operate, through
+two important channels.
+First, it is affecting the financing conditions facing euro area firms and households, with direct
+implications for the calibration of the monetary policy stance.
+Second, it is coinciding with the current energy price shock triggered by the conflict in the Middle East,
+which, due to its size and persistence, is causing many firms to revise their selling prices in an
+environment in which AI itself is causing upward pressure on some prices (Slide 8, left-hand side).
+Against this backdrop, we acted in a timely manner, raising our key interest rates in two steps, first in
+June and then in September, to prevent the energy shock from broadening and developing into a more
+persistent inflation problem (Slide 8, right-hand side).
+Practising what we preach: AI adoption at the ECB
+But AI is not only reshaping the economic environment in which we operate. It also offers significant
+opportunities to improve the efficiency of our own processes and to enhance our analytical
+capabilities. This is why the ECB is making a concerted effort to integrate AI into its day-to-day
+activities.
+Since June 2024, an institution-wide AI action plan has taken us from isolated experiments to an ECB
+AI Programme and adoption at scale (Slide 9). Our AI secure environment for large language models
+currently counts 4,700 active users – almost the entire ECB population. This year we have processed
+over 1.7 million requests, almost doubling last year’s figure.
+So far, much of the work has come from the bottom up.
+More than 700 ideas have been added to our AI inventory. We have worked across 28 business areas
+to identify priorities. In our central banking business areas, our digitalisation programme for 2027 will
+5
+6
+launch around 20 research projects with academics and deliver at least 25 AI assistants, many built by
+our own staff.
+The applications are broad (Slide 10).
+We have begun to use AI agents, in a controlled environment, to help prepare charts, tables and
+briefings. Machine learning tools track the risks around our inflation projections, while news-based
+indicators are used to monitor how much attention inflation receives.[ ]
+Our financial stability experts use language models to measure the tone of two decades of our own
+financial stability reviews, and to search the news for the triggers that could turn risks into stress.[ ]
+Thanks to Athena, our platform for supervisory documents, banking supervisors can search and
+summarise millions of pages.[ ] And our lawyers use an assistant that analyses EU and national legal
+texts.
+All of this helps us to become better at fulfilling our mandate, and at using our resources more
+efficiently. So far, the largest productivity gains have come not from general-purpose assistants but
+from tools built around a specific task, with the knowledge of our own experts built in.
+Finally, we hold all our tools to clear standards.
+Every idea and system is recorded in a single inventory, and every tool on our central platforms
+undergoes a dedicated risk analysis. All AI-generated output is subject to human review and validation,
+meaning staff remain fully accountable for their work. And all data used by our AI systems are
+processed and stored exclusively within the European Union.
+Conclusion
+Let me conclude with three key messages.
+First, AI is no longer a distant promise. Its build-out is leaving a visible imprint on growth, it is shaping
+financial conditions and, ultimately, the environment in which monetary policy operates.
+Second, Europe must embrace AI while building its technological sovereignty. Reducing strategic
+dependencies is essential, but this cannot be used as a reason to delay adoption.
+Third, at the ECB, this means integrating AI into our daily work, making our processes more efficient
+and strengthening our analytical capabilities. But technology must remain in the service of human
+expertise: it cannot replace the responsibility that comes with our own judgement.
+Thank you.
+7
+8
+9
+Annexes
+4 December 2026
+Slides
+1.
+Lane, P.R. (2026), “AI adoption in Europe”, keynote speech at the Federal Reserve Bank of San
+Francisco Economic Research Symposium on AI and the economy, San Francisco, 30 October; and
+Montagner, P. (2026),
+”, keynote speech at the 10th Annual FinTech and Regulation Conference, Brussels, 3
+February.
+2.
+Haag, A. (2025), “ ”, FEDS Notes, Board of
+Governors of the Federal Reserve System, 6 October.
+3.
+This point is based on banks supervised by the ECB. See Buch, C. (2026), “
+”, keynote speech at the annual Foreign Bankers’
+Association of the Netherlands conference, 22 September.
+4.
+The median user saves three hours a week, about 7.7% of median working time. See Dias da Silva,
+A., Lebastard, L. and Sondermann, D. (2026), “
+”, The ECB Blog, ECB, 26 August.
+5.
+Netherlands Foreign Investment Agency (2024), “ ”,
+Invest in Holland Blog, 30 January.
+6.
+ECB (2026), Financial Stability Review, November.
+7.
+Arce, O., Klieber, K., Lenza, M. and Paredes, J. (2026), “
+”, The ECB Blog, ECB, 21 April; and Aarab, I., Bańbura, M., Bobeica, E. and
+Leguay, E. (2025), “ ”, Economic Bulletin, Issue 6, ECB.
+8.
+Fell, J. et al. (2026), “ ”,
+Financial Stability Review, ECB, May.
+9.
+ECB (2026), , March; and Machado, P. (2025),
+“ ”, speech at the 10th anniversary of the
+ethics and conduct framework of the Banco de Portugal, Lisbon, 14 October.
+“Encouraging innovation, managing risks: the ECB's approach to digital
+transformation
+The State of AI Competition in Advanced Economies
+Digital innovation:
+hindrance or booster for banks’ business models?
+AI adoption and the productivity promise: what workers
+report
+Semicon in the Netherlands: Full-on Innovation
+Navigating uncertain times with the help of
+artificial intelligence
+Monitoring attention to inflation in the news
+From dictionaries to AI: a new era in sentiment analysis for financial stability
+ECB Annual Report on supervisory activities 2025
+Artificial intelligence and supervision: innovation with caution
+CONTACT
+European Central Bank
+Directorate General Communications
+Reproduction is permitted provided that the source is acknowledged.
+Sonnemannstrasse 20
+
+60314 Frankfurt am Main, Germany
+
+ +49 69 1344 7455
+ media@ecb.europa.eu
+Media contacts
+Copyright 2026,
+European Central Bank
