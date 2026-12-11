@@ -1,27 +1,6 @@
 {
-  "fetchedAt": "2026-12-10T20:30:48.769Z",
+  "fetchedAt": "2026-12-11T05:02:31.149Z",
   "events": [
-    {
-      "id": "ecb-2026-12-09-ydydng",
-      "bankCode": "ecb",
-      "at": "2026-12-09T09:10:00.000Z",
-      "timeTbd": false,
-      "kind": "speech",
-      "speaker": "Christine Lagarde",
-      "role": "President",
-      "title": "On-stage keynote interview by Ms Lagarde at 10th edition of FT's Global Boardroom \"Delivering growth and security amid disruption\" in London, United Kingdom",
-      "url": "https://globalboardroom.ft.com/"
-    },
-    {
-      "id": "ecb-2026-12-09-1fpglu",
-      "bankCode": "ecb",
-      "at": "2026-12-09T18:00:00.000Z",
-      "timeTbd": false,
-      "kind": "speech",
-      "speaker": "Frank Elderson",
-      "title": "Introductory remarks and panel participation by Mr Elderson at 4th Grand Continent Summit in Aosta Valley, Italy",
-      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
-    },
     {
       "id": "fed-cpi-2026-12-10",
       "bankCode": "fed",
@@ -74,6 +53,28 @@
       "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
     },
     {
+      "id": "fed-2026-12-15-k30rtv",
+      "bankCode": "fed",
+      "at": "2026-12-15T12:00:00.000Z",
+      "timeTbd": false,
+      "kind": "speech",
+      "speaker": "Michelle W. Bowman",
+      "role": "Vice Chair for Supervision",
+      "title": "At the Financial Stability Board Modernisation Virtual Outreach (Virtual)",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+    },
+    {
+      "id": "fed-2026-12-15-15kqxj9",
+      "bankCode": "fed",
+      "at": "2026-12-15T15:00:00.000Z",
+      "timeTbd": false,
+      "kind": "testimony",
+      "speaker": "Michelle W. Bowman",
+      "role": "Vice Chair for Supervision",
+      "title": "Before the U.S. Senate Committee on Banking, Housing, and Urban Affairs",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+    },
+    {
       "id": "boe-cpi-2026-12-16",
       "bankCode": "boe",
       "at": "2026-12-16T07:00:00.000Z",
@@ -81,6 +82,17 @@
       "kind": "cpi",
       "title": "CPI",
       "url": "https://www.ons.gov.uk/releasecalendar"
+    },
+    {
+      "id": "fed-2026-12-16-k30rtv",
+      "bankCode": "fed",
+      "at": "2026-12-16T14:00:00.000Z",
+      "timeTbd": false,
+      "kind": "speech",
+      "speaker": "Michelle W. Bowman",
+      "role": "Vice Chair for Supervision",
+      "title": "At the Yale CEO Summit, New York, N.Y.",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
     },
     {
       "id": "tcmb-2026-12-17-mpc-summary",
