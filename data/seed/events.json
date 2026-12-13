@@ -1,38 +1,6 @@
 {
-  "fetchedAt": "2026-12-12T05:02:11.260Z",
+  "fetchedAt": "2026-12-13T05:02:07.814Z",
   "events": [
-    {
-      "id": "ecb-2026-12-11-1n6cwfk",
-      "bankCode": "ecb",
-      "at": "2026-12-11T10:15:00.000Z",
-      "timeTbd": false,
-      "kind": "discussion",
-      "speaker": "Piero Cipollone",
-      "title": "Participation by Mr Cipollone in fireside chat at event on the digital euro organised by Università Cattolica del Sacro Cuore in Milan, Italy",
-      "url": "https://teams.microsoft.com/meet/3352341923789449?p=uBFzszqhmykI09VBhV"
-    },
-    {
-      "id": "fed-2026-12-11-1mr7697",
-      "bankCode": "fed",
-      "at": "2026-12-11T19:00:00.000Z",
-      "timeTbd": false,
-      "kind": "discussion",
-      "speaker": "Christopher J. Waller",
-      "role": "Governor",
-      "title": "At the Atlantic Council's 2026 Transatlantic Forum on GeoEconomics, Miami, Fla.",
-      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
-    },
-    {
-      "id": "fed-2026-12-11-1kcv06a",
-      "bankCode": "fed",
-      "at": "2026-12-11T19:15:00.000Z",
-      "timeTbd": false,
-      "kind": "speech",
-      "speaker": "Lisa D. Cook",
-      "role": "Governor",
-      "title": "At A Conversation with Governor Lisa D. Cook hosted by the New York Association for Business Economics (NYABE), New York, N.Y.",
-      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
-    },
     {
       "id": "fed-2026-12-15-k30rtv",
       "bankCode": "fed",
