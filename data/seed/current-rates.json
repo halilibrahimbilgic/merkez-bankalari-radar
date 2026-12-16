@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T00:53:51.800Z",
+  "fetchedAt": "2026-12-16T05:04:03.700Z",
   "rates": [
     {
       "bankCode": "fed",
@@ -21,12 +21,6 @@
       "sourceUrl": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
     },
     {
-      "bankCode": "tcmb",
-      "rate": 36,
-      "asOf": "2026-10-22",
-      "sourceUrl": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Para+Politikasi/Merkez+Bankasi+Faiz+Oranlari/1+Hafta+Repo"
-    },
-    {
       "bankCode": "rba",
       "rate": 4.85,
       "asOf": "2026-11-04",
@@ -37,6 +31,12 @@
       "rate": 1.25,
       "asOf": "2026-09-18",
       "sourceUrl": "https://www.boj.or.jp/en/mopo/mpmdeci/state_2026/index.htm"
+    },
+    {
+      "bankCode": "tcmb",
+      "rate": 36,
+      "asOf": "2026-10-22",
+      "sourceUrl": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Para+Politikasi/Merkez+Bankasi+Faiz+Oranlari/1+Hafta+Repo"
     }
   ]
 }
