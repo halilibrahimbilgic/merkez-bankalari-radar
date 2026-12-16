@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-16T15:46:46.637Z",
+ "fetchedAt": "2026-12-16T17:32:41.980Z",
  "banks": {
   "tcmb": {
    "source": "tcmb-pka",
@@ -13789,6 +13789,12 @@
     "meanBps": 460.44,
     "probCutPct": 3.22,
     "probHikePct": 91.93
+   },
+   {
+    "date": "2026-12-15",
+    "meanBps": 459.45,
+    "probCutPct": 2.96,
+    "probHikePct": 91.6
    }
   ],
   "2027-06-16": [
@@ -15303,6 +15309,12 @@
     "meanBps": 472.96,
     "probCutPct": 10.56,
     "probHikePct": 84.47
+   },
+   {
+    "date": "2026-12-15",
+    "meanBps": 469.46,
+    "probCutPct": 10.82,
+    "probHikePct": 83.54
    }
   ],
   "2027-09-15": [
@@ -16451,6 +16463,12 @@
     "meanBps": 469.91,
     "probCutPct": 16.51,
     "probHikePct": 77.49
+   },
+   {
+    "date": "2026-12-15",
+    "meanBps": 463.91,
+    "probCutPct": 17.7,
+    "probHikePct": 75.25
    }
   ],
   "2027-12-15": [
@@ -17221,6 +17239,12 @@
     "meanBps": 460.44,
     "probCutPct": 22.79,
     "probHikePct": 70.22
+   },
+   {
+    "date": "2026-12-15",
+    "meanBps": 453.42,
+    "probCutPct": 24.21,
+    "probHikePct": 68.1
    }
   ],
   "2028-03-15": [
@@ -17619,6 +17643,12 @@
     "meanBps": 448.3,
     "probCutPct": 28.43,
     "probHikePct": 63.39
+   },
+   {
+    "date": "2026-12-15",
+    "meanBps": 441.83,
+    "probCutPct": 30.59,
+    "probHikePct": 60.83
    }
   ],
   "2028-06-21": [
@@ -17639,6 +17669,12 @@
     "meanBps": 438.37,
     "probCutPct": 33.01,
     "probHikePct": 58.62
+   },
+   {
+    "date": "2026-12-15",
+    "meanBps": 433.33,
+    "probCutPct": 34.89,
+    "probHikePct": 56.57
    }
   ]
  }
