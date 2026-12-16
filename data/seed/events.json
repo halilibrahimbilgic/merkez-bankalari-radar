@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T05:05:14.752Z",
+  "fetchedAt": "2026-12-16T15:45:59.829Z",
   "events": [
     {
       "id": "fed-2026-12-15-k30rtv",
@@ -22,15 +22,6 @@
       "role": "Vice Chair for Supervision",
       "title": "Before the U.S. Senate Committee on Banking, Housing, and Urban Affairs",
       "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
-    },
-    {
-      "id": "boe-cpi-2026-12-16",
-      "bankCode": "boe",
-      "at": "2026-12-16T07:00:00.000Z",
-      "timeTbd": false,
-      "kind": "cpi",
-      "title": "CPI",
-      "url": "https://www.ons.gov.uk/releasecalendar"
     },
     {
       "id": "fed-2026-12-16-k30rtv",

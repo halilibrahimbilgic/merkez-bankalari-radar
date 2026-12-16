@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T05:01:35.315Z",
+  "fetchedAt": "2026-12-16T15:45:18.614Z",
   "meetings": [
     {
       "id": "fed-2021-01-27",
@@ -1064,6 +1064,15 @@
       "sourceUrl": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
     },
     {
+      "id": "tcmb-2027-01-21",
+      "bankCode": "tcmb",
+      "meetingAt": "2027-01-21T11:00:00.000Z",
+      "timeTbd": false,
+      "type": "rate_decision",
+      "status": "scheduled",
+      "sourceUrl": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Takvim"
+    },
+    {
       "id": "boj-2027-01-22",
       "bankCode": "boj",
       "meetingAt": "2027-01-22T03:00:00.000Z",
@@ -1127,6 +1136,15 @@
       "sourceUrl": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
     },
     {
+      "id": "tcmb-2027-03-18",
+      "bankCode": "tcmb",
+      "meetingAt": "2027-03-18T11:00:00.000Z",
+      "timeTbd": false,
+      "type": "rate_decision",
+      "status": "scheduled",
+      "sourceUrl": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Takvim"
+    },
+    {
       "id": "boe-2027-03-18",
       "bankCode": "boe",
       "meetingAt": "2027-03-18T12:00:00.000Z",
@@ -1152,6 +1170,15 @@
       "type": "rate_decision",
       "status": "scheduled",
       "sourceUrl": "https://www.rba.gov.au/schedules-events/board-meeting-schedules.html"
+    },
+    {
+      "id": "tcmb-2027-04-22",
+      "bankCode": "tcmb",
+      "meetingAt": "2027-04-22T11:00:00.000Z",
+      "timeTbd": false,
+      "type": "rate_decision",
+      "status": "scheduled",
+      "sourceUrl": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Takvim"
     },
     {
       "id": "boj-2027-04-28",
@@ -1206,6 +1233,15 @@
       "type": "projections",
       "status": "scheduled",
       "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "id": "tcmb-2027-06-10",
+      "bankCode": "tcmb",
+      "meetingAt": "2027-06-10T11:00:00.000Z",
+      "timeTbd": false,
+      "type": "rate_decision",
+      "status": "scheduled",
+      "sourceUrl": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Takvim"
     },
     {
       "id": "ecb-2027-06-10",

@@ -1,6 +1,26 @@
 {
-  "fetchedAt": "2026-12-16T00:54:43.720Z",
+  "fetchedAt": "2026-12-16T15:46:51.141Z",
   "speeches": [
+    {
+      "id": "20261216-managing-australias-official-reserve-assets",
+      "contextEn": "Speech by Mr Christopher Kent, Assistant Governor (Financial Markets) of the Reserve Bank of Australia, at the Reserve Bank of Australia, Sydney, 15 December 2026.",
+      "textLicense": "cc-by-4.0",
+      "bankCode": "rba",
+      "speakerName": "Christopher Kent",
+      "title": "Managing Australia’s Official Reserve Assets",
+      "speechDate": "2026-12-16",
+      "sourceUrl": "https://www.bis.org/speeches/20261216-managing-australias-official-reserve-assets"
+    },
+    {
+      "id": "20261216-supervision-and-regulation",
+      "contextEn": "Speech by Ms Michelle W Bowman, Vice Chair for Supervision of the Board of Governors of the Federal Reserve System, before the Committee on Banking, Housing, and Urban Affairs, US Senate, Washington DC, 15 December 2026.",
+      "textLicense": "frb-public-domain",
+      "bankCode": "fed",
+      "speakerName": "Michelle W Bowman",
+      "title": "Supervision and regulation",
+      "speechDate": "2026-12-16",
+      "sourceUrl": "https://www.bis.org/speeches/20261216-supervision-and-regulation"
+    },
     {
       "id": "20261215-modernising-uk-financial-markets-experimentation-adoption",
       "contextEn": "Speech by Mr Andrew Bailey, Governor of the Bank of England, at the UK Policy Series \"The roadmap to rokenised markets\", London, 7 December 2026.",
