@@ -1,0 +1,437 @@
+SPEECH
+The future of money and finance in Europe
+Opening remarks by Claudia Buch, Chair of the Supervisory Board
+of the ECB, for a panel discussion at the CEPR Paris Symposium
+Paris, 7 December 2026
+The theme of this panel is quite broad. “What will be the future of money and finance in Europe?” is
+not an easy question to answer. What do we mean by “the future”? Ten years from now? 15? 20?
+All of these timeframes extend beyond the maturity structure of many banks’ balance sheets. Over
+such horizons, technologies, business models and institutions can change substantially.
+So which financial institutions and technologies should we focus on?
+Let’s consider the perspective of banks. Their future will be shaped by many technological innovations,
+including artificial intelligence (AI), distributed ledger technology and quantum computing.[ ]
+As difficult as it may be to predict what the future holds for banking, past patterns can provide useful
+guidance.
+Looking back two decades, it’s clear how persistent the effects of financial crises can be. Societal and
+political shifts that we observe today can often be traced back to the global financial crisis or the
+European sovereign debt crisis.
+Crises cast long shadows.
+But concrete memories of the crisis are fading. We face a “prevention paradox” – the successful
+prevention of crises makes their consequences less visible and can weaken support for preventive
+measures. However, the long history of financial crises should caution us against overoptimism and
+underestimating risks. Often, the hope is that “this time things will be different”.
+In reality, “this time” has rarely been different.[ ]
+Fortunately, our hands are not tied. Crises are not inevitable.
+The past decade shows how much we can achieve through institution building. We established
+common banking supervision and a common resolution framework, the first two pillars of the banking
+union. The regulatory framework has been strengthened. These reforms have helped make the euro
+area banking sector more resilient. That resilience is critically needed in the current risk environment.
+Banks are not immune to heightened financial stability risks.
+We stand at a similar juncture today. The decisions we take about reforms to the banking and financial
+system will shape how it develops over the coming decades.
+Let me make three points today.
+First, technology will change how financial services are provided, but familiar financial risks will
+remain. Banks’ core economic functions will remain. As new technologies and actors in financial
+markets emerge, we need sound regulation that addresses relevant risks and vulnerabilities.
+1
+2
+Second, we need a holistic view of vulnerabilities, risks, and resilience. Microprudential supervisors
+and macroprudential authorities need to cooperate more closely to assess risks that can amplify
+across institutions, sectors and infrastructures.
+Third, we need a better infrastructure for policy evaluation that leverages upon new technologies. This
+includes evaluation frameworks, data sharing arrangements, and repositories of relevant evidence.
+Technology changes how core functions of finance are performed
+Throughout history, providing liquidity, transforming maturities, screening and monitoring borrowers
+have been at the heart of what banks do. These functions will remain important over the coming
+decades.[ ]
+But digitalisation changes how these functions are performed.
+AI can improve information processing.
+Distributed ledger technology can change record-keeping practices and enable tokenisation, and yet a
+tokenised deposit remains a claim on a bank.[ ]
+Cloud computing can give financial institutions access to computing capacity and specialised services
+at scale.
+None of these technological developments is, in itself, a reason to expect the economic functions of
+finance to disappear. But they can change who performs them, how value is distributed along the
+financial services chain, and where risks are located in the financial system.
+New technologies can change the speed and structure of financial transactions. They do not eliminate
+liquidity, credit or operational risk.
+Familiar risks may even materialise more quickly. In normal times, digitalisation may not make
+deposits more volatile.[ ] But new technology can create new channels through which shocks
+propagate. Digital banking allows deposits to be moved within seconds, and social media can
+accelerate the spread of information.
+The market for cloud services is highly concentrated, which creates common dependencies and
+potential channels for contagion.[ ] Financial institutions share these infrastructures with the wider
+economy, so disruption at one provider can affect many firms and sectors simultaneously.
+The use of AI in banking can improve fraud detection, credit scoring and risk management.[ ] But it
+introduces model risk, potential biases and new forms of operational dependency. Models that are
+trained on past data may be least informative precisely when structural breaks occur.
+So we should expect substantial change in technologies, products and market structures. But we
+should not assume that the basic economics of finance have changed. Financial institutions will still
+bear risk, provide liquidity and allocate capital. Loss-absorbing capacity, sufficient capitalisation and
+good governance will remain central.
+For any form of money, its legal and economic characteristics depend on the institutional framework in
+which it operates, including regulation, supervision, deposit insurance and access to central bank
+3
+4
+5
+6
+7
+money. Good regulation of financial markets is not a roadblock to innovation but rather a facilitator of
+innovation, helping to enhance welfare and promote sound risk-taking.
+The reasons for regulating finance do not change either. Customers may lack the information needed
+to assess financial products; conflicts of interest and moral hazard can distort incentives; and the
+failure of one institution or service provider can impose costs on others.
+Regulation addresses these market failures, protects customers and safeguards financial stability.
+These objectives remain relevant when financial services are provided through new technologies or by
+new types of firm.
+Digitalisation thus requires new rules and extensions of the regulatory perimeter.[ ]
+In Europe, the Markets in Crypto-Assets Regulation (MiCA) addresses risks arising from crypto-asset
+issuance and services.
+The Digital Operational Resilience Act (DORA) strengthens operational resilience, including the
+management of dependencies on third-party technology providers.
+The AI Act establishes safeguards for high-risk applications, including certain uses in assessing
+individuals’ creditworthiness.
+But risks are evolving fast. We need to remain agile and coordinate internationally.
+Interdependencies require a broader perspective on risk
+In supervision and regulation, but also in academia, we tend to segment our work into “micro” and
+“macro”, into “banks” and “non-bank financial institutions”, and into the “real” economy and the
+financial sector. These distinctions are useful for organising our work, but they do not capture the ways
+in which risks arise and propagate in a modern financial system.
+For us as banking supervisors, the natural unit of analysis is the individual institution. We assess
+whether a bank has sufficient capital and liquidity, whether its governance is sound, and whether it
+manages its risks effectively. This perspective remains essential.
+But it is increasingly insufficient on its own.
+Consider outsourcing. For an individual bank, moving services to a cloud provider may reduce costs
+and improve access to technology. From a system-wide perspective, the relevant question is whether
+many institutions depend on the same providers and whether these services can be substituted
+quickly in the event of disruption.
+DORA provides a framework for looking beyond bilateral outsourcing relationships towards common
+dependencies across the financial system. In November 2025 the European Supervisory Authorities
+designated 19 information and communications technology (ICT) third-party providers as critical.[ ]
+These providers are now subject to EU-level oversight: a designated Lead Overseer can obtain
+information, conduct investigations and inspections, and issue recommendations to address
+weaknesses. This complements the supervision of individual banks, which remain responsible for
+managing their outsourcing risks.
+8
+9
+Similar issues arise at the boundary between banks and non-banks. Private credit has grown
+substantially. This can support diversification of financing sources and improve access to credit. But it
+creates new interconnections among banks, asset managers, private equity firms, insurers and
+institutional investors.[ ]
+Links between banks and non-banks are substantial. Banks often support non-bank lending through
+senior loans and credit lines, and risks can return to banks through these commitments.[ ]
+Concentrated short-term funding from non-banks and bank lending to leveraged non-bank entities can
+amplify stress. Our supervisory priorities for 2027-29 therefore include scrutiny of these exposures,
+with a focus on banks’ counterparty credit risk management, fund financing and other private market
+activities.[ ]
+Operational resilience is increasingly important for banks’ competitiveness and for their ability to
+provide services without interruption. Addressing these issues requires cooperation between banking
+supervisors and financial stability authorities. Capital requirements alone cannot prevent a cyberattack
+or restore services after an outage. But clear supervisory expectations and effective information
+sharing can help coordinate operational responses across institutions.[ ] One concrete example is the
+cyber resilience stress test the SSM conducted in 2024, which provided banks with good practices and
+incentivised further investment in cyber security.[ ] In July, we also wrote to bank CEOs about the
+cyber threats posed by frontier AI models, asking them to assess their vulnerabilities and develop
+action plans.[ ] We are now reviewing these plans and will share our findings and good practices with
+the industry. By bringing together information across banks, supervisors can help institutions learn
+from each other’s experience and strengthen their collective resilience to common threats.
+These examples illustrate a broader principle. Risks cannot always be assigned neatly to one sector.
+What matters is the combination of leverage, liquidity transformation, concentration and
+interconnectedness across the system.
+Microprudential and macroprudential perspectives together can reveal risks that are not visible from
+either perspective alone. Supervisors have granular information about banks, their counterparties,
+outsourcing arrangements and risk management. Financial stability authorities analyse common
+exposures, market dynamics and amplification mechanisms.
+Closer cooperation starts with mapping common exposures and dependencies. A bank may appear
+diversified across counterparties yet remain exposed to the same underlying assets or technology
+provider.
+To better understand dependencies in the financial system, we need to make better use of the data
+already collected. The EU’s Better Data Sharing Regulation strengthens the framework for sharing
+information.[ ] To make this work in practice, we need common definitions and secure arrangements
+for sharing data across authorities. This can improve risk analysis and data quality while avoiding
+duplicate requests to financial institutions.
+At the ECB, we are strengthening the links between microprudential and macroprudential work. This
+cooperation yields a more holistic assessment of overall capital demand across the banking union.[ ]
+10
+11
+12
+13
+14
+15
+16
+17
+By looking more systematically at how the different capital measures interact, we can address
+unwarranted overlaps or gaps in risk coverage and explain differences across countries, while
+preserving the respective mandates for setting supervisory capital requirements and guidance,
+macroprudential buffers and resolution requirements.
+Using technology to improve evidence-based policymaking
+We are witnessing rapid technological innovation centred on the processing and provision of
+information. Given that information is at the heart of the financial sector, substantial structural change
+can be expected.
+Adapting supervision and regulation to these changes also requires innovation: in how we use data,
+assess the intended and unintended consequences of regulation and evaluate policy.[ ]
+We already have strong foundations to build on.
+The Financial Stability Board (FSB) and the Basel Committee on Banking Supervision (BCBS) have
+developed evaluation frameworks, while the Bank for International Settlements (BIS) has created a
+repository of quantitative studies on financial regulation.
+These evaluations show that the post-crisis financial sector reforms have strengthened resilience, with
+little evidence of material adverse effects on aggregate lending. At the same time, effects differ across
+banks and economic conditions.[ ]
+Policy discussions therefore need careful evaluations rather than conclusions based on individual
+studies, short observation periods or descriptive statistics. Single studies are rarely sufficient. Results
+need to be tested across countries, institutions and over time.
+This will be particularly relevant as structural change accelerates. New risks may initially be difficult to
+measure. New technologies can create dependencies before sufficiently long time series have been
+compiled. Activities and risks can shift across institutional boundaries in the financial system.
+The infrastructure for evaluations is improving, but there is still work to be done. We need repositories
+of studies, evaluation frameworks, and access to granular data.
+In 2025 the ECB launched a pilot to give researchers access to anonymised bank-level balance sheet
+and interest rate statistics. This is a practical step towards stronger independent analysis. Where
+confidential data cannot be shared, networks such as the International Banking Research Network
+allow country teams to apply common methods to national datasets and share comparable results.[ ]
+Such collaboration has a long history. Soon after the euro was introduced, the Eurosystem’s Monetary
+Transmission Network brought together country studies using bank and firm-level data to understand
+monetary transmission.[ ]
+Better data and analytical tools are a key component of the infrastructure needed to make policy more
+proportionate and effective.[ ]
+Within the Single Supervisory Mechanism, we have a dedicated reform agenda that integrates digital
+tools, access to data and targeted research and analysis of supervisory outcomes. Supervisory
+technology and AI can automate routine tasks and help analyse large volumes of information. The aim
+18
+19
+20
+21
+22
+is to free up supervisory capacity for the areas where judgement matters most: assessing governance,
+understanding business models, identifying emerging risks and deciding when intervention is
+necessary.
+Research can provide concrete evidence on supervisory effectiveness. For example, a study using
+data from 15 European credit registries found that the introduction of European supervision shifted
+lending away from very risky borrowers towards firms with sound repayment records.[ ] Another study
+found that, regarding the effectiveness of supervisory measures addressing credit risk, data, reporting
+and IT deficiencies are particularly difficult to remedy.[ ] Remediation is more likely for measures
+originating from on-site inspections and for banks with stronger governance.
+In collecting systematic evidence from different studies, we can learn from previous work.
+In medicine, systematic reviews bring together evidence on the benefits and harms of treatments.[ ]
+In climate research, coordinated model comparisons test results across common experiments.
+In academia, “big-team science” brings researchers together to test the same questions using different
+analytical approaches and testing the robustness of findings. In finance, one project asked 164 teams
+to test the same hypotheses on the same data and found substantial variation in their results.[ ]
+Policy evaluation helps us understand the effects of financial sector reforms and supervisory
+approaches on banks’ resilience, the provision of finance and the allocation of risk. This requires
+examining intended and unintended consequences and, as far as possible, distinguishing the
+contribution of policy from changes in economic conditions and banks’ own decisions.
+The FSB’s framework provides a useful model for structured impact assessments that bring value.
+Topics are selected through established governance, taking account of their materiality and the
+feasibility of obtaining meaningful results. Each evaluation must have a clearly defined question, scope
+and methodology. Its timing should allow sufficient evidence to emerge. Analytical independence and
+transparent methods are essential, including openness to findings that challenge established views.[ ]
+Summing up
+Twenty years from now, the financial sector will look different from today. Technology will change the
+way information is processed and transactions are settled. The boundary between banks and non-
+banks will continue to evolve. New interconnections will emerge.
+But many of the underlying questions will remain familiar. Who bears risk? Where is liquidity created
+and transformed? How are losses absorbed? How do shocks propagate through the system? And are
+institutions able to continue providing critical financial services when conditions deteriorate?
+Whether the system supports growth and welfare depends on the institutional and policy choices we
+make today.
+For banks, this means maintaining adequate capital and liquidity, operational resilience and sound
+governance. For supervisors, it means adopting a more risk-based and forward-looking approach,
+informed by analysis across institutions and sectors. For policymakers, it means gathering rigorous
+23
+24
+25
+26
+27
+evidence on whether the framework achieves its objectives and how it should adapt to emerging risks.
+For academics, it means engaging in an active policy debate and bringing evidence to the table.
+We don’t know what exactly the financial system will look like two decades from now. But we can build
+a framework that is capable of supporting financial stability and addressing relevant risks.
+1.
+See Bank of England, Prudential Regulation Authority and Financial Conduct Authority (2026),
+“ ”, 19
+November and Buch, C. (2026), “
+”, keynote speech at the annual Foreign Bankers’ Association of the Netherlands conference,
+Amsterdam, 22 September.
+2.
+See Reinhart, C.M. and Rogoff, K.S. (2009), This Time Is Different: Eight Centuries of Financial Folly,
+Princeton University Press.
+3.
+See Diamond, D.W. (1984), “Financial Intermediation and Delegated Monitoring”, The Review of
+Economic Studies, Vol. 51, No 3, pp. 393-414; and Kashyap, A.K., Rajan, R.G. and Stein, J.C. (2002),
+“Banks as Liquidity Providers: An Explanation for the Coexistence of Lending and Deposit-Taking”,
+The Journal of Finance, Vol. 57, No 1, pp. 33-73.
+4.
+See Beck, T. et al. (2022), “ ”,
+Reports of the Advisory Scientific Committee, No 12, ESRB, January; and Basel Committee on
+Banking Supervision (2024), “ ”, BIS, May.
+5.
+See Fascione, L. et al. (2025), “ ”, Working
+Paper Series, No 3092, ECB; Cera, K., Pietsch, A. and Sowiński, A. (2023), “Financial stability
+considerations arising from the digitalisation of financial services”, Financial Stability Review, ECB,
+November; and Financial Stability Board (2024), “
+”, report to the G20, 14 November.
+6.
+See Section 4.1 and Chart A.5(a) in Andaloro, L. et al. (2026), “
+”, Financial Stability Review, ECB, November.
+7.
+See Buch, C. (2026), “ ”, keynote
+speech at the annual Foreign Bankers’ Association of the Netherlands conference, Amsterdam, 22
+Effective practices: Cyber risk and resilience management relating to quantum computing
+Digital innovation: hindrance or booster for banks’ business
+models?
+Will video kill the radio star? – Digitalisation and the future of banking
+Digitalisation of finance
+Mind the App: do European deposits react to digitalisation?
+The Financial Stability Implications of Artificial
+Intelligence
+Financial stability implications of AI
+adoption in the financial industry and the real economy
+Digital innovation: hindrance or booster for banks’ business models?
+September.
+8.
+See , in particular Article 2(4), which excludes deposits and
+financial instruments; ); and , in
+particular Annex III, point 5(b), on AI systems used to evaluate the creditworthiness or credit scores of
+natural persons, excluding systems used to detect financial fraud.
+9.
+See , in particular Articles 28-44; European Supervisory
+Authorities (2025), “
+”, 18 November; and European Banking Authority, “
+”, on the responsibilities and tools of Lead Overseers.
+10.
+See Financial Stability Board (2026), “ ”, 6 May.
+11.
+See Acharya, V.V., Cetorelli, N. and Tuckman, B. (2026), “
+”, Staff Reports, No 1176, Federal Reserve Bank of New York, January.
+12.
+See ECB and ESRB (2026), “
+”, joint report, 12 February; and ECB Banking Supervision (2026),
+“ ”, November, Section 2.2, on bank-NBFI interlinkages, counterparty
+credit risk and private markets.
+13.
+See European Systemic Risk Board (2026),
+, 7 July; and Buch, Claudia (2026),
+, speech at the annual Foreign
+Bankers’ Association of the Netherlands conference, Amsterdam, 22 September.
+14.
+See Abidi, N., Gambacorta, L., Kok, C., Madio, L., Miquel-Flores, I. and Partida, A. (2026),
+“ ”, BIS Working Papers, No 1351, 26 May.
+15.
+See ECB (2026), “ ”, letter to the CEOs of significant
+institutions, 7 July.
+16.
+Regulation (EU) 2023/1114 (MiCA)
+Regulation (EU) 2022/2554 (DORA Regulation (EU) 2024/1689 (AI Act)
+Regulation (EU) 2022/2554 (DORA)
+European Supervisory Authorities designate critical ICT third-party providers under
+the Digital Operational Resilience Act DORA
+oversight
+Report on Vulnerabilities in Private Credit
+Transformed Intermediation: Credit Risk to
+NBFIs, Liquidity Risk to Banks
+Financial stability risks from linkages between banks and the non-bank
+financial intermediation sector
+Supervisory priorities 2027-29
+Warning of 25 June 2026 on systemic cyber risks
+stemming from frontier artificial intelligence models (ESRB/2026/3)
+“Digital innovation: hindrance or booster for banks’ business models?”
+Disciplining digital risk: evidence from cyber stress tests
+Addressing AI-enabled cybersecurity threats
+See ; and European Commission (2026), “
+”, Newsletter, 31 March. Mandatory sharing is subject to legal access
+rights; the Regulation does not impose a general reciprocal sharing obligation on national authorities.
+17.
+See ECB (2025),
+, Recommendation 8; Section 4.5.3 of ECB (2026),
+, April; and the
+section on the Macroprudential Forum on the ECB web page on the
+.
+18.
+See Buch, Claudia (2025), “
+”, keynote speech at the BIS Innovation Summit,
+10 September.
+19.
+See the BIS web page on ; BCBS (2022),
+, 14 December; and the FSB web page on
+, including the completed evaluations of too-big-to-fail reforms, SME
+financing and infrastructure finance. See also Malovaná, S. and Ehrenbergerová, D. (2022), “
+”, Empirica, Vol. 49,
+pp. 783–832; and Lang, J.H. and Menno, D. (2025), “
+”, Journal of Banking & Finance, Vol. 176, 107439.
+20.
+See ECB (2025), “ ”, press
+release, 13 March; and the of the International Banking Research Network.
+21.
+See Angeloni, I., Kashyap, A.K. and Mojon, B. (eds.) (2003),
+, Cambridge University Press.
+22.
+See Buch, C. (2026), “ ”, keynote speech at the
+Watching European Financial Market Regulation and Supervision Conference, Goethe University
+Frankfurt, 15 September; FSB (2017),
+, 3 July; and BCBS (2022),
+, 14 December.
+23.
+Regulation (EU) 2025/2088 Better sharing of data between
+EU financial services authorities
+Simplification of the European prudential regulatory, supervisory and reporting
+framework Eurosystem response to the EU
+Commission’s targeted consultation on the competitiveness of the EU banking sector
+Financial stability institutional
+framework
+Financial stability, supervision and regulation: building a 21st century
+infrastructure for better, evidence-based policymaking
+Financial Regulation Assessment: Meta Exercise (FRAME)
+Evaluation of the impact and efficacy of the Basel III reforms
+Assessing the Effects of Reforms
+The
+effect of higher capital requirements on bank lending: the capital surplus matters
+The state-dependent impact of changes in bank
+capital requirements
+ECB launches pilot project for research access to confidential statistical data
+web page
+Monetary Policy Transmission in the Euro
+Area: A Study by the Eurosystem Monetary Transmission Network
+Banking regulators, supervisors and their watchers
+Framework for Post-Implementation Evaluation of the Effects of
+the G20 Financial Regulatory Reforms Evaluation of the impact and
+efficacy of the Basel III reforms
+See Altavilla, C., Boucinha, M., Peydró, J.L. and Smets, F. (2020), “
+”, Working Paper Series, No 2349,
+ECB, January.
+24.
+See Agati, A., Fontana, A., Matos Leite, J. and Schwarz, C. (2026), “
+”, Working
+Paper Series, No 3308, ECB, November, abstract and non-technical summary.
+25.
+See the Cochrane on systematic reviews; and the World Climate Research Programme
+on common experiments, standards and model comparison.
+26.
+See Menkveld, A.J. et al. (2024), “ ”, The Journal of Finance, Vol. 79, No 3, pp.
+2339–2390.
+27.
+See FSB (2017),
+, 3 July, Section 4 and Section 6.3, especially Box 2, on materiality, feasibility,
+topic selection and prioritisation.
+Banking supervision, monetary
+policy and risk-taking: big data evidence from 15 credit registers
+Unlocking supervisory
+effectiveness in credit risk: insights from the ECB’s supervisory findings and measures
+web page web
+page
+Nonstandard Errors
+Framework for Post-Implementation Evaluation of the Effects of the G20 Financial
+Regulatory Reforms
+CONTACT
+European Central Bank
+Directorate General Communications
+Reproduction is permitted provided that the source is acknowledged.
+Sonnemannstrasse 20
+
+60314 Frankfurt am Main, Germany
+
+ +49 69 1344 7455
+ media@ecb.europa.eu
+Media contacts
+Copyright 2026,
+European Central Bank

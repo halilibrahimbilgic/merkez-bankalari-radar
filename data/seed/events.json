@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T21:55:45.312Z",
+  "fetchedAt": "2026-12-16T00:54:08.537Z",
   "events": [
     {
       "id": "fed-2026-12-15-k30rtv",
@@ -69,6 +69,15 @@
       "kind": "minutes",
       "title": "FOMC Minutes",
       "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+    },
+    {
+      "id": "rba-cpi-2027-01-06",
+      "bankCode": "rba",
+      "at": "2027-01-06T00:30:00.000Z",
+      "timeTbd": false,
+      "kind": "cpi",
+      "title": "CPI",
+      "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release"
     }
   ]
 }

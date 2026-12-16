@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T21:55:32.167Z",
+  "fetchedAt": "2026-12-16T00:53:52.540Z",
   "tcmb": {
     "kind": "survey",
     "period": "2026-12",
@@ -28,7 +28,7 @@
   },
   "boe": {
     "kind": "market",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-14",
     "sourceUrl": "https://www.bankofengland.co.uk/statistics/yield-curves",
     "currentRate": 4,
     "meetings": [
@@ -41,31 +41,31 @@
       {
         "meetingId": "boe-2027-02-04",
         "meetingAt": "2027-02-04T12:00:00.000Z",
-        "impliedRate": 4.32,
-        "changeBp": 14
+        "impliedRate": 4.31,
+        "changeBp": 13
       },
       {
         "meetingId": "boe-2027-03-18",
         "meetingAt": "2027-03-18T12:00:00.000Z",
-        "impliedRate": 4.44,
-        "changeBp": 12
+        "impliedRate": 4.42,
+        "changeBp": 11
       },
       {
         "meetingId": "boe-2027-04-29",
         "meetingAt": "2027-04-29T11:00:00.000Z",
-        "impliedRate": 4.54,
+        "impliedRate": 4.52,
         "changeBp": 10
       },
       {
         "meetingId": "boe-2027-06-17",
         "meetingAt": "2027-06-17T11:00:00.000Z",
-        "impliedRate": 4.61,
+        "impliedRate": 4.59,
         "changeBp": 7
       },
       {
         "meetingId": "boe-2027-07-29",
         "meetingAt": "2027-07-29T11:00:00.000Z",
-        "impliedRate": 4.66,
+        "impliedRate": 4.63,
         "changeBp": 5
       }
     ]

@@ -1,6 +1,45 @@
 {
-  "fetchedAt": "2026-12-11T21:40:11.136Z",
+  "fetchedAt": "2026-12-16T00:54:43.720Z",
   "speeches": [
+    {
+      "id": "20261215-modernising-uk-financial-markets-experimentation-adoption",
+      "contextEn": "Speech by Mr Andrew Bailey, Governor of the Bank of England, at the UK Policy Series \"The roadmap to rokenised markets\", London, 7 December 2026.",
+      "bankCode": "boe",
+      "speakerName": "Andrew Bailey",
+      "title": "Modernising UK financial markets - from experimentation to adoption",
+      "speechDate": "2026-12-15",
+      "sourceUrl": "https://www.bis.org/speeches/20261215-modernising-uk-financial-markets-experimentation-adoption"
+    },
+    {
+      "id": "20261215-future-money-and-finance-europe",
+      "contextEn": "Opening remarks by Prof Claudia Buch, Chair of the Supervisory Board of the European Central Bank, for a panel discussion at the CEPR (Centre for Economic Policy Research) Paris Symposium, Paris, 7 December 2026.",
+      "textLicense": "ecb",
+      "bankCode": "ecb",
+      "speakerName": "Claudia Buch",
+      "title": "The future of money and finance in Europe",
+      "speechDate": "2026-12-15",
+      "sourceUrl": "https://www.bis.org/speeches/20261215-future-money-and-finance-europe"
+    },
+    {
+      "id": "20261215-continuous-improvement-financial-stability-analysis",
+      "contextEn": "Speech by Ms Lisa D Cook, Member of the Board of Governors of the Federal Reserve System, at the New York Association for Business Economics, New York City, 11 December 2026.",
+      "textLicense": "frb-public-domain",
+      "bankCode": "fed",
+      "speakerName": "Lisa D Cook",
+      "title": "Continuous improvement in financial stability analysis",
+      "speechDate": "2026-12-15",
+      "sourceUrl": "https://www.bis.org/speeches/20261215-continuous-improvement-financial-stability-analysis"
+    },
+    {
+      "id": "20261215-bank-resilience-age-ai-and-emerging-risks-cryptography",
+      "contextEn": "Opening remarks by Mr Frank Elderson, Member of the Executive Board of the European Central Bank and Vice-Chair of the Supervisory Board of the European Central Bank, at the Grand Continent Summit, Aosta, 9 December 2026.",
+      "textLicense": "ecb",
+      "bankCode": "ecb",
+      "speakerName": "Frank Elderson",
+      "title": "Bank resilience in the age of AI and emerging risks to cryptography",
+      "speechDate": "2026-12-15",
+      "sourceUrl": "https://www.bis.org/speeches/20261215-bank-resilience-age-ai-and-emerging-risks-cryptography"
+    },
     {
       "id": "20261211-ai-opportunity-euro-area-and-european-central-bank",
       "contextEn": "Speech by Mr Boris Vujčić, Vice-President of the European Central Bank, at the Adopt AI International Summit, Paris, 4 December 2026.",
