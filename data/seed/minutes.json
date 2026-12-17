@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T11:02:08.616Z",
+  "fetchedAt": "2026-12-17T12:02:04.816Z",
   "minutes": [
     {
       "meetingId": "boe-2026-02-05",
@@ -224,6 +224,14 @@
         "promptVersion": "1",
         "summarizedAt": "2026-11-05T12:03:49.276Z"
       }
+    },
+    {
+      "meetingId": "boe-2026-12-17",
+      "bankCode": "boe",
+      "urls": {
+        "en": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+      },
+      "fetchedAt": "2026-12-17T12:02:04.815Z"
     },
     {
       "meetingId": "boj-2026-01-23",

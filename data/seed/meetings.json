@@ -1042,8 +1042,10 @@
       "meetingAt": "2026-12-17T12:00:00.000Z",
       "timeTbd": false,
       "type": "rate_decision",
-      "status": "scheduled",
-      "sourceUrl": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+      "status": "done",
+      "sourceUrl": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+      "decisionRate": 4,
+      "previousRate": 4
     },
     {
       "id": "ecb-2026-12-17",
