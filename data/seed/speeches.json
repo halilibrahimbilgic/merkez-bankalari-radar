@@ -1,6 +1,35 @@
 {
-  "fetchedAt": "2026-12-16T15:46:51.141Z",
+  "fetchedAt": "2026-12-17T11:26:24.983Z",
   "speeches": [
+    {
+      "id": "20261217-undiscovered-country",
+      "contextEn": "Remarks by Mr John C Williams, President and Chief Executive Officer of the Federal Reserve Bank of New York, at the GIC College of Central Bankers Symposium, New York City, 15 December 2026.",
+      "bankCode": "fed",
+      "speakerName": "John C. Williams",
+      "title": "Undiscovered country",
+      "speechDate": "2026-12-17",
+      "sourceUrl": "https://www.bis.org/speeches/20261217-undiscovered-country"
+    },
+    {
+      "id": "20261217-introductory-remarks-financial-stability-board-outreach-event-consultation-report-regulatory-and-supervisory",
+      "contextEn": "Introductory remarks (via pre-recorded video) by Ms Michelle W Bowman, Vice Chair for Supervision of the Board of Governors of the Federal Reserve System, at the Financial Stability Board virtual outreach event on the Consultation Report for Regulatory and Supervisory Modernisation, 15 December 2026.",
+      "textLicense": "frb-public-domain",
+      "bankCode": "fed",
+      "speakerName": "Michelle W Bowman",
+      "title": "Introductory remarks - Financial Stability Board outreach event on the Consultation Report for Regulatory and Supervisory Modernisation",
+      "speechDate": "2026-12-17",
+      "sourceUrl": "https://www.bis.org/speeches/20261217-introductory-remarks-financial-stability-board-outreach-event-consultation-report-regulatory-and-supervisory"
+    },
+    {
+      "id": "20261217-cross-currents-us-economy-and-outlook-monetary-policy",
+      "contextEn": "Speech by Ms Michelle W Bowman, Vice Chair for Supervision of the Board of Governors of the Federal Reserve System, at Yale CEO Summit \"Balancing innovation with ideals and integrity: evolution and revolution with lessons from legacies\", hosted by the Chief Executive Leadership Institute, Yale School of Management, New York City, 16 December 2026.",
+      "textLicense": "frb-public-domain",
+      "bankCode": "fed",
+      "speakerName": "Michelle W Bowman",
+      "title": "Cross currents in the US economy and outlook for monetary policy",
+      "speechDate": "2026-12-17",
+      "sourceUrl": "https://www.bis.org/speeches/20261217-cross-currents-us-economy-and-outlook-monetary-policy"
+    },
     {
       "id": "20261216-managing-australias-official-reserve-assets",
       "contextEn": "Speech by Mr Christopher Kent, Assistant Governor (Financial Markets) of the Reserve Bank of Australia, at the Reserve Bank of Australia, Sydney, 15 December 2026.",
