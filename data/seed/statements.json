@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T12:01:59.563Z",
+  "fetchedAt": "2026-12-17T13:32:02.586Z",
   "statements": [
     {
       "meetingId": "boe-2025-12-18",
@@ -894,6 +894,20 @@
         "promptVersion": "2",
         "summarizedAt": "2026-10-29T13:32:20.879Z"
       }
+    },
+    {
+      "meetingId": "ecb-2026-12-17",
+      "bankCode": "ecb",
+      "urls": {
+        "en": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+      },
+      "langs": [
+        "en"
+      ],
+      "publishable": true,
+      "fetchedAt": "2026-12-17T13:32:02.585Z",
+      "rate": 2.75,
+      "previousId": "ecb-2026-10-29"
     },
     {
       "meetingId": "fed-2025-12-10",
