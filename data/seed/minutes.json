@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-26T12:32:11.918Z",
+  "fetchedAt": "2026-12-17T11:02:08.616Z",
   "minutes": [
     {
       "meetingId": "boe-2026-02-05",
@@ -1279,6 +1279,15 @@
         "promptVersion": "1",
         "summarizedAt": "2026-10-30T11:02:13.601Z"
       }
+    },
+    {
+      "meetingId": "tcmb-2026-12-10",
+      "bankCode": "tcmb",
+      "urls": {
+        "tr": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Basin/2026/DUY2026-55",
+        "en": "https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu/Announcements/Press+Releases/2026/ANO2026-55"
+      },
+      "fetchedAt": "2026-12-17T11:02:08.615Z"
     }
   ]
 }
