@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T11:25:55.114Z",
+  "fetchedAt": "2026-12-17T23:32:39.679Z",
   "readings": [
     {
       "bankCode": "fed",
@@ -27,8 +27,8 @@
     },
     {
       "bankCode": "boj",
-      "period": "2026-10",
-      "yoy": 2.4,
+      "period": "2026-11",
+      "yoy": 2.6,
       "sourceUrl": "https://www.stat.go.jp/english/data/cpi/index.html"
     },
     {
