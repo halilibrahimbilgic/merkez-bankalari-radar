@@ -1,28 +1,6 @@
 {
-  "fetchedAt": "2026-12-16T15:45:59.829Z",
+  "fetchedAt": "2026-12-17T05:02:37.062Z",
   "events": [
-    {
-      "id": "fed-2026-12-15-k30rtv",
-      "bankCode": "fed",
-      "at": "2026-12-15T12:00:00.000Z",
-      "timeTbd": false,
-      "kind": "speech",
-      "speaker": "Michelle W. Bowman",
-      "role": "Vice Chair for Supervision",
-      "title": "At the Financial Stability Board Modernisation Virtual Outreach (Virtual)",
-      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
-    },
-    {
-      "id": "fed-2026-12-15-15kqxj9",
-      "bankCode": "fed",
-      "at": "2026-12-15T15:00:00.000Z",
-      "timeTbd": false,
-      "kind": "testimony",
-      "speaker": "Michelle W. Bowman",
-      "role": "Vice Chair for Supervision",
-      "title": "Before the U.S. Senate Committee on Banking, Housing, and Urban Affairs",
-      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
-    },
     {
       "id": "fed-2026-12-16-k30rtv",
       "bankCode": "fed",
