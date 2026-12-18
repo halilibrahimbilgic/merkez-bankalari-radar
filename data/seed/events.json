@@ -1,26 +1,6 @@
 {
-  "fetchedAt": "2026-12-17T11:25:37.642Z",
+  "fetchedAt": "2026-12-18T05:02:21.674Z",
   "events": [
-    {
-      "id": "fed-2026-12-16-k30rtv",
-      "bankCode": "fed",
-      "at": "2026-12-16T14:00:00.000Z",
-      "timeTbd": false,
-      "kind": "speech",
-      "speaker": "Michelle W. Bowman",
-      "role": "Vice Chair for Supervision",
-      "title": "At the Yale CEO Summit, New York, N.Y.",
-      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
-    },
-    {
-      "id": "tcmb-2026-12-17-mpc-summary",
-      "bankCode": "tcmb",
-      "at": "2026-12-16T21:00:00.000Z",
-      "timeTbd": true,
-      "kind": "mpc-summary",
-      "title": "Para Politikası Kurulu Toplantı Özeti",
-      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Takvim"
-    },
     {
       "id": "boj-cpi-2026-12-17",
       "bankCode": "boj",
@@ -29,6 +9,17 @@
       "kind": "cpi",
       "title": "CPI",
       "url": "https://www.stat.go.jp/english/data/cpi/1582.html"
+    },
+    {
+      "id": "fed-2026-12-18-n9xtyd",
+      "bankCode": "fed",
+      "at": "2026-12-18T16:00:00.000Z",
+      "timeTbd": false,
+      "kind": "discussion",
+      "speaker": "Michelle W. Bowman",
+      "role": "Vice Chair for Supervision",
+      "title": "At the Policy Roundtable: A discussion with federal and state financial regulators and industry leaders, Little Rock, Ark.",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
     },
     {
       "id": "fed-2026-12-30-1vp5sqm",
