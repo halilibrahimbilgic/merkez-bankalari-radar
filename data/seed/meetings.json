@@ -1064,8 +1064,10 @@
       "meetingAt": "2026-12-18T03:00:00.000Z",
       "timeTbd": true,
       "type": "rate_decision",
-      "status": "scheduled",
-      "sourceUrl": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+      "status": "done",
+      "sourceUrl": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+      "decisionRate": 1.5,
+      "previousRate": 1.25
     },
     {
       "id": "tcmb-2027-01-21",

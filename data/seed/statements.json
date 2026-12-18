@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T23:32:17.160Z",
+  "fetchedAt": "2026-12-18T04:02:05.536Z",
   "statements": [
     {
       "meetingId": "boe-2025-12-18",
@@ -598,6 +598,20 @@
         "promptVersion": "2",
         "summarizedAt": "2026-10-30T11:32:24.879Z"
       }
+    },
+    {
+      "meetingId": "boj-2026-12-18",
+      "bankCode": "boj",
+      "urls": {
+        "en": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+      },
+      "langs": [
+        "en"
+      ],
+      "publishable": false,
+      "fetchedAt": "2026-12-18T04:02:05.534Z",
+      "rate": 1.5,
+      "previousId": "boj-2026-10-30"
     },
     {
       "meetingId": "ecb-2025-12-18",
