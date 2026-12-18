@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T05:02:05.121Z",
+  "fetchedAt": "2026-12-18T10:55:13.871Z",
   "tcmb": {
     "kind": "survey",
     "period": "2026-12",
@@ -47,7 +47,7 @@
       {
         "meetingId": "boe-2027-03-18",
         "meetingAt": "2027-03-18T12:00:00.000Z",
-        "impliedRate": 4.39,
+        "impliedRate": 4.38,
         "changeBp": 9
       },
       {
@@ -59,13 +59,13 @@
       {
         "meetingId": "boe-2027-06-17",
         "meetingAt": "2027-06-17T11:00:00.000Z",
-        "impliedRate": 4.52,
+        "impliedRate": 4.51,
         "changeBp": 5
       },
       {
         "meetingId": "boe-2027-07-29",
         "meetingAt": "2027-07-29T11:00:00.000Z",
-        "impliedRate": 4.55,
+        "impliedRate": 4.54,
         "changeBp": 3
       }
     ]
