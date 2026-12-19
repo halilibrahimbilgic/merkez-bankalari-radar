@@ -22,10 +22,17 @@ test('statik "/" çıkışının "/index" yolu köke normalize edilir', () => {
   assert.deepEqual(splitLangPath("/takvim/index"), { lang: "tr", path: "/takvim" });
 });
 
-test("hreflang karşılıkları", () => {
+test("hreflang karşılıkları ve RSS keşfi", () => {
   const a = languageAlternates("en", "/takvim");
   assert.equal(a.canonical, "/en/takvim");
   assert.deepEqual(a.languages, { tr: "/takvim", en: "/en/takvim", "x-default": "/takvim" });
+  assert.deepEqual(a.types["application/rss+xml"], [
+    { url: "/en/rss.xml", title: "Rate decisions" },
+    { url: "/rss.xml", title: "Rate decisions (Turkish source)" },
+  ]);
+  const tr = languageAlternates("tr", "/takvim");
+  assert.equal(tr.types["application/rss+xml"]?.[0]?.url, "/rss.xml");
+  assert.equal(tr.types["application/rss+xml"]?.[1]?.url, "/en/rss.xml");
 });
 
 test("yüzde biçimi dile göre", () => {

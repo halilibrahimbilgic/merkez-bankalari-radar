@@ -46,9 +46,19 @@ export function googleCalendarUrl(m: Meeting, lang: Lang): string {
   return `https://calendar.google.com/calendar/render?${params}`;
 }
 
+/** Diline göre RSS akışı. İngilizce akış gerçekten İngilizce içerik üretir. */
+export function rssHref(lang: Lang = "tr"): string {
+  return lang === "en" ? "/en/rss.xml" : "/rss.xml";
+}
+
+/** Takvim aboneliğinin indirilebilir .ics adresi (dile göre). */
+export function calendarIcsHref(bankCode?: BankCode, lang: Lang = "tr"): string {
+  return `${lang === "en" ? "/en" : ""}${bankCode ? `/takvim/takvim.ics?banka=${bankCode}` : "/takvim/takvim.ics"}`;
+}
+
 /** Tek toplantının .ics dosyası. UID abonelikteki ile aynı: ikisi birden eklenirse takvim tek etkinlik gösterir. */
-export function meetingIcsHref(m: Meeting): string {
-  return `/takvim/takvim.ics?toplanti=${encodeURIComponent(m.id)}`;
+export function meetingIcsHref(m: Meeting, lang: Lang = "tr"): string {
+  return `${lang === "en" ? "/en" : ""}/takvim/takvim.ics?toplanti=${encodeURIComponent(m.id)}`;
 }
 
 /**
@@ -56,7 +66,6 @@ export function meetingIcsHref(m: Meeting): string {
  * uygulamasınca düzenli yenilenir, ertelenen ya da yeni eklenen toplantılar
  * kendiliğinden düşer.
  */
-export function subscribeHref(bankCode?: BankCode): string {
-  const path = bankCode ? `/takvim/takvim.ics?banka=${bankCode}` : "/takvim/takvim.ics";
-  return `${SITE_URL.replace(/^https?:/, "webcal:")}${path}`;
+export function subscribeHref(bankCode?: BankCode, lang: Lang = "tr"): string {
+  return `${SITE_URL.replace(/^https?:/, "webcal:")}${calendarIcsHref(bankCode, lang)}`;
 }

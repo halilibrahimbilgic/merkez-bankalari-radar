@@ -6,6 +6,7 @@ import { DataFreshness } from "@/components/DataFreshness";
 import { LangSwitch } from "@/components/LangSwitch";
 import { MobileMenu } from "@/components/MobileMenu";
 import { ThemeToggle } from "@/components/ThemeToggle";
+import { rssHref } from "@/lib/calendar-links";
 import { L, languageAlternates, localePath, type Lang } from "@/lib/i18n";
 import { SITE_URL, TELEGRAM_URL } from "@/lib/site";
 import { THEME_KEY } from "@/lib/theme";
@@ -33,11 +34,9 @@ export function rootMetadata(lang: Lang): Metadata {
       ? "Fed, ECB, CBRT, BoE, BoJ and RBA meeting calendar in Turkey time; market-implied rate probabilities and a hawk/dove score of central bankers' speeches — for education only."
       : "Fed, ECB, TCMB, BoE, BoJ ve RBA faiz toplantı takvimi Türkiye saatiyle; piyasanın fiyatladığı faiz olasılıkları ve merkez bankası konuşmalarının şahin/güvercin skoru — Türkçe, eğitim amaçlı.",
     metadataBase: new URL(SITE_URL),
-    alternates: {
-      ...languageAlternates(lang, "/"),
-      // RSS yalnızca Türkçe; İngilizce sayfada da aynı akış önerilir.
-      types: { "application/rss+xml": [{ url: "/rss.xml", title: en ? "Rate decisions (Turkish)" : "Faiz kararları" }] },
-    },
+    // RSS akış bağlantıları languageAlternates içinde: sayfa düzeyi
+    // alternates kökü geçersiz kıldığı için tek kaynak orada tutulur.
+    alternates: languageAlternates(lang, "/"),
     openGraph: {
       type: "website",
       locale: en ? "en_GB" : "tr_TR",
@@ -177,11 +176,11 @@ export function SiteShell({ lang, children }: { lang: Lang; children: React.Reac
                 "This site is for personal and educational use. Nothing here is investment advice.",
               )}{" "}
               <Link href={p("/hakkinda")} className="text-accent hover:underline">
-                {t("Kaynaklar ve yöntem", "Sources and methodology")}
+                {t("Kaynaklar ve veri", "Sources and data")}
               </Link>
             </p>
             <nav aria-label={t("Site bilgileri", "Site information")} className="mt-3 flex flex-wrap gap-x-4">
-              <Link href={p("/hakkinda")} className="inline-flex min-h-8 items-center text-accent hover:underline">
+              <Link href={p("/metodoloji")} className="inline-flex min-h-8 items-center text-accent hover:underline">
                 {t("Metodoloji", "Methodology")}
               </Link>
               <Link href={p("/gizlilik")} className="inline-flex min-h-8 items-center text-accent hover:underline">
@@ -193,8 +192,8 @@ export function SiteShell({ lang, children }: { lang: Lang; children: React.Reac
               <Link href={p("/gelistiriciler")} className="inline-flex min-h-8 items-center text-accent hover:underline">
                 {t("API", "API")}
               </Link>
-              <a href="/rss.xml" className="inline-flex min-h-8 items-center text-accent hover:underline">
-                {t("RSS", "RSS (Turkish)")}
+              <a href={rssHref(lang)} className="inline-flex min-h-8 items-center text-accent hover:underline">
+                RSS
               </a>
               <a href={TELEGRAM_URL} className="inline-flex min-h-8 items-center text-accent hover:underline" rel="me">
                 {t("Telegram", "Telegram (Turkish)")}
