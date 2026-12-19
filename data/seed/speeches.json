@@ -8,7 +8,18 @@
       "speakerName": "John C. Williams",
       "title": "Undiscovered country",
       "speechDate": "2026-12-17",
-      "sourceUrl": "https://www.bis.org/speeches/20261217-undiscovered-country"
+      "sourceUrl": "https://www.bis.org/speeches/20261217-undiscovered-country",
+      "summaryTr": "NY Fed Başkanı John Williams, 2026'yı sürprizlerin yılı olarak nitelendirip güçlü büyüme, iyileşen işgücü piyasası ve yapay zekâ kaynaklı talebin enflasyonu yeniden yükselttiğini söyledi. Enflasyonun hedefin çok üzerinde olduğunu, tarife ve enerji etkilerinin yanında yapay zekâ patinasının da kalıcı bir fiyat baskısı haline geldiğini belirtti. Ücret artışlarının ve enflasyon beklentilerinin kontrol altında olduğunu, ancak risklerin yukarı yönlü olduğunu vurgulayarak para politikasının kısıtlayıcı kalması gerektiğini ima etti.",
+      "hawkDoveScore": 6,
+      "scoreRationaleTr": "Enflasyonun 'çok yüksek' olduğu ve risklerin yukarı yönlü olduğu değerlendirmesi belirgin bir şahin duruşa işaret ediyor; ancak beklentilerin sabit ve ücretlerin uyumlu olduğu notu puanı uçlara taşımıyor.",
+      "hasPolicySignal": true,
+      "summaryEn": "NY Fed President John Williams described 2026 as a year of surprises, with strong growth, an improving labour market and AI-driven demand pushing inflation back up. He said inflation was far above target and that tariffs, energy and the AI boom had become persistent price pressures. While wage growth and expectations remain contained, he said risks are tilted to the upside, implying policy must stay restrictive.",
+      "scoreRationaleEn": "The assessment that inflation is 'much too high' with upside risks is clearly hawkish, but anchored expectations and contained wage growth keep the score away from the extremes.",
+      "titleTr": "Keşfedilmemiş ülke",
+      "model": "opencode/big-pickle",
+      "promptVersion": "3",
+      "scoredAt": "2026-12-19T12:45:21.126Z",
+      "scoredVia": "assistant"
     },
     {
       "id": "20261217-introductory-remarks-financial-stability-board-outreach-event-consultation-report-regulatory-and-supervisory",
@@ -18,7 +29,18 @@
       "speakerName": "Michelle W Bowman",
       "title": "Introductory remarks - Financial Stability Board outreach event on the Consultation Report for Regulatory and Supervisory Modernisation",
       "speechDate": "2026-12-17",
-      "sourceUrl": "https://www.bis.org/speeches/20261217-introductory-remarks-financial-stability-board-outreach-event-consultation-report-regulatory-and-supervisory"
+      "sourceUrl": "https://www.bis.org/speeches/20261217-introductory-remarks-financial-stability-board-outreach-event-consultation-report-regulatory-and-supervisory",
+      "summaryTr": "Michelle Bowman, FSB'nin düzenleme ve denetim modernizasyonu istişare raporuyla ilgili sanal toplantıyı açtı. Düzenleyici çerçevelerin finansal sistemle birlikte gelişmesinin, önemli risklere odaklanmanın ve orantılı denetim ile şeffaflığı sağlamanın önemini vurguladı. Konuşma kurumsal çerçeve ve finansal istikrarla ilgili olup para politikası sinyali taşımıyor.",
+      "hawkDoveScore": 0,
+      "scoreRationaleTr": "Düzenleyici modernizasyon ve finansal istikrar temalı konuşma; para politikası duruşuna dair sinyal içermiyor.",
+      "hasPolicySignal": false,
+      "summaryEn": "Michelle Bowman opened an FSB virtual outreach event on its consultation report on regulatory and supervisory modernisation. She stressed that frameworks must keep pace with the financial system, focus on material risks, and use proportional supervision and transparent policymaking. The remarks concern institutional design and financial stability, not monetary policy.",
+      "scoreRationaleEn": "A speech on regulatory modernisation and financial stability; it contains no monetary policy stance signal.",
+      "titleTr": "FSB düzenleyici ve denetimsel modernizasyon istişare toplantısı açılış konuşması",
+      "model": "opencode/big-pickle",
+      "promptVersion": "3",
+      "scoredAt": "2026-12-19T12:45:21.126Z",
+      "scoredVia": "assistant"
     },
     {
       "id": "20261217-cross-currents-us-economy-and-outlook-monetary-policy",
@@ -28,7 +50,18 @@
       "speakerName": "Michelle W Bowman",
       "title": "Cross currents in the US economy and outlook for monetary policy",
       "speechDate": "2026-12-17",
-      "sourceUrl": "https://www.bis.org/speeches/20261217-cross-currents-us-economy-and-outlook-monetary-policy"
+      "sourceUrl": "https://www.bis.org/speeches/20261217-cross-currents-us-economy-and-outlook-monetary-policy",
+      "summaryTr": "Fed Denetimden Sorumlu Başkan Yardımcısı Michelle Bowman, geçen haftaki FOMC toplantısında faiz aralığını 25 baz puan artırıp %4–4,25'e çıkarmayı desteklediğini söyledi. Enflasyonun beklendiğinden daha inatçı olduğunu, çekirdek PCE'nin Kasım'da %3,4'e yükseldiğini ve fiyat baskılarının yayılmasını engellemenin öncelik olduğunu vurguladı. Enerji ve yapay zekâ yatırımlarından kaynaklı baskıların geçici olmasını beklese de, finansal koşulların sıkılaşmasını ve büyümenin yavaşlamasını izleyeceğini belirtti.",
+      "hawkDoveScore": 5,
+      "scoreRationaleTr": "Son faiz artışını desteklemesi ve enflasyonun yayılmasına karşı tetikte olması şahin bir duruşa işaret ediyor; ancak geçici faktörlere ve sıkılaşan finansal koşullara yaptığı vurgu puanı sınırlıyor.",
+      "hasPolicySignal": true,
+      "summaryEn": "Fed Vice Chair for Supervision Michelle Bowman said she supported last week's 25 basis point FOMC rate increase to 4–4.25 per cent. She said inflation was more persistent than expected, with core PCE at 3.4 per cent in November, and preventing price pressures from broadening remained her priority. She expects energy and AI-related pressures to fade but noted tighter financial conditions and slowing growth.",
+      "scoreRationaleEn": "Her support for the recent rate rise and focus on preventing broader inflation indicate a hawkish stance, though her emphasis on transitory factors and tighter financial conditions tempers the score.",
+      "titleTr": "ABD ekonomisindeki çapraz akımlar ve para politikası görünümü",
+      "model": "opencode/big-pickle",
+      "promptVersion": "3",
+      "scoredAt": "2026-12-19T12:45:21.125Z",
+      "scoredVia": "assistant"
     },
     {
       "id": "20261216-managing-australias-official-reserve-assets",
@@ -38,7 +71,18 @@
       "speakerName": "Christopher Kent",
       "title": "Managing Australia’s Official Reserve Assets",
       "speechDate": "2026-12-16",
-      "sourceUrl": "https://www.bis.org/speeches/20261216-managing-australias-official-reserve-assets"
+      "sourceUrl": "https://www.bis.org/speeches/20261216-managing-australias-official-reserve-assets",
+      "summaryTr": "RBA Yardımcı Guvernörü Christopher Kent, altın fiyatlarındaki keskin artışın rezerv portföyündeki altın payını yükseltmesi nedeniyle yaklaşık 36 ton altın satıp döviz olarak tutmaya karar verdiklerini açıkladı. Altının risksiz, likit ve çeşitlendirilmiş rezerv hedefiyle uyumlu olması için yeni benchmark ağırlığı %10 olarak belirlendi. Kararın para politikası duruşuyla ilgisi olmadığı, rezerv yönetimi ve olası döviz müdahalesi kapasitesiyle ilgili olduğu vurgulandı.",
+      "hawkDoveScore": 0,
+      "scoreRationaleTr": "Rezerv portföyü ve altın ağırlığıyla ilgili teknik bir konuşma; faiz ya da para politikası sinyali vermiyor.",
+      "hasPolicySignal": false,
+      "summaryEn": "RBA Assistant Governor Christopher Kent said the RBA sold around 36 tonnes of gold and held the proceeds in foreign currency after a sharp price rally raised gold's share of reserves. A new 10 per cent benchmark allocation will be maintained through regular buying and selling. The decision concerns reserve management and FX intervention capacity, not the monetary policy stance.",
+      "scoreRationaleEn": "A technical speech on reserve portfolio management and gold allocation; it contains no rate or monetary policy signal.",
+      "titleTr": "Avustralya'nın resmi döviz rezervlerinin yönetimi",
+      "model": "opencode/big-pickle",
+      "promptVersion": "3",
+      "scoredAt": "2026-12-19T12:45:21.123Z",
+      "scoredVia": "assistant"
     },
     {
       "id": "20261216-supervision-and-regulation",
@@ -48,7 +92,18 @@
       "speakerName": "Michelle W Bowman",
       "title": "Supervision and regulation",
       "speechDate": "2026-12-16",
-      "sourceUrl": "https://www.bis.org/speeches/20261216-supervision-and-regulation"
+      "sourceUrl": "https://www.bis.org/speeches/20261216-supervision-and-regulation",
+      "summaryTr": "Fed Denetimden Sorumlu Başkan Yardımcısı Michelle Bowman, Senato bankacılık komitesinde Basel III, stres testi ve CAMELS reformlarını tamamladıklarını, SVB incelemesi ışığında denetim işlevini yeniden yapılandırdıklarını anlattı. Topluluk bankaları için eşiklerin yükseltilmesi ve düzenleyici yükün azaltılmasına yönelik adımları özetledi. Konuşma bankacılık denetimi ve düzenlemesiyle sınırlı, para politikası sinyali içermiyor.",
+      "hawkDoveScore": 0,
+      "scoreRationaleTr": "Konuşmanın tamamı denetim ve düzenleme reformlarına odaklı; para politikası duruşuna dair bir değerlendirme yok.",
+      "hasPolicySignal": false,
+      "summaryEn": "Fed Vice Chair for Supervision Michelle Bowman told the Senate committee that the Board had finalised Basel III, stress testing and CAMELS reforms and was restructuring its supervisory function after the SVB review. She outlined steps to raise thresholds and reduce regulatory burden for community banks. The remarks focus on banking supervision and regulation rather than monetary policy.",
+      "scoreRationaleEn": "The remarks focus entirely on supervisory and regulatory reform; there is no assessment of the monetary policy stance.",
+      "titleTr": "Denetim ve düzenleme",
+      "model": "opencode/big-pickle",
+      "promptVersion": "3",
+      "scoredAt": "2026-12-19T12:45:21.125Z",
+      "scoredVia": "assistant"
     },
     {
       "id": "20261215-modernising-uk-financial-markets-experimentation-adoption",
@@ -57,7 +112,18 @@
       "speakerName": "Andrew Bailey",
       "title": "Modernising UK financial markets - from experimentation to adoption",
       "speechDate": "2026-12-15",
-      "sourceUrl": "https://www.bis.org/speeches/20261215-modernising-uk-financial-markets-experimentation-adoption"
+      "sourceUrl": "https://www.bis.org/speeches/20261215-modernising-uk-financial-markets-experimentation-adoption",
+      "summaryTr": "BoE Başkanı Andrew Bailey, tokenize finans piyasalarında deney aşamasından ölçekli kullanıma geçiş için kamu-özel sektör işbirliği ve düzenleyici altyapının önemini vurguladı. Başarıyı teknolojinin yeniliğiyle değil, piyasaların verimliliği, dayanıklılığı ve rekabet gücüyle ölçmek gerektiğini söyledi. Merkez bankası parasıyla uzlaştırma ve RTGS yatırımlarının dijital menkul kıymetler alanındaki çalışmaları desteklediğini belirtti.",
+      "hawkDoveScore": 0,
+      "scoreRationaleTr": "Konuşma finansal altyapı ve düzenleme üzerine; para politikası duruşuna ilişkin ileriye dönük bir sinyal içermiyor.",
+      "hasPolicySignal": false,
+      "summaryEn": "BoE Governor Andrew Bailey said tokenised financial markets must move from experimentation to scaled adoption through public-private cooperation and sound regulatory infrastructure. Success should be judged by market efficiency, resilience and competitiveness, not by the novelty of technology. He highlighted central bank money settlement and RTGS investments as foundations for the Digital Securities Sandbox.",
+      "scoreRationaleEn": "The speech concerns financial market infrastructure and regulation; it gives no forward-looking monetary policy signal.",
+      "titleTr": "İngiltere finans piyasalarının modernleşmesi: deneyden yaygın kullanıma",
+      "model": "opencode/big-pickle",
+      "promptVersion": "3",
+      "scoredAt": "2026-12-19T12:45:21.122Z",
+      "scoredVia": "assistant"
     },
     {
       "id": "20261215-future-money-and-finance-europe",
@@ -67,7 +133,18 @@
       "speakerName": "Claudia Buch",
       "title": "The future of money and finance in Europe",
       "speechDate": "2026-12-15",
-      "sourceUrl": "https://www.bis.org/speeches/20261215-future-money-and-finance-europe"
+      "sourceUrl": "https://www.bis.org/speeches/20261215-future-money-and-finance-europe",
+      "summaryTr": "ECB Denetim Kurulu Başkanı Claudia Buch, bankaların geleceğini yapay zekâ, dağıtık defter teknolojisi ve kuantum bilişim gibi yeniliklerin şekillendireceğini söyledi. Finansal krizlerin uzun gölgelerine rağmen kurum inşasının euro bölgesi bankacılık sektörünü daha dayanıklı hale getirdiğini vurguladı. Teknolojinin finansal hizmetleri değiştireceğini, ancak bilinen risklerin kalıcı olacağını ve sağlam düzenleme gerektiğini belirtti.",
+      "hawkDoveScore": 0,
+      "scoreRationaleTr": "Bankacılık birliği, teknoloji ve düzenleme üzerine bir konuşma; para politikası duruşuna ilişkin sinyal içermiyor.",
+      "hasPolicySignal": false,
+      "summaryEn": "ECB Supervisory Board Chair Claudia Buch said banks' future will be shaped by AI, distributed ledger technology and quantum computing. She noted the long shadows of financial crises while stressing that institution building has made the euro area banking sector more resilient. Technology will change financial services, she said, but familiar risks remain and require sound regulation.",
+      "scoreRationaleEn": "A speech on banking union, technology and regulation; it contains no monetary policy stance signal.",
+      "titleTr": "Avrupa'da para ve finansın geleceği",
+      "model": "opencode/big-pickle",
+      "promptVersion": "3",
+      "scoredAt": "2026-12-19T12:46:12.280Z",
+      "scoredVia": "assistant"
     },
     {
       "id": "20261215-continuous-improvement-financial-stability-analysis",
@@ -77,7 +154,18 @@
       "speakerName": "Lisa D Cook",
       "title": "Continuous improvement in financial stability analysis",
       "speechDate": "2026-12-15",
-      "sourceUrl": "https://www.bis.org/speeches/20261215-continuous-improvement-financial-stability-analysis"
+      "sourceUrl": "https://www.bis.org/speeches/20261215-continuous-improvement-financial-stability-analysis",
+      "summaryTr": "Fed Yönetim Kurulu Üyesi Lisa Cook, Finansal İstikrar Komitesi'nin on yıllık çalışmasını ve finansal sistemdeki kırılganlıkları izleme yaklaşımını anlattı. Yeni teknolojilerin finansal sistemi dönüştürdüğünü, analiz yöntemlerinin ve veri kaynaklarının sürekli güncellenmesi gerektiğini vurguladı. Finansal istikrarın bir varış noktası değil, sürekli bir öğrenme süreci olduğunu belirtti.",
+      "hawkDoveScore": 0,
+      "scoreRationaleTr": "Finansal istikrar analizi ve kurumsal süreçlerle ilgili; faiz ya da para politikası sinyali yok.",
+      "hasPolicySignal": false,
+      "summaryEn": "Fed Governor Lisa Cook described a decade of work by the Financial Stability Committee and its approach to monitoring vulnerabilities. She said new technologies are reshaping the financial system and analytical methods and data sources must keep improving. She framed financial stability as a continuous journey rather than a destination.",
+      "scoreRationaleEn": "About financial stability analysis and institutional processes; no rate or monetary policy signal.",
+      "titleTr": "Finansal istikrar analizinde sürekli iyileştirme",
+      "model": "opencode/big-pickle",
+      "promptVersion": "3",
+      "scoredAt": "2026-12-19T12:46:12.280Z",
+      "scoredVia": "assistant"
     },
     {
       "id": "20261215-bank-resilience-age-ai-and-emerging-risks-cryptography",
@@ -87,7 +175,18 @@
       "speakerName": "Frank Elderson",
       "title": "Bank resilience in the age of AI and emerging risks to cryptography",
       "speechDate": "2026-12-15",
-      "sourceUrl": "https://www.bis.org/speeches/20261215-bank-resilience-age-ai-and-emerging-risks-cryptography"
+      "sourceUrl": "https://www.bis.org/speeches/20261215-bank-resilience-age-ai-and-emerging-risks-cryptography",
+      "summaryTr": "ECB Yönetim Kurulu Üyesi Frank Elderson, yapay zekâ ve kriptografiye yönelik yeni risklerin bankaların rekabet yapısını, bilançolarını ve operasyonel risklerini nasıl etkilediğini anlattı. Yapay zekânın verimlilik sağlayabileceğini, ancak yaygın benimsemenin yatırım ve sermaye piyasası derinleşmesi gerektirdiğini söyledi. Denetim odağının teknolojik dönüşümün risklerine yönelik olduğunu vurguladı.",
+      "hawkDoveScore": 0,
+      "scoreRationaleTr": "Bankacılık denetimi ve teknoloji riskleri üzerine; para politikası duruşuna dair bir değerlendirme içermiyor.",
+      "hasPolicySignal": false,
+      "summaryEn": "ECB Executive Board member Frank Elderson discussed how AI and cryptography risks reshape banks' competitive landscape, balance sheets and operational shocks. He said AI can boost efficiency but broad adoption requires large investment and deeper capital markets. His focus was on supervisory implications of technological change.",
+      "scoreRationaleEn": "Focused on banking supervision and technology risks; no assessment of the monetary policy stance.",
+      "titleTr": "Yapay zekâ çağında bankaların dayanıklılığı ve kriptografi riskleri",
+      "model": "opencode/big-pickle",
+      "promptVersion": "3",
+      "scoredAt": "2026-12-19T12:46:12.280Z",
+      "scoredVia": "assistant"
     },
     {
       "id": "20261211-ai-opportunity-euro-area-and-european-central-bank",
@@ -97,7 +196,18 @@
       "speakerName": "Boris Vujčić",
       "title": "The AI opportunity for the euro area and the European Central Bank",
       "speechDate": "2026-12-11",
-      "sourceUrl": "https://www.bis.org/speeches/20261211-ai-opportunity-euro-area-and-european-central-bank"
+      "sourceUrl": "https://www.bis.org/speeches/20261211-ai-opportunity-euro-area-and-european-central-bank",
+      "summaryTr": "ECB Başkan Yardımcısı Boris Vujčić, yapay zekânın Avrupa'da benimsenmesinin verimlilik kazanımları sağlayabileceğini, ancak kıtanın teknoloji ve hesaplama altyapısında dışa bağımlı olduğunu söyledi. Yapay zekâ yatırımlarının euro bölgesinde faiz oranları üzerinde yukarı yönlü baskı oluşturduğunu ve enerji şokuyla birlikte fiyat baskılarını artırdığını belirtti. Enflasyonun kalıcı hale gelmesini önlemek için anahtar faiz oranlarını Haziran ve Eylül'de iki kez yükselttiklerini, ancak odağın teknoloji ve ECB'nin kendi dijital dönüşümü olduğunu vurguladı.",
+      "hawkDoveScore": 2,
+      "scoreRationaleTr": "İki faiz artışına ve enflasyonun kalıcılığına yaptığı vurgu hafif şahin bir duruşa işaret ediyor; ancak bunlar geçmiş eylemler olarak sunuluyor ve konuşmanın ana odağı yapay zekâ.",
+      "hasPolicySignal": true,
+      "summaryEn": "ECB Vice-President Boris Vujčić said AI adoption in Europe could deliver productivity gains but the continent depends on foreign technology and computing infrastructure. He noted AI investment has put upward pressure on interest rates in the euro area and, alongside the energy shock, on prices. He recalled two key rate increases in June and September to prevent persistent inflation, while keeping the focus on technology and the ECB's own digital transformation.",
+      "scoreRationaleEn": "The reference to two rate rises and persistent inflation implies a mildly hawkish stance, but these are described as past actions within a speech centred on AI.",
+      "titleTr": "Yapay zekâ: Euro bölgesi ve ECB için bir fırsat",
+      "model": "opencode/big-pickle",
+      "promptVersion": "3",
+      "scoredAt": "2026-12-19T12:46:12.280Z",
+      "scoredVia": "assistant"
     },
     {
       "id": "20261210-statement-european-central-bank-general-council-seminar",
@@ -106,7 +216,18 @@
       "speakerName": "Gent Sejko",
       "title": "Statement - European Central Bank General Council Seminar",
       "speechDate": "2026-12-10",
-      "sourceUrl": "https://www.bis.org/speeches/20261210-statement-european-central-bank-general-council-seminar"
+      "sourceUrl": "https://www.bis.org/speeches/20261210-statement-european-central-bank-general-council-seminar",
+      "summaryTr": "Arnavutluk Merkez Bankası Başkanı Gent Sejko, Arnavutluk'un Avrupa entegrasyonunun ekonomik bir gerçek olduğunu, AB'ye ihracatın ve yabancı yatırımın ülke ekonomisini dönüştürdüğünü söyledi. Enflasyon hedeflemesi ve esnek döviz kuru çerçevesinin ülkeye özgü koşullara göre politika yanıtı verilmesini sağladığını, güçlü kurun ithal enflasyonunu sınırlayarak daha az sert bir sıkılaşma döngüsüne olanak tanıdığını belirtti. Merkez bankası bağımsızlığı ve kurumsal yakınsamanın önemini vurguladı.",
+      "hawkDoveScore": 0,
+      "scoreRationaleTr": "Geçmiş dönem politika çerçevesi ve kurumsal entegrasyon üzerine bir değerlendirme; mevcut para politikası duruşuna dair ileriye dönük sinyal yok.",
+      "hasPolicySignal": false,
+      "summaryEn": "Bank of Albania Governor Gent Sejko said European integration is already an economic reality for Albania, with strong EU trade and investment links. He said inflation targeting and a flexible exchange rate allow policy to be tailored to domestic conditions, with currency appreciation limiting imported inflation and allowing a less aggressive tightening cycle. He stressed central bank independence and institutional convergence.",
+      "scoreRationaleEn": "A retrospective assessment of the policy framework and institutional integration; no forward-looking signal on the current monetary stance.",
+      "titleTr": "ECB Genel Konsey Semineri konuşması",
+      "model": "opencode/big-pickle",
+      "promptVersion": "3",
+      "scoredAt": "2026-12-19T12:46:12.280Z",
+      "scoredVia": "assistant"
     },
     {
       "id": "20261210-hearing-committee-economic-and-monetary-affairs-european-parliament",
@@ -116,7 +237,18 @@
       "speakerName": "Claudia Buch",
       "title": "Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
       "speechDate": "2026-12-10",
-      "sourceUrl": "https://www.bis.org/speeches/20261210-hearing-committee-economic-and-monetary-affairs-european-parliament"
+      "sourceUrl": "https://www.bis.org/speeches/20261210-hearing-committee-economic-and-monetary-affairs-european-parliament",
+      "summaryTr": "ECB Denetim Kurulu Başkanı Claudia Buch, 2026 denetim incelemesi sonuçlarını ve 2027–29 denetim önceliklerini sundu. Bankacılık sektörünün sermaye, likidite ve kârlılık açısından genel olarak dayanıklı olduğunu, ancak yönetişim, kredi riski ve operasyonel dayanıklılığın izlenmesi gerektiğini söyledi. Basel III uygulaması ve risk ağırlıklı varlıklardaki sermaye gerekliliklerinin mevcut seviyelerini koruduğunu belirtti.",
+      "hawkDoveScore": 0,
+      "scoreRationaleTr": "Konuşma bankacılık denetimi ve sermaye gereklilikleriyle ilgili; para politikası duruşuna dair bir sinyal içermiyor.",
+      "hasPolicySignal": false,
+      "summaryEn": "ECB Supervisory Board Chair Claudia Buch presented the 2026 supervisory review results and 2027–29 priorities. She said the banking sector remains broadly resilient but governance, credit risk and operational resilience need attention. She noted that capital requirements under Basel III remain broadly unchanged.",
+      "scoreRationaleEn": "The speech concerns banking supervision and capital requirements; it gives no monetary policy stance signal.",
+      "titleTr": "Avrupa Parlamentosu Ekonomi ve Para Politikası Komitesi duruşması",
+      "model": "opencode/big-pickle",
+      "promptVersion": "3",
+      "scoredAt": "2026-12-19T12:46:12.279Z",
+      "scoredVia": "assistant"
     },
     {
       "id": "20261210-why-financial-literacy-matters-europes-future",
@@ -126,7 +258,18 @@
       "speakerName": "Christine Lagarde",
       "title": "Why financial literacy matters for Europe’s future",
       "speechDate": "2026-12-10",
-      "sourceUrl": "https://www.bis.org/speeches/20261210-why-financial-literacy-matters-europes-future"
+      "sourceUrl": "https://www.bis.org/speeches/20261210-why-financial-literacy-matters-europes-future",
+      "summaryTr": "ECB Başkanı Christine Lagarde, Avrupa'nın savunma, yapay zekâ ve temiz enerji yatırımları için büyük finansman ihtiyacı olduğunu, hanehalklarının birikimlerinin hisse senedi yerine düşük getirili mevduatlarda toplandığını söyledi. Finansal okuryazarlığın yatırım kültürünü geliştirerek emeklilik gelirlerini artırabileceğini vurguladı. Konuşma tasarruf ve yatırım teşviki üzerine olup para politikası sinyali içermiyor.",
+      "hawkDoveScore": 0,
+      "scoreRationaleTr": "Finansal okuryazarlık ve tasarruf-yatırım temalı; para politikası duruşuna dair sinyal yok.",
+      "hasPolicySignal": false,
+      "summaryEn": "ECB President Christine Lagarde said Europe needs massive investment in defence, AI and clean energy while households hold most savings in low-yield deposits rather than equities. She argued that financial literacy can improve investment culture and retirement incomes. The speech concerns savings and investment, not monetary policy.",
+      "scoreRationaleEn": "Focused on financial literacy and savings/investment; no monetary policy stance signal.",
+      "titleTr": "Finansal okuryazarlık Avrupa'nın geleceği için neden önemli",
+      "model": "opencode/big-pickle",
+      "promptVersion": "3",
+      "scoredAt": "2026-12-19T12:46:59.126Z",
+      "scoredVia": "assistant"
     },
     {
       "id": "20261210-japans-economy-and-monetary-policy",
@@ -136,7 +279,18 @@
       "speakerName": "Kazuo Ueda",
       "title": "Japan's economy and monetary policy",
       "speechDate": "2026-12-10",
-      "sourceUrl": "https://www.bis.org/speeches/20261210-japans-economy-and-monetary-policy"
+      "sourceUrl": "https://www.bis.org/speeches/20261210-japans-economy-and-monetary-policy",
+      "summaryTr": "BoJ Başkanı Kazuo Ueda, temel enflasyonun %2 hedefiyle uyumlu olduğunu, finansal koşulların hâlâ gevşek olduğunu ve politika faizinin yaklaşık %1,25 seviyesinde bulunduğunu söyledi. Bankanın ekonomik ve fiyat gelişmelerine ve finansal koşullara bağlı olarak politika faizini kademeli artırmaya devam edeceğini belirtti. Ücret ve fiyat artışlarının kalıcı hale gelmesi riskine özellikle dikkat edileceğini vurguladı.",
+      "hawkDoveScore": 4,
+      "scoreRationaleTr": "Faiz artışlarına devam edileceğinin açıkça ifade edilmesi ve ücret-fiyat risklerine vurgu belirgin bir şahin duruşa işaret ediyor; kademeli ve veriye bağlı yaklaşım puanı daha yükseğe taşımıyor.",
+      "hasPolicySignal": true,
+      "summaryEn": "BoJ Governor Kazuo Ueda said underlying inflation is broadly consistent with the 2 per cent target and financial conditions remain accommodative, with the policy rate around 1.25 per cent. He said the Bank will continue to raise the policy rate and adjust accommodation in response to economic, price and financial developments, with particular attention to persistent wage and price increases.",
+      "scoreRationaleEn": "The explicit commitment to continue raising rates and focus on wage-price risks is clearly hawkish, though the gradual, data-dependent approach limits the score.",
+      "titleTr": "Japonya ekonomisi ve para politikası",
+      "model": "opencode/big-pickle",
+      "promptVersion": "3",
+      "scoredAt": "2026-12-19T12:46:59.125Z",
+      "scoredVia": "assistant"
     },
     {
       "id": "20261210-euro-yield-curve-2026-versus-2019",
@@ -146,7 +300,18 @@
       "speakerName": "Philip R Lane",
       "title": "The euro yield curve - 2026 versus 2019",
       "speechDate": "2026-12-10",
-      "sourceUrl": "https://www.bis.org/speeches/20261210-euro-yield-curve-2026-versus-2019"
+      "sourceUrl": "https://www.bis.org/speeches/20261210-euro-yield-curve-2026-versus-2019",
+      "summaryTr": "ECB Yönetim Kurulu Üyesi Philip Lane, 2019'daki parasal genişleme ortamı ile 2026'daki arz şoku ve yüksek faiz ortamını karşılaştırdı. Uzun vadeli faiz artışının büyük ölçüde küresel kaynaklı vade primi olduğunu, enflasyon beklentilerinin sabit kaldığını belirtti. Artan getirilerin talebi baskılayacağını, ancak bunun gelecek faiz kararları için doğrudan bir sinyal olmadığını açıkça söyledi.",
+      "hawkDoveScore": 0,
+      "scoreRationaleTr": "Para politikası duruşunun araçları ve getiri eğrisinin yorumlanması tartışılıyor; ancak yazar gelecek kararlara ilişkin sinyal vermediğini açıkça belirtiyor, bu yüzden puan 0.",
+      "hasPolicySignal": true,
+      "summaryEn": "ECB Executive Board member Philip Lane compared the 2019 disinflationary environment with today's supply-shock-driven, higher-rate setting. He said the rise in long-term yields mainly reflects global term premia rather than de-anchored expectations. He noted higher yields damp demand but stressed this is not a signal about future policy decisions.",
+      "scoreRationaleEn": "The speech discusses stance calibration and yield curve interpretation, but the author explicitly says it is not a signal about future decisions, hence a score of 0.",
+      "titleTr": "Euro getiri eğrisi: 2026 ve 2019 karşılaştırması",
+      "model": "opencode/big-pickle",
+      "promptVersion": "3",
+      "scoredAt": "2026-12-19T12:46:59.125Z",
+      "scoredVia": "assistant"
     },
     {
       "id": "20261210-effective-macroprudential-policy-uncertain-world",
@@ -156,7 +321,18 @@
       "speakerName": "Boris Vujčić",
       "title": "Effective macroprudential policy in an uncertain world",
       "speechDate": "2026-12-10",
-      "sourceUrl": "https://www.bis.org/speeches/20261210-effective-macroprudential-policy-uncertain-world"
+      "sourceUrl": "https://www.bis.org/speeches/20261210-effective-macroprudential-policy-uncertain-world",
+      "summaryTr": "ECB Başkan Yardımcısı Boris Vujčić, makro ihtiyati araçların on yıllık deneyimini değerlendirerek bankacılık sektöründe yeterli sermaye tamponlarının korunmasının önemini vurguladı. Sermaye ve borçlanıcı temelli önlemlerin tasarımına, kriz dönemlerinde tamponların serbest bırakılmasının etkilerine odaklandı. Konuşma finansal istikrar ve düzenleme araçlarıyla ilgili, para politikası duruşuna dair sinyal içermiyor.",
+      "hawkDoveScore": 0,
+      "scoreRationaleTr": "Makro ihtiyati politika ve finansal istikrar temalı; faiz ya da duruş sinyali içermiyor.",
+      "hasPolicySignal": false,
+      "summaryEn": "ECB Vice-President Boris Vujčić reviewed a decade of macroprudential policy experience and stressed the need to build and maintain adequate capital buffers. He discussed the design of capital-based and borrower-based measures and the effects of releasing buffers in crises. The speech concerns financial stability tools rather than the monetary policy stance.",
+      "scoreRationaleEn": "Thematic focus is macroprudential policy and financial stability; no rate or stance signal.",
+      "titleTr": "Belirsiz bir dünyada etkili makro ihtiyati politika",
+      "model": "opencode/big-pickle",
+      "promptVersion": "3",
+      "scoredAt": "2026-12-19T12:46:59.125Z",
+      "scoredVia": "assistant"
     },
     {
       "id": "20261208-hearing-committee-economic-and-monetary-affairs-european-parliament",
@@ -166,7 +342,18 @@
       "speakerName": "Christine Lagarde",
       "title": "Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
       "speechDate": "2026-12-08",
-      "sourceUrl": "https://www.bis.org/speeches/20261208-hearing-committee-economic-and-monetary-affairs-european-parliament"
+      "sourceUrl": "https://www.bis.org/speeches/20261208-hearing-committee-economic-and-monetary-affairs-european-parliament",
+      "summaryTr": "ECB Başkanı Christine Lagarde, Ekim toplantısında faizleri sabit tuttuklarını, Haziran ve Eylül'de 25'er baz puan artış yaptıklarını hatırlattı. Enflasyonun yukarı, büyümenin aşağı yönlü riskleri sürdüğünü, bu yüzden ölçülü ve toplantı toplantı veriye dayalı bir yaklaşımı koruyacaklarını söyledi. Sanayi politikasının verimliliği artırarak ya da maliyetleri yükselterek para politikasını etkileyebileceğini, belirli bir faiz patikasına ön taahhüt vermediklerini belirtti.",
+      "hawkDoveScore": 0,
+      "scoreRationaleTr": "İki faiz artışının ardından sabit duruş ve ölçülü, veriye dayalı yaklaşım dengeli bir sinyal; yukarı yönlü enflasyon riskleri puanı sınırlı şahine çekmiyor.",
+      "hasPolicySignal": true,
+      "summaryEn": "ECB President Christine Lagarde recalled that rates were held in October after two 25 basis point hikes in June and September. She said upside risks to inflation and downside risks to growth persist, so a measured, data-dependent, meeting-by-meeting approach remains appropriate. She discussed how industrial policy can affect monetary policy through productivity or costs and said the ECB is not pre-committing to a rate path.",
+      "scoreRationaleEn": "A hold following two hikes and a measured, data-dependent approach indicate a balanced stance; upside inflation risks do not push the score into clearly hawkish territory.",
+      "titleTr": "Avrupa Parlamentosu Ekonomi ve Para Politikası Komitesi duruşması",
+      "model": "opencode/big-pickle",
+      "promptVersion": "3",
+      "scoredAt": "2026-12-19T12:46:59.124Z",
+      "scoredVia": "assistant"
     },
     {
       "id": "20261208-supervision-and-regulation",
@@ -176,7 +363,18 @@
       "speakerName": "Michelle W Bowman",
       "title": "Supervision and regulation",
       "speechDate": "2026-12-08",
-      "sourceUrl": "https://www.bis.org/speeches/20261208-supervision-and-regulation"
+      "sourceUrl": "https://www.bis.org/speeches/20261208-supervision-and-regulation",
+      "summaryTr": "Michelle Bowman, Temsilciler Meclifi Finansal Hizmetler Komitesi'nde stres testi, CAMELS ve Basel III düzenlemelerindeki ilerlemeyi anlattı. Topluluk bankaları için eşiklerin güncellenmesi ve denetim işlevinin yeniden yapılandırılması üzerine odaklandı. Konuşma bankacılık denetimiyle ilgili olup para politikası sinyali taşımıyor.",
+      "hawkDoveScore": 0,
+      "scoreRationaleTr": "Denetim ve düzenleme reformlarına odaklı; para politikası duruşuna dair sinyal yok.",
+      "hasPolicySignal": false,
+      "summaryEn": "Michelle Bowman told the House Financial Services Committee about progress on stress testing, CAMELS and Basel III rules. She focused on updating thresholds for community banks and restructuring the supervisory function. The remarks concern banking supervision, not monetary policy.",
+      "scoreRationaleEn": "Focused on supervisory and regulatory reform; no monetary policy stance signal.",
+      "titleTr": "Denetim ve düzenleme",
+      "model": "opencode/big-pickle",
+      "promptVersion": "3",
+      "scoredAt": "2026-12-19T12:46:59.125Z",
+      "scoredVia": "assistant"
     },
     {
       "id": "20261208-sparks-catching-and-damp-squibs-where-could-we-be-really-wrong",
@@ -185,7 +383,18 @@
       "speakerName": "Sarah Breeden",
       "title": "Sparks catching and damp squibs - where could we be really wrong?",
       "speechDate": "2026-12-08",
-      "sourceUrl": "https://www.bis.org/speeches/20261208-sparks-catching-and-damp-squibs-where-could-we-be-really-wrong"
+      "sourceUrl": "https://www.bis.org/speeches/20261208-sparks-catching-and-damp-squibs-where-could-we-be-really-wrong",
+      "summaryTr": "BoE MPC üyesi Sarah Breeden, finansal istikrar bakış açısıyla enflasyon risklerinin merkez senaryodan sapabileceğini, işgücü piyasası ve yapay zekânın görünümü değiştirebileceğini söyledi. Enerji şokunun etkilerinin henüz ikinci tur etkileri göstermediğini, aktivitenin ve işgücü piyasasının beklentiden iyi olduğunu belirtti. Aralık kararı için ek faiz artışı olasılığının masada olduğunu, ancak kesin olmadığını ifade etti.",
+      "hawkDoveScore": 1,
+      "scoreRationaleTr": "Ek faiz artışının masada olması hafif şahin, ancak 'kesin değil' ifadesi ve ikinci tur etkilerin bulunmaması puanı 1'de tutuyor.",
+      "hasPolicySignal": true,
+      "summaryEn": "BoE MPC member Sarah Breeden used a financial stability lens to examine how inflation risks could deviate from the central case, with the labour market and AI able to change the outlook. She said the energy shock has not yet produced second-round effects and activity and labour market have held up better than expected. For the December decision, she said a further Bank Rate increase is in play but not assured.",
+      "scoreRationaleEn": "A further rate rise being in play is mildly hawkish, but 'not assured' and the absence of second-round effects keep the score at 1.",
+      "titleTr": "Kıvılcımlar ve sönen kükürt: nerede yanılabiliriz?",
+      "model": "opencode/big-pickle",
+      "promptVersion": "3",
+      "scoredAt": "2026-12-19T12:47:40.956Z",
+      "scoredVia": "assistant"
     },
     {
       "id": "20261203-resilience-age-shocks-lessons-central-and-eastern-europe",
@@ -195,7 +404,18 @@
       "speakerName": "Boris Vujčić",
       "title": "Resilience in an age of shocks - lessons from central and eastern Europe",
       "speechDate": "2026-12-03",
-      "sourceUrl": "https://www.bis.org/speeches/20261203-resilience-age-shocks-lessons-central-and-eastern-europe"
+      "sourceUrl": "https://www.bis.org/speeches/20261203-resilience-age-shocks-lessons-central-and-eastern-europe",
+      "summaryTr": "ECB Başkan Yardımcısı Boris Vujčić, Orta ve Doğu Avrupa ülkelerinin entegrasyondan kazanç sağladığını, ancak aynı açıklığın onları tekrarlayan şoklara maruz bıraktığını söyledi. Enflasyon beklentilerinin sabit kalmasının arz şoklarının kalıcı enflasyona dönmesini engellediğini, sağlam makro ihtiyati politikaların ülkeye özgü döngüleri ele almada önemli olduğunu vurguladı. Konuşma bölgesel dayanıklılık ve finansal istikrar üzerinedir.",
+      "hawkDoveScore": 0,
+      "scoreRationaleTr": "Dayanıklılık, entegrasyon ve makro ihtiyati politika temalı; para politikası duruşuna dair sinyal içermiyor.",
+      "hasPolicySignal": false,
+      "summaryEn": "ECB Vice-President Boris Vujčić said central and eastern European countries gained from integration but the same openness exposed them to repeated shocks. He noted anchored inflation expectations prevent supply shocks becoming persistent inflation and stressed sound macroprudential policy for country-specific cycles. The speech focuses on regional resilience and financial stability.",
+      "scoreRationaleEn": "Thematic focus is resilience, integration and macroprudential policy; no monetary policy stance signal.",
+      "titleTr": "Şoklar çağında dayanıklılık: Orta ve Doğu Avrupa'dan dersler",
+      "model": "opencode/big-pickle",
+      "promptVersion": "3",
+      "scoredAt": "2026-12-19T12:47:40.955Z",
+      "scoredVia": "assistant"
     },
     {
       "id": "20261203-economic-mixdown",
@@ -204,7 +424,18 @@
       "speakerName": "John C. Williams",
       "title": "The economic mixdown",
       "speechDate": "2026-12-03",
-      "sourceUrl": "https://www.bis.org/speeches/20261203-economic-mixdown"
+      "sourceUrl": "https://www.bis.org/speeches/20261203-economic-mixdown",
+      "summaryTr": "NY Fed Başkanı John Williams, ekonominin güçlü ve dirençli olduğunu, işsizliğin önümüzdeki yıl %4'e inmesini beklediğini söyledi. Enflasyonun bu yıl yaklaşık %3,5 olacağını, tarife ve enerji etkilerinin azalmasıyla gelecek yıl %2'nin biraz üzerine ineceğini öngördü. Ancak arz şoklarının enflasyon risklerini yukarı yönlü tuttuğunu, enflasyonu zamanında ve kalıcı olarak %2'ye döndürmek için eylemlerin gerektiğini vurguladı.",
+      "hawkDoveScore": 3,
+      "scoreRationaleTr": "Enflasyonun hâlâ çok yüksek olduğu ve eylem gerektiği vurgusu şahin; ancak yumuşama öngörüsü ve veriye bağlı dil puanı orta düzeyde tutuyor.",
+      "hasPolicySignal": true,
+      "summaryEn": "NY Fed President John Williams said the economy is strong and resilient and expects unemployment to edge down to 4 per cent. He projected inflation of about 3.5 per cent this year, easing to just above 2 per cent next year as tariff and energy effects fade. He stressed that supply shocks keep inflation risks tilted up and that actions are needed to restore inflation to 2 per cent in a timely and sustained way.",
+      "scoreRationaleEn": "The emphasis that inflation remains too high and action is needed is hawkish, but the forecast of gradual disinflation and data-dependent language keep the score moderate.",
+      "titleTr": "Ekonomik miksaj",
+      "model": "opencode/big-pickle",
+      "promptVersion": "3",
+      "scoredAt": "2026-12-19T12:47:40.954Z",
+      "scoredVia": "assistant"
     },
     {
       "id": "20261203-modernizing-banking-supervision-shared-agenda-americas",
@@ -214,7 +445,18 @@
       "speakerName": "Michelle W Bowman",
       "title": "Modernizing banking supervision - a shared agenda for the Americas",
       "speechDate": "2026-12-03",
-      "sourceUrl": "https://www.bis.org/speeches/20261203-modernizing-banking-supervision-shared-agenda-americas"
+      "sourceUrl": "https://www.bis.org/speeches/20261203-modernizing-banking-supervision-shared-agenda-americas",
+      "summaryTr": "Michelle Bowman, Amerika bankacılık denetimi toplantısında denetim çerçevelerinin gelecek riskleri öngörecek şekilde güncellenmesi gerektiğini söyledi. Denetim başarısızlıklarından çıkarılacak dersleri, net yetki ve hesap verebilirliğin önemini ve düzenleyici çerçevelerin düzenli gözden geçirilmesini vurguladı. Konuşma tamamen bankacılık denetimi üzerine olup para politikası sinyali içermiyor.",
+      "hawkDoveScore": 0,
+      "scoreRationaleTr": "Denetim ve düzenleme odaklı; para politikası duruşuna dair sinyal yok.",
+      "hasPolicySignal": false,
+      "summaryEn": "Michelle Bowman told an Americas banking supervision meeting that frameworks must be modernised to anticipate future risks. She highlighted lessons from supervisory failures, the need for clear authority and accountability, and regular reviews of regulatory frameworks. The speech is entirely about banking supervision, with no monetary policy signal.",
+      "scoreRationaleEn": "Focused on supervision and regulation; no monetary policy stance signal.",
+      "titleTr": "Bankacılık denetiminin modernizasyonu: ortak bir gündem",
+      "model": "opencode/big-pickle",
+      "promptVersion": "3",
+      "scoredAt": "2026-12-19T12:47:40.955Z",
+      "scoredVia": "assistant"
     },
     {
       "id": "20261203-us-economy-global-context",
@@ -224,7 +466,18 @@
       "speakerName": "Lisa D Cook",
       "title": "The US economy in global context",
       "speechDate": "2026-12-03",
-      "sourceUrl": "https://www.bis.org/speeches/20261203-us-economy-global-context"
+      "sourceUrl": "https://www.bis.org/speeches/20261203-us-economy-global-context",
+      "summaryTr": "Fed Yönetim Kurulu Üyesi Lisa Cook, enflasyonun hedefin üzerinde takılı kaldığını ve beklentilerde kökleşme riskinden ciddi endişe duyduğunu söyledi. Mayıs'ta deflasyon zamanında gerçekleşmezse faiz artırmaya hazır olduğunu belirttiğini, altı aylık verinin de böyle bir deflasyon göstermediğini hatırlattı. Enflasyonun kabul edilemez düzeyde yüksek olduğunu ve Eylül'deki faiz artışını desteklediğini yineledi.",
+      "hawkDoveScore": 4,
+      "scoreRationaleTr": "Enflasyonun kabul edilemez olduğu, kökleşme endişesi ve faiz artışı desteği belirgin bir şahin duruşa işaret ediyor.",
+      "hasPolicySignal": true,
+      "summaryEn": "Fed Governor Lisa Cook said inflation has been stuck above target and she is highly concerned about expectations becoming entrenched. She recalled saying in May that she was prepared to raise rates if disinflation did not appear in time, noting six months of data showed no such disinflation. She reiterated that inflation is unacceptably high and that she supported the September rate increase.",
+      "scoreRationaleEn": "The 'unacceptably high' inflation assessment, entrenchment concern and support for a rate rise clearly indicate a hawkish stance.",
+      "titleTr": "ABD ekonomisi küresel bağlamda",
+      "model": "opencode/big-pickle",
+      "promptVersion": "3",
+      "scoredAt": "2026-12-19T12:47:40.955Z",
+      "scoredVia": "assistant"
     },
     {
       "id": "20261208-experience-central-bank-management-during-wartime-context-economic-and-financial-ties-spillovers-and-global-shocks",
@@ -233,7 +486,18 @@
       "speakerName": "Andriy Pyshnyy",
       "title": "Experience in central bank management during wartime in the context of economic and financial ties, spillovers, and global shocks from Ukraine’s perspective",
       "speechDate": "2026-11-30",
-      "sourceUrl": "https://www.bis.org/speeches/20261208-experience-central-bank-management-during-wartime-context-economic-and-financial-ties-spillovers-and-global-shocks"
+      "sourceUrl": "https://www.bis.org/speeches/20261208-experience-central-bank-management-during-wartime-context-economic-and-financial-ties-spillovers-and-global-shocks",
+      "summaryTr": "Ukrayna Merkez Bankası Başkanı Andriy Pyshnyy, Avrupa ekonomilerinin birbirine bağlılığının riskleri yaydığını, ancak dayanıklılığın da kaynağı olduğunu söyledi. Merkez bankası bağımsızlığının şoklar karşısında uzun vadeli karar alma ability'sini koruduğunu vurguladı. NBU'nun Temmuz-Ekim arasında politika faizini %15'ten %16,5'e yükselterek şokun beklentilere yerleşmesini önlediğini, bunun geçmiş bir eylem olarak aktarıldığını belirtti.",
+      "hawkDoveScore": 0,
+      "scoreRationaleTr": "Faiz artışı geçmişe dönük bir eylem olarak anlatılıyor; konuşmanın odağı bağımsızlık ve dayanıklılık olduğu için mevcut duruş puanı 0, ancak para politikası tartışması sinyal sayılıyor.",
+      "hasPolicySignal": true,
+      "summaryEn": "NBU Governor Andriy Pyshnyy said European interdependence spreads risks but also builds resilience, and that central bank independence preserves long-term decision making under shocks. He noted the NBU raised its key rate from 15 to 16.5 per cent between July and October to prevent the shock becoming entrenched in expectations, describing a past action.",
+      "scoreRationaleEn": "The rate rise is described retrospectively; the focus is independence and resilience, so the current stance score is 0, though monetary policy is discussed.",
+      "titleTr": "Savaş döneminde merkez bankacılığı deneyimi: ekonomik bağlar, taşmalar ve küresel şoklar",
+      "model": "opencode/big-pickle",
+      "promptVersion": "3",
+      "scoredAt": "2026-12-19T12:47:40.956Z",
+      "scoredVia": "assistant"
     },
     {
       "id": "20261126-investing-americas-underserved-communities",
