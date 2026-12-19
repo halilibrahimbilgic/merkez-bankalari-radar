@@ -11,17 +11,28 @@ export type Lang = "tr" | "en";
 
 export const LANGS: Lang[] = ["tr", "en"];
 
+/**
+ * Next'in statik `/` çıkışında `usePathname()` bazen "/index" döndürüyor.
+ * Bu yol gerçek bir sayfa değil; dil bağlantılarında "/en/index" 404 üretir.
+ * Hem üretim hem istemci tarafında aynı normalize etmeyi kullanırız.
+ */
+function canonicalPath(path: string): string {
+  if (path === "/index") return "/";
+  return path.endsWith("/index") ? path.slice(0, -"/index".length) || "/" : path;
+}
+
 /** "/takvim" → tr: "/takvim", en: "/en/takvim". Kök: "/" ↔ "/en". */
 export function localePath(lang: Lang, path: string): string {
-  if (lang === "tr") return path;
-  return path === "/" ? "/en" : `/en${path}`;
+  const clean = canonicalPath(path);
+  if (lang === "tr") return clean;
+  return clean === "/" ? "/en" : `/en${clean}`;
 }
 
 /** Tarayıcıdaki yoldan dili ve dilden bağımsız yolu çıkarır. */
 export function splitLangPath(pathname: string): { lang: Lang; path: string } {
   if (pathname === "/en") return { lang: "en", path: "/" };
-  if (pathname.startsWith("/en/")) return { lang: "en", path: pathname.slice(3) };
-  return { lang: "tr", path: pathname };
+  if (pathname.startsWith("/en/")) return { lang: "en", path: canonicalPath(pathname.slice(3)) };
+  return { lang: "tr", path: canonicalPath(pathname) };
 }
 
 /**

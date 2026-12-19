@@ -13,6 +13,15 @@ test("dil öneki eklenir ve geri alınır", () => {
   assert.equal(splitLangPath("/enflasyon").lang, "tr");
 });
 
+test('statik "/" çıkışının "/index" yolu köke normalize edilir', () => {
+  assert.deepEqual(splitLangPath("/index"), { lang: "tr", path: "/" });
+  assert.deepEqual(splitLangPath("/en/index"), { lang: "en", path: "/" });
+  assert.equal(localePath("tr", "/index"), "/");
+  assert.equal(localePath("en", "/index"), "/en");
+  assert.equal(localePath("en", "/takvim/index"), "/en/takvim");
+  assert.deepEqual(splitLangPath("/takvim/index"), { lang: "tr", path: "/takvim" });
+});
+
 test("hreflang karşılıkları", () => {
   const a = languageAlternates("en", "/takvim");
   assert.equal(a.canonical, "/en/takvim");
