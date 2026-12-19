@@ -46,11 +46,9 @@ jobs:
       # Skorlamadaki aynı korumalar: haber metni üçüncü taraf içerik (prompt
       # injection yüzeyi) — yazma yalnızca .news/out, kabuk ve ağ yok.
       - name: Haberleri Claude ile özetle
+        id: summarize_news
+        # continue-on-error YOK: 401/limit gibi model hatası yeşil görünmesin.
         if: ${{ env.HAS_CLAUDE_TOKEN == 'true' && steps.fetch.outputs.pending > 0 }}
-        # Yarım saatte bir kırmızıya dönmesin: hata burada tolere edilir, ama
-        # sessiz de kalmaz — adım sonunda ::warning:: düşülür ve haber 48
-        # saatten fazla eskirse günlük işteki news:check kırmızı biter.
-        continue-on-error: true
         uses: anthropics/claude-code-action@4fa93a88de49bbef68b10eb15aabedf28ca0e1ed # v1.0.271
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
@@ -66,7 +64,7 @@ jobs:
             --disallowedTools "Bash,WebFetch,WebSearch,NotebookEdit"
       - name: Doğrula ve içe aktar
         id: import
-        if: ${{ steps.fetch.outputs.pending > 0 }}
+        if: ${{ !cancelled() && steps.fetch.outputs.pending > 0 }}
         run: |
           if ! { git diff; git ls-files --others --exclude-standard; } | sha256sum | cmp -s - "$RUNNER_TEMP/before.sha"; then
             echo "::error::Model .news dışında değişiklik yaptı; çalışma alanı sıfırlanıyor."
@@ -75,7 +73,7 @@ jobs:
             exit 1
           fi
           if [ ! -f .news/out/batch.json ]; then
-            echo "::warning title=Haber özetlenemedi::Model çıktı üretmedi; öğeler bir sonraki koşuda yeniden denenecek."
+            echo "::warning title=Haber özeti eksik::Model çıktı üretmedi; öğeler bir sonraki koşuda yeniden denenecek. (Model adımı kırmızıysa asıl neden orada görünür.)"
             exit 0
           fi
           npm run news:import
@@ -88,8 +86,8 @@ jobs:
           npm run statements:fetch
           { git diff; git ls-files --others --exclude-standard; } | sha256sum > "$RUNNER_TEMP/statements-before.sha"
       - name: Karar metinlerini Claude ile özetle
+        id: summarize_statements
         if: ${{ !cancelled() && env.HAS_CLAUDE_TOKEN == 'true' && steps.statements.outputs.pending > 0 }}
-        continue-on-error: true
         uses: anthropics/claude-code-action@4fa93a88de49bbef68b10eb15aabedf28ca0e1ed # v1.0.271
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
@@ -104,14 +102,19 @@ jobs:
             --allowedTools "Read(./.statements/**),Edit(./.statements/out/**),Glob"
             --disallowedTools "Bash,WebFetch,WebSearch,NotebookEdit"
       - name: Özetleri doğrula ve içe aktar
+        id: import_statements
         if: ${{ !cancelled() && env.HAS_CLAUDE_TOKEN == 'true' && steps.statements.outputs.pending > 0 }}
-        continue-on-error: true
         run: |
           if ! { git diff; git ls-files --others --exclude-standard; } | sha256sum | cmp -s - "$RUNNER_TEMP/statements-before.sha"; then
             echo "::error::Model .statements dışında değişiklik yaptı; çalışma alanı sıfırlanıyor."
             git status --porcelain
             git reset --hard -q && git clean -fdq -e node_modules
             exit 1
+          fi
+          shopt -s nullglob; outs=(.statements/out/*.json); shopt -u nullglob
+          if [ ${#outs[@]} -eq 0 ]; then
+            echo "::warning title=Karar özeti eksik::Model çıktı üretmedi; bir sonraki koşuda yeniden denenecek. (Model adımı kırmızıysa asıl neden orada görünür.)"
+            exit 0
           fi
           npm run statements:import
       # Tutanaklar: kararın arkasındaki tartışma (Fed üç, ECB dört hafta,
@@ -124,8 +127,8 @@ jobs:
           npm run minutes:fetch
           { git diff; git ls-files --others --exclude-standard; } | sha256sum > "$RUNNER_TEMP/minutes-before.sha"
       - name: Tutanakları Claude ile özetle
+        id: summarize_minutes
         if: ${{ !cancelled() && env.HAS_CLAUDE_TOKEN == 'true' && steps.minutes.outputs.pending > 0 }}
-        continue-on-error: true
         uses: anthropics/claude-code-action@4fa93a88de49bbef68b10eb15aabedf28ca0e1ed # v1.0.271
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
@@ -140,14 +143,19 @@ jobs:
             --allowedTools "Read(./.minutes/**),Edit(./.minutes/out/**),Glob"
             --disallowedTools "Bash,WebFetch,WebSearch,NotebookEdit"
       - name: Tutanak özetlerini doğrula ve içe aktar
+        id: import_minutes
         if: ${{ !cancelled() && env.HAS_CLAUDE_TOKEN == 'true' && steps.minutes.outputs.pending > 0 }}
-        continue-on-error: true
         run: |
           if ! { git diff; git ls-files --others --exclude-standard; } | sha256sum | cmp -s - "$RUNNER_TEMP/minutes-before.sha"; then
             echo "::error::Model .minutes dışında değişiklik yaptı; çalışma alanı sıfırlanıyor."
             git status --porcelain
             git reset --hard -q && git clean -fdq -e node_modules
             exit 1
+          fi
+          shopt -s nullglob; outs=(.minutes/out/*.json); shopt -u nullglob
+          if [ ${#outs[@]} -eq 0 ]; then
+            echo "::warning title=Tutanak özeti eksik::Model çıktı üretmedi; bir sonraki koşuda yeniden denenecek. (Model adımı kırmızıysa asıl neden orada görünür.)"
+            exit 0
           fi
           npm run minutes:import
       - name: Önemli haberleri Telegram'a yaz

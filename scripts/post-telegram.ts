@@ -132,8 +132,11 @@ async function main() {
   }
 }
 
-/** Haberde en fazla bu kadar geç kalınmış öğe kanala gider — eski haber bildirim değildir. */
-const NEWS_MAX_AGE_HOURS = 12;
+/** Haberde en fazla bu kadar geç kalınmış öğe kanala gider — eski haber bildirim değildir.
+ * 24 saat: haber koşusu yarım saatte bir; 12 saat pencere + geçici model/kaynak
+ * arızası "önemli" haberi sessizce düşürüyordu. 24 saat aynı günü kapsar ama
+ * ertesi güne sarkmaz. */
+const NEWS_MAX_AGE_HOURS = 24;
 /** Koşu başına üst sınır: yoğun bir günde kanalın sel olmaması için. */
 const NEWS_MAX_PER_RUN = 4;
 
