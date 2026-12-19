@@ -107,6 +107,11 @@ test("reel faiz: Fed orta nokta, yüksek enflasyonda Fisher farkı", async () =>
   const fed = realRate({ bankCode: "fed", rate: 4, rateLower: 3.75 }, { ...base, bankCode: "fed", yoy: 3.4 });
   assert.equal(fed.policy, 3.875);
   assert.equal(fed.real, 0.48);
+  // Denetim 5.2: %3,75–4,00 orta noktası 3,875, enflasyon 3,75 →
+  // fark 0,125; iki ondalıkta +%0,13 (1 ondalık enflasyonla +%0,13
+  // görünür girdilerden yeniden üretilemiyordu).
+  const fedFromReport = realRate({ bankCode: "fed", rate: 4, rateLower: 3.75 }, { ...base, bankCode: "fed", yoy: 3.75 });
+  assert.equal(fedFromReport.real, 0.13);
   const tcmb = realRate({ bankCode: "tcmb", rate: 37 }, { ...base, bankCode: "tcmb", yoy: 29.73 });
   assert.equal(tcmb.real, 7.27);
   // 1,37 / 1,2973 − 1 = %5,60 — basit fark gerçek getiriyi 1,7 puan abartıyor.

@@ -8,6 +8,11 @@ import { L, type Lang } from "@/lib/i18n";
  * adlandırılır (içindeki SVG ekran okuyucuya sessiz kalır); aynı veri,
  * grafiğin dışında, açılır bir tabloda durur. Kullanım yerleri
  * src/components/ChartFigures.tsx'tedir.
+ *
+ * Recharts'ın varsayılan accessibilityLayer'ı SVG'ye `role="application"`
+ * ve `tabindex="0"` ekliyor ama başlık/değer duyurusu taşımıyordu (denetim
+ * 8.1/8.3). Bu yüzden dört grafikte katman kapatıldı; erişilebilir ad
+ * buradaki sarmalayıcıda, veri karşılığı tabloda.
  */
 export function ChartFigure({
   label,

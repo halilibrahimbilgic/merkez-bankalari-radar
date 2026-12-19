@@ -52,6 +52,11 @@ export function formatTimeTrt(iso: string): string {
   return timeFmt.format(new Date(iso));
 }
 
+/** "19 Aralık 2026 05:01 TRT (UTC+3)" — göreli sürenin yanındaki kesin damga. */
+export function formatSyncStamp(iso: string, lang: Lang = "tr"): string {
+  return `${formatDate(iso, lang)} ${formatTimeTrt(iso)} TRT (UTC+3)`;
+}
+
 /** "Pazartesi" / "Monday" */
 export function formatWeekday(iso: string, lang: Lang = "tr"): string {
   return weekdayFmt[lang].format(new Date(iso));

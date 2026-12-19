@@ -2,7 +2,7 @@ import { getMeetingsFetchedAt } from "@/lib/data/meetings";
 import { getSpeechesFetchedAt } from "@/lib/data/speeches";
 import { getProbabilitySnapshot } from "@/lib/data/probabilities";
 import { L, type Lang } from "@/lib/i18n";
-import { formatDate, relativeTime } from "@/lib/time";
+import { formatDate, formatSyncStamp, relativeTime } from "@/lib/time";
 
 /**
  * Veri tazeliği göstergesi.
@@ -23,7 +23,12 @@ export async function DataFreshness({ lang }: { lang: Lang }) {
   ]);
 
   const items = [
-    meetings && { label: t("Takvim", "Calendar"), value: relativeTime(meetings, undefined, lang) },
+    meetings && {
+      label: t("Takvim", "Calendar"),
+      // Denetim 4.2: "16 saat önce" tek başına hangi çekimi gösterdiğini
+      // söylemiyor. Göreli süreyi kesin senkronizasyon damgasıyla veriyoruz.
+      value: `${relativeTime(meetings, undefined, lang)} · ${t("son senkronizasyon", "last sync")} ${formatSyncStamp(meetings, lang)}`,
+    },
     probability && {
       label: t("Piyasa verisi", "Market data"),
       // Burada "kaç saat önce çekildi" değil, verinin AİT OLDUĞU piyasa
@@ -35,7 +40,7 @@ export async function DataFreshness({ lang }: { lang: Lang }) {
     },
     speeches && {
       label: t("Konuşma arşivi", "Speech archive"),
-      value: relativeTime(speeches, undefined, lang),
+      value: `${relativeTime(speeches, undefined, lang)} · ${t("son senkronizasyon", "last sync")} ${formatSyncStamp(speeches, lang)}`,
     },
   ].filter((x): x is { label: string; value: string } => Boolean(x));
 

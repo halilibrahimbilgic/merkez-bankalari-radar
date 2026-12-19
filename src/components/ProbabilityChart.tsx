@@ -45,7 +45,7 @@ export function ProbabilityChart({
   return (
     <div className="h-72 w-full">
       <ResponsiveContainer width="100%" height="100%">
-        <BarChart data={data} margin={{ top: 8, right: 8, bottom: 8, left: 0 }}>
+        <BarChart data={data} margin={{ top: 8, right: 8, bottom: 8, left: 0 }} accessibilityLayer={false}>
           <XAxis
             dataKey="label"
             tick={{ fontSize: 11, fill: "var(--muted)" }}
