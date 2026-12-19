@@ -46,6 +46,13 @@ test("başarılı gönderim: uç, yetki ve gövde", async () => {
   });
 });
 
+test("ek başlıklar e-postanın başlığı olarak gövdede gider", async () => {
+  const { impl, calls } = fakeFetch(() => Response.json({ id: "abc" }));
+  const headers = { "List-Unsubscribe": "<https://www.faizradar.com/api/unsubscribe?t=a.b>", "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" };
+  await mailer(impl).send({ ...MESSAGE, headers });
+  assert.deepEqual(JSON.parse(String(calls[0].init.body)).headers, headers);
+});
+
 test("anahtar verilmezse idempotency başlığı gönderilmez", async () => {
   const { impl, calls } = fakeFetch(() => Response.json({ id: "abc" }));
   await mailer(impl).send(MESSAGE);

@@ -31,7 +31,7 @@ async function firstDecisionPath(): Promise<string> {
 async function main() {
   // Hesap sayfaları yalnızca hesap özelliği açık derlendiyse vardır
   // (ACCOUNTS_DATABASE_URL; CI'da ci.yml tanımlar).
-  const paths = ["/", "/takvim", "/faiz-olasiligi", await firstDecisionPath(), "/giris", "/kayit", "/sifre-sifirla"];
+  const paths = ["/", "/takvim", "/faiz-olasiligi", await firstDecisionPath(), "/giris", "/kayit", "/sifre-sifirla", "/abonelik"];
   const browser = await chromium.launch();
   let blocking = 0;
 

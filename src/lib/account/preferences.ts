@@ -74,6 +74,39 @@ export async function getPreferences(pool: Pool, userId: string, fallbackLocale:
 }
 
 /**
+ * İki bildirimi de kapatır (e-postadaki çıkış bağlantısı). Takipler ve dil
+ * durur: kullanıcı /hesap'tan yeniden açabilir. Hesap silinmişse hiçbir şey
+ * yapmaz; tekrarlansa da sonuç aynıdır.
+ */
+export async function disableNotifications(pool: Pool, userId: string): Promise<void> {
+  await pool.query(
+    `insert into user_settings (user_id, notify_reminder, notify_result)
+     select id, false, false from "user" where id = $1
+     on conflict (user_id) do update
+       set notify_reminder = false, notify_result = false, updated_at = now()`,
+    [userId],
+  );
+}
+
+/**
+ * Sağlayıcı "adres geri döndü" ya da "spam diye işaretlendi" dediğinde adresi
+ * engeller: bu kullanıcıya bir daha bildirim gitmez (kuyruk engelliyi atlar).
+ * İlk engel korunur (olay yeniden teslim edilirse tarih değişmez); kayıtlı
+ * olmayan adres yok sayılır. Dönen: engellenen kullanıcı sayısı.
+ */
+export async function blockEmails(pool: Pool, emails: string[], reason: "bounce" | "complaint"): Promise<number> {
+  const res = await pool.query(
+    `insert into user_settings (user_id, email_blocked, email_blocked_at)
+     select id, $2, now() from "user" where lower(email) = any($1::text[])
+     on conflict (user_id) do update
+       set email_blocked = excluded.email_blocked, email_blocked_at = excluded.email_blocked_at
+       where user_settings.email_blocked is null`,
+    [emails.map((e) => e.toLowerCase()), reason],
+  );
+  return res.rowCount ?? 0;
+}
+
+/**
  * Tercihlerin tamamını kaydeder: listede olmayan takipler silinir, yeniler
  * eklenir, ayar satırı yoksa açılır. Tek transaction: yarıda kalırsa hiçbir
  * şey değişmez.

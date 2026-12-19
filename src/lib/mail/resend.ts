@@ -15,7 +15,7 @@ export function createResendMailer(
   fetchImpl: typeof fetch = fetch,
 ): Mailer {
   return {
-    async send({ to, subject, text, html, idempotencyKey }) {
+    async send({ to, subject, text, html, idempotencyKey, headers }) {
       let res: Response;
       try {
         res = await fetchImpl(ENDPOINT, {
@@ -28,7 +28,7 @@ export function createResendMailer(
             // e-posta iki kez gitmez.
             ...(idempotencyKey ? { "idempotency-key": idempotencyKey } : {}),
           },
-          body: JSON.stringify({ from, to: [to], subject, text, html }),
+          body: JSON.stringify({ from, to: [to], subject, text, html, headers }),
           signal: AbortSignal.timeout(15_000),
         });
       } catch (err) {

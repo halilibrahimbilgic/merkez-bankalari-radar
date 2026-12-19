@@ -1185,7 +1185,20 @@ Her kod adımının başında ajan şunları okumalı: bu belgenin ilgili bölü
   gerçek `meetings.json` ile `--now=` verilen küçük bir deneme çıktısı
   Telegram'ın `--dry-run` çıktısıyla aynı toplantıları listeliyor.
 
-**Adım 10 · Outbox ve gönderim betiği** ⚠️
+**Adım 10 · Outbox ve gönderim betiği** ⚠️ — *yapıldı (12 Kasım 2026)*
+- `src/lib/notify/outbox.ts`, `scripts/send-notifications.ts`
+  (`npm run notify:send`), `tests/db/outbox.test.ts`; bölmeye gerek kalmadı.
+- Tasarımdan ayrılan yerler: `expire` yalnızca zamanı geçeni değil, kuyrukta
+  beklerken takibi bırakan, anahtarı kapatan ya da engellenen kullanıcının
+  satırını da eler (çıkış bağlantısına basan kişiye bekleyen e-posta gitmesin);
+  kural `enqueue` ile aynı SQL parçası. Günlük tavan takvim günü değil **son
+  24 saat** sayılır. `--dry-run` aynı sorguları geri alınan bir transaction'da
+  koşar: sayılar gerçek, satır yazılmaz. Sürücünün `MailError` olmayan hatası
+  kalıcı sayılır ve `last_error`'a yalnızca hata adı girer (ileti adres
+  taşıyabilir). Çıkış bağlantısı Adım 11'e kadar `/hesap`'a gider.
+- Yerelde denendi (`--now=2026-12-09T05:00:00Z`, iki kullanıcı): deneme koşusu
+  "kuyruğa 3" yazıp satır bırakmadı; gerçek koşu 3 gönderdi (biri İngilizce);
+  ikinci koşu "gönderilecek yok".
 - `outbox.ts` (`enqueue`, `expire`, `drain`), `send-notifications.ts`
   (`--kind`, `--dry-run`, `--now=`), `tests/db/outbox.test.ts`.
 - Sınırda: uzarsa `enqueue + expire` (10a) ve `drain + betik` (10b) diye bölün.
@@ -1193,14 +1206,56 @@ Her kod adımının başında ajan şunları okumalı: bu belgenin ilgili bölü
   yerelde `--dry-run --now=…` doğru sayıları yazıyor; betik iki kez üst üste
   çalışınca ikinci koşu "gönderilecek yok" diyor.
 
-**Adım 11 · Abonelikten çıkma ve webhook** ✅
+**Adım 11 · Abonelikten çıkma ve webhook** ✅ — *yapıldı (12 Kasım 2026)* + 👤 (Resend panelinde webhook açmak)
+- `src/lib/notify/unsubscribe.ts`, `src/lib/mail/webhook.ts`, iki uç,
+  `/abonelik` (iki dil, `UnsubscribePage` + `UnsubscribeForm`);
+  `disableNotifications` ve `blockEmails` `account/preferences.ts`'te.
+  `MailMessage`'a `headers` alanı; `drain` belirteci kendisi imzalar
+  (`unsubscribeSecret`), betik `UNSUBSCRIBE_SECRET` olmadan göndermez.
+- Belgeden doğrulananlar (§13): Resend webhook'u Svix ile imzalar
+  (`svix-id`, `svix-timestamp`, `svix-signature`; anahtar `whsec_` + base64;
+  imzalanan `<id>.<zaman>.<ham gövde>`) — Svix'in yayımladığı test vektörü
+  testte. Olay adları `email.bounced` / `email.complained`, alıcı `data.to`
+  dizisinde. Başarısız teslim 8 kez, ~27 saate yayılarak yeniden denenir.
+- Tasarımdan ayrılan yerler: Svix kitaplığı yerine elle doğrulama (tek HMAC);
+  zaman damgası ±5 dakika dışındaysa reddedilir (yeniden oynatma); geçici
+  geri dönüş (`bounce.type = "Temporary"`) engellemez; kullanıcı `data.to`
+  adresinden bulunur (`provider_id` hâlâ yazılmıyor — gerek olmadı); ilk
+  engel korunur. Belirtecin tek geçerli yazımı kabul edilir (base64 çözümü
+  sondaki fazlalığı yok sayıyordu). `/abonelik` de diğer hesap sayfaları gibi
+  yalnızca `noindex`.
+- Yerelde denendi (`next start` + curl + Playwright 390 px): sayfayı ve ucu
+  GET ile açmak hiçbir şeyi değiştirmedi (uç 405); tek tık POST iki anahtarı
+  kapattı; bozuk ve bir saat eski imzalı webhook 401; geçerli `bounced`
+  `email_blocked`'ı doldurdu; `npm run a11y` `/abonelik` dahil temiz.
 - `unsubscribe.ts` + testi, `/abonelik` sayfası, `POST /api/unsubscribe`,
   `List-Unsubscribe` başlıkları, `POST /api/webhooks/resend` (imza doğrulama).
 - **Bitti:** e-postadaki bağlantı oturumsuz çalışıyor ve iki anahtarı
   kapatıyor; GET hiçbir şeyi değiştirmiyor; bozuk imzalı webhook 401; sahte
   `bounced` olayı `email_blocked`'ı dolduruyor ve o kullanıcıya satır oluşmuyor.
 
-**Adım 12 · Cron'a bağlama** ✅ (yaml) + 👤 (secret'lar, `notifier` rolü)
+**Adım 12 · Cron'a bağlama** ✅ (yaml) + 👤 (secret'lar, `notifier` rolü) — *kod yapıldı (12 Kasım 2026)*
+- `fetch-meetings.yml` (hatırlatma + bakım) ve `news.yml` (sonuç) adımları,
+  veri commit'inden sonra; `scripts/accounts-cleanup.ts` +
+  `src/lib/account/cleanup.ts`; `db/roles/notifier.sql`;
+  `tests/db/cleanup.test.ts`, `tests/db/notifier-role.test.ts`.
+- Tasarımdan ayrılan yerler: `--dry-run` yaml'a sabit yazılmadı — repo
+  değişkeni `NOTIFY_SEND` "true" olana kadar adım deneme koşusudur (Adım 15'te
+  commit atmadan açılır, sorun çıkarsa aynı yerden kapanır). Rol dosyası göç
+  değil (rol veritabanı düzeyinde, şifresi depoya girmez); test iki betiğin
+  sorgularını o rolle koşar ve şifre karması, oturum belirteci, doğrulama
+  değerinin okunamadığını denetler — betiklerin sorgusu değişip yetki eksik
+  kalırsa CI'da yakalanır.
+- Haber işi `--kind=result` ile koşar, bilerek: `--kind`'sız koşsaydı
+  hatırlatmalar TRT gece yarısından sonraki ilk haber koşusunda (00:07)
+  giderdi. Bedeli: günlük işte geçici hatayla bekleyen hatırlatma ancak
+  ertesi sabah yeniden denenir (karar açıklanmadıysa "bugün" diye gider).
+- Yerelde denendi: secret'sız iki betik "atlandı" + çıkış 0; `notifier`
+  rolüyle deneme koşusu ve bakım çalıştı; ulaşılamayan veritabanında
+  "✗ bildirim: ECONNREFUSED" + çıkış 1.
+- 👤 kalanlar: GitHub secret'ları `ACCOUNTS_DATABASE_URL` (notifier rolünün
+  havuzlu adresi), `RESEND_API_KEY`, `UNSUBSCRIBE_SECRET`; repo değişkenleri
+  `MAIL_FROM`, sonra `NOTIFY_SEND=true`; Neon'da rol + `db/roles/notifier.sql`.
 - `fetch-meetings.yml` ve `news.yml`'e adımlar; `accounts-cleanup.ts`;
   §6.6'daki dar yetkili rol.
 - **Bitti:** secret'lar yokken adım "atlandı" yazıp yeşil bitiyor; varken

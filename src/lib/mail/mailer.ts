@@ -14,6 +14,8 @@ export interface MailMessage {
   html: string;
   /** Aynı anahtarla yinelenen gönderim sağlayıcıda yok sayılır (bildirim kuyruğu). */
   idempotencyKey?: string;
+  /** Ek e-posta başlıkları (bildirimlerde List-Unsubscribe). */
+  headers?: Record<string, string>;
 }
 
 export interface Mailer {

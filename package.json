@@ -22,6 +22,8 @@
     "score:import": "tsx scripts/score-import.ts",
     "score:check": "tsx scripts/check-scoring.ts",
     "telegram:post": "tsx scripts/post-telegram.ts",
+    "notify:send": "tsx scripts/send-notifications.ts",
+    "accounts:cleanup": "tsx scripts/accounts-cleanup.ts",
     "news:fetch": "tsx scripts/news-fetch.ts",
     "news:import": "tsx scripts/news-import.ts",
     "news:check": "tsx scripts/check-news.ts",
