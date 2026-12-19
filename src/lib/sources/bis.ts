@@ -41,11 +41,26 @@ const BANK_PATTERNS: [BankCode, RegExp][] = [
   ["rba", /Reserve Bank of Australia/i],
 ];
 
-export function detectBank(text: string): BankCode | null {
+/**
+ * BIS tanıtım metninde konuşmacının kurumu ile etkinliği düzenleyen kurum
+ * birlikte geçebilir: "Speech by Mr Andrew Bailey, Governor of the Bank of
+ * England, at the Istanbul Economic Forum, organised by the Central Bank of
+ * the Republic of Türkiye". Etkinlik sahibine bakmak Bailey'i TCMB sanırdı.
+ * Bu yüzden önce konuşmacı unvanı bölümü (ilk ", at/organised by" öncesi),
+ * sonra tüm metin taranır.
+ */
+const AFFILIATION_END = /,\s+(?:at|organised by|organized by|hosted by)\b/i;
+
+function matchBank(text: string): BankCode | null {
   for (const [code, pattern] of BANK_PATTERNS) {
     if (pattern.test(text)) return code;
   }
   return null;
+}
+
+export function detectBank(text: string): BankCode | null {
+  const affiliation = text.split(AFFILIATION_END, 1)[0];
+  return matchBank(affiliation) ?? matchBank(text);
 }
 
 export function parseBisRss(xml: string): ScrapedSpeech[] {

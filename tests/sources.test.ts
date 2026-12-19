@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { detectBank } from "../src/lib/sources/bis";
+import { detectBank, parseBisRss } from "../src/lib/sources/bis";
 import { parseBojStatementList } from "../src/lib/sources/boj-rates";
 import { parseRbaCashRate } from "../src/lib/sources/rba";
 import { effectiveSince } from "../src/lib/sources/shared";
@@ -23,6 +23,37 @@ test("BIS banka tespiti", () => {
   assert.equal(detectBank("Member of the Executive Board of the European Central Bank"), "ecb");
   assert.equal(detectBank("Governor of the Central Bank of the Republic of Türkiye"), "tcmb");
   assert.equal(detectBank("Governor of the Bank of Canada"), null);
+});
+
+test("BIS: etkinlik sahibi konuşmacının bankası sanılmaz", () => {
+  const context =
+    "Speech by Mr Andrew Bailey, Governor of the Bank of England, at the Istanbul Economic Forum, organised by the Central Bank of the Republic of Türkiye, Istanbul, 8 October 2026.";
+  assert.equal(detectBank(context), "boe");
+  // Konuşmacı unvanında banka yoksa etkinlik sahibine düşülür.
+  assert.equal(detectBank("Remarks at a conference organised by the Central Bank of the Republic of Türkiye"), "tcmb");
+  // Waller aynı forumda konuşmuş olsa da Fed üyesidir.
+  assert.equal(
+    detectBank(
+      "Speech by Mr Christopher J Waller, Member of the Board of Governors of the Federal Reserve System, at the Istanbul Economic Forum, organised by the Central Bank of the Republic of Türkiye",
+    ),
+    "fed",
+  );
+
+  const xml = `<rss><channel>
+    <item>
+      <link>https://www.bis.org/speeches/20261019-financial-resilience-age-repeated-shocks</link>
+      <title>Financial resilience in an age of repeated shocks</title>
+      <description><![CDATA[${context}]]></description>
+      <dc:creator>Andrew Bailey</dc:creator>
+      <dc:date>2026-10-19T00:00:00Z</dc:date>
+    </item>
+  </channel></rss>`;
+  const parsed = parseBisRss(xml);
+  assert.equal(parsed.length, 1);
+  assert.equal(parsed[0].bankCode, "boe");
+  assert.equal(parsed[0].speakerName, "Andrew Bailey");
+  // BIS yayın tarihi 19 Ekim, konuşma tarihi 8 Ekim.
+  assert.equal(parsed[0].speechDate, "2026-10-19");
 });
 
 test("BoJ karar listesi: Reference ekleri atlanır, tarih okunur", () => {
