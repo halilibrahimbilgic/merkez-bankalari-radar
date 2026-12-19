@@ -1,15 +1,6 @@
 {
-  "fetchedAt": "2026-12-18T10:55:29.873Z",
+  "fetchedAt": "2026-12-19T05:02:27.370Z",
   "events": [
-    {
-      "id": "boj-cpi-2026-12-17",
-      "bankCode": "boj",
-      "at": "2026-12-17T23:30:00.000Z",
-      "timeTbd": false,
-      "kind": "cpi",
-      "title": "CPI",
-      "url": "https://www.stat.go.jp/english/data/cpi/1582.html"
-    },
     {
       "id": "fed-2026-12-18-n9xtyd",
       "bankCode": "fed",
@@ -20,6 +11,16 @@
       "role": "Vice Chair for Supervision",
       "title": "At the Policy Roundtable: A discussion with federal and state financial regulators and industry leaders, Little Rock, Ark.",
       "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+    },
+    {
+      "id": "ecb-2026-12-21-n07x6z",
+      "bankCode": "ecb",
+      "at": "2026-12-21T11:30:00.000Z",
+      "timeTbd": false,
+      "kind": "speech",
+      "speaker": "Philip R. Lane",
+      "title": "Policy lecture by Mr Lane at Winter Workshop organised by Central Bank of Ireland in Dublin, Ireland",
+      "url": "https://www.centralbank.ie/events/2026/12/21/default-calendar/economics-winter-workshop---2026"
     },
     {
       "id": "fed-2026-12-30-1vp5sqm",
