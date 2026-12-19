@@ -89,7 +89,7 @@ export function ExpectedPathChart({
 
       <div className="h-72 w-full">
       <ResponsiveContainer width="100%" height="100%">
-        <ComposedChart data={data} margin={{ top: 8, right: 8, bottom: 8, left: 0 }}>
+        <ComposedChart data={data} margin={{ top: 8, right: 8, bottom: 8, left: 0 }} accessibilityLayer={false}>
           <CartesianGrid stroke="var(--border)" strokeDasharray="3 3" vertical={false} />
 
           {/* Bugünkü hedef aralık — patikanın nereden başladığını gösterir. */}

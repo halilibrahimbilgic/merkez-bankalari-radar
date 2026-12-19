@@ -71,7 +71,7 @@ export function SiteShell({ lang, children }: { lang: Lang; children: React.Reac
   const nav = [
     { href: p("/takvim"), label: t("Takvim", "Calendar") },
     { href: p("/kararlar"), label: t("Kararlar", "Decisions") },
-    { href: p("/faiz-olasiligi"), label: t("Faiz olasılığı", "Rate odds") },
+    { href: p("/faiz-olasiligi"), label: t("Faiz olasılığı", "Rate probabilities") },
     { href: p("/reel-faiz"), label: t("Reel faiz", "Real rates") },
     { href: p("/enflasyon"), label: t("Enflasyon", "Inflation") },
     { href: p("/haberler"), label: t("Haberler", "News") },

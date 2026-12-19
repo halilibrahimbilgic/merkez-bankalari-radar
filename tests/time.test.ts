@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { zonedWallTimeToUtc } from "../src/lib/tz";
-import { countdownLabel, formatDate, formatMeeting, formatTimeTrt, relativeTime } from "../src/lib/time";
+import { countdownLabel, formatDate, formatMeeting, formatSyncStamp, formatTimeTrt, relativeTime } from "../src/lib/time";
 
 // ARCHITECTURE.md §4: sabit ofset varsayımı yasak — bu değerler oradan.
 test("Fed kararı yaz saatine göre TRT'ye çevrilir", () => {
@@ -31,6 +31,12 @@ test("geri sayım etiketi TRT takvim gününe göre", () => {
   assert.equal(countdownLabel("2026-10-21T21:30:00Z", now, "tr"), "Yarın");
   assert.equal(countdownLabel("2026-10-25T11:00:00Z", now, "en"), "in 4 days");
   assert.equal(countdownLabel("2026-10-20T11:00:00Z", now, "tr"), "Dün");
+});
+
+test("mutlak senkronizasyon damgası TRT ve iki dilde", () => {
+  const iso = "2026-12-19T02:10:00.000Z";
+  assert.equal(formatSyncStamp(iso, "tr"), "19 Aralık 2026 05:10 TRT (UTC+3)");
+  assert.equal(formatSyncStamp(iso, "en"), "19 December 2026 05:10 TRT (UTC+3)");
 });
 
 test("göreli zaman", () => {

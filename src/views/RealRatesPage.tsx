@@ -43,6 +43,7 @@ export async function RealRatesPage({ lang }: { lang: Lang }) {
   const high = rows.filter((r) => Math.abs(r.real - r.fisher) >= 0.5);
   // TCMB: Piyasa Katılımcıları Anketi'nin 12 ay sonrası enflasyon beklentisiyle.
   const tcmb = rows.find((r) => r.bankCode === "tcmb");
+  const fed = rows.find((r) => r.bankCode === "fed");
   const survey = expectations.tcmb;
   const forward =
     tcmb && survey?.inflation12 !== undefined ? forwardRealRate(tcmb.policy, survey.inflation12) : undefined;
@@ -101,7 +102,7 @@ export async function RealRatesPage({ lang }: { lang: Lang }) {
                   )}
                 </td>
                 <td className="tabular px-4 py-2.5 text-right">
-                  {fmtPercent(r.inflation.yoy, lang, r.bankCode === "tcmb" ? 2 : 1)}
+                  {fmtPercent(r.inflation.yoy, lang, 2)}
                   <div className="text-xs text-muted">
                     {monthLabel(`${r.inflation.period}-15T12:00:00Z`, lang)}
                     {r.inflation.flash && t(", öncü", ", flash")}
@@ -137,6 +138,18 @@ export async function RealRatesPage({ lang }: { lang: Lang }) {
           })}
         </tbody>
       </TableFrame>
+
+      {/* Denetim 5.2: Fed satırında 1 ondalık enflasyon, görünmeyen ham
+          değerden hesaplanan sonuçla uyuşmuyordu. Girdileri 2/3 ondalıkta
+          gösterip yuvarlama kuralını satırın altında açıklıyoruz. */}
+      {fed && (
+        <p className="prose-width mt-3 text-xs text-muted">
+          {t(
+            `Fed: hedef aralığının orta noktası ${fmtPercent(fed.policy, lang, 3)} (tam baz puan ortası), enflasyon ${fmtPercent(fed.inflation.yoy, lang, 2)}; fark ${fmtSignedPercent(fed.policy - fed.inflation.yoy, lang, 3)}, iki ondalıkta ${fmtSignedPercent(fed.real, lang)} gösterilir.`,
+            `Fed: the target range midpoint is ${fmtPercent(fed.policy, lang, 3)} (exact midpoint in basis points), inflation ${fmtPercent(fed.inflation.yoy, lang, 2)}; the difference is ${fmtSignedPercent(fed.policy - fed.inflation.yoy, lang, 3)}, shown as ${fmtSignedPercent(fed.real, lang)} at two decimals.`,
+          )}
+        </p>
+      )}
 
       {tcmb && survey?.inflation12 !== undefined && forward && (
         <Card>
