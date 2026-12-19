@@ -8,7 +8,7 @@ import {
   getUpcomingMeetings,
 } from "@/lib/data/meetings";
 import { L, languageAlternates, localePath, type Lang } from "@/lib/i18n";
-import { subscribeHref } from "@/lib/calendar-links";
+import { calendarIcsHref, rssHref, subscribeHref } from "@/lib/calendar-links";
 import { TELEGRAM_URL } from "@/lib/site";
 import { bankFilterPath } from "@/lib/filter-paths";
 import { monthLabel, trtDayKey } from "@/lib/time";
@@ -70,10 +70,10 @@ export async function CalendarPage({
   const past = await getPastMeetings({ bankCode, limit: 8, now });
   const availableCodes = await getBankCodesWithMeetings(now);
 
-  // Takvim dosyası ve RSS tek dildedir (Türkçe); etkinlik başlıkları banka
-  // kısaltmalarıyla okunur, bu yüzden İngilizce sayfa da aynı dosyayı verir.
-  const icalHref = bankCode ? `/takvim/takvim.ics?banka=${bankCode}` : "/takvim/takvim.ics";
-  const webcalHref = subscribeHref(bankCode);
+  // Her dilin kendi akışı var; UID aynı olduğu için iki dile abone olmak
+  // takvimde yinelenen etkinlik oluşturmaz.
+  const icalHref = calendarIcsHref(bankCode, lang);
+  const webcalHref = subscribeHref(bankCode, lang);
 
   return (
     <div className="space-y-8">
@@ -95,7 +95,7 @@ export async function CalendarPage({
             {t(".ics indir", "Download .ics")}
           </a>
           <a
-            href="/rss.xml"
+            href={rssHref(lang)}
             className="rounded border border-border px-3 py-1.5 text-sm text-muted hover:border-accent hover:text-accent"
           >
             RSS
@@ -105,14 +105,14 @@ export async function CalendarPage({
             rel="me"
             className="rounded border border-border px-3 py-1.5 text-sm text-muted hover:border-accent hover:text-accent"
           >
-            Telegram
+            {lang === "en" ? "Telegram (Turkish)" : "Telegram"}
           </a>
         </div>
       </div>
       <p className="-mt-5 text-sm text-muted">
         {t(
           "Takvim aboneliği her kararı bir gün ve bir saat önce hatırlatır; RSS akışı karardan bir hafta önce ve karar açıklanınca öğe yayımlar.",
-          "The calendar subscription reminds you of each decision one day and one hour before; the RSS feed posts an item one week before and when the decision is announced. Event titles and the feed are in Turkish.",
+          "The calendar subscription reminds you of each decision one day and one hour before; the RSS feed posts an item one week before and when the decision is announced. Event titles and both feeds are in English; the Telegram announcements remain a Turkish-language secondary channel.",
         )}
       </p>
 

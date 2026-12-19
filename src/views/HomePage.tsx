@@ -24,7 +24,7 @@ import { DecisionRow } from "./DecisionsPage";
 import { WeekAhead } from "./WeekAhead";
 import { NewsList } from "@/components/NewsList";
 import { L, languageAlternates, localePath, type Lang } from "@/lib/i18n";
-import { subscribeHref } from "@/lib/calendar-links";
+import { rssHref, subscribeHref } from "@/lib/calendar-links";
 import { TELEGRAM_URL } from "@/lib/site";
 import { speechTitle } from "@/lib/speech-i18n";
 import { countdownLabel, formatDate, trtDayKey } from "@/lib/time";
@@ -99,11 +99,11 @@ export async function HomePage({ lang }: { lang: Lang }) {
           <a href={TELEGRAM_URL} className={PILL} rel="me">
             {t("Telegram kanalı", "Telegram channel (Turkish)")}
           </a>
-          <a href={subscribeHref()} className={PILL}>
+          <a href={subscribeHref(undefined, lang)} className={PILL}>
             {t("Takvime abone ol", "Subscribe to calendar")}
           </a>
-          <a href="/rss.xml" className={PILL}>
-            {t("RSS", "RSS (Turkish)")}
+          <a href={rssHref(lang)} className={PILL}>
+            RSS
           </a>
         </div>
       </section>

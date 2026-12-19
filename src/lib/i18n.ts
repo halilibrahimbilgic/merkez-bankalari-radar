@@ -47,6 +47,20 @@ export function languageAlternates(lang: Lang, path: string) {
       en: localePath("en", path),
       "x-default": path,
     },
+    // Sayfa düzeyindeki `alternates`, kök düzeninkini tamamen geçersiz kılar;
+    // RSS keşfi için akış bağlantıları burada her sayfaya eklenir.
+    types: {
+      "application/rss+xml":
+        lang === "en"
+          ? [
+              { url: "/en/rss.xml", title: "Rate decisions" },
+              { url: "/rss.xml", title: "Rate decisions (Turkish source)" },
+            ]
+          : [
+              { url: "/rss.xml", title: "Faiz kararları" },
+              { url: "/en/rss.xml", title: "İngilizce akış" },
+            ],
+    },
   };
 }
 

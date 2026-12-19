@@ -16,7 +16,7 @@ export function AddToCalendar({ meeting, lang, className = "" }: { meeting: Meet
       >
         Google
       </a>
-      <a href={meetingIcsHref(meeting)} className="inline-flex min-h-6 items-center text-accent hover:underline">
+      <a href={meetingIcsHref(meeting, lang)} className="inline-flex min-h-6 items-center text-accent hover:underline">
         Apple/Outlook
       </a>
     </div>
