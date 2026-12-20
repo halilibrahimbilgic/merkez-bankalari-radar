@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2026-12-19T05:02:27.370Z",
+  "fetchedAt": "2026-12-20T05:02:12.212Z",
   "events": [
-    {
-      "id": "fed-2026-12-18-n9xtyd",
-      "bankCode": "fed",
-      "at": "2026-12-18T16:00:00.000Z",
-      "timeTbd": false,
-      "kind": "discussion",
-      "speaker": "Michelle W. Bowman",
-      "role": "Vice Chair for Supervision",
-      "title": "At the Policy Roundtable: A discussion with federal and state financial regulators and industry leaders, Little Rock, Ark.",
-      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
-    },
     {
       "id": "ecb-2026-12-21-n07x6z",
       "bankCode": "ecb",
