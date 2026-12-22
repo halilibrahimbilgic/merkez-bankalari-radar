@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T12:02:04.816Z",
+  "fetchedAt": "2026-12-22T00:32:30.643Z",
   "minutes": [
     {
       "meetingId": "boe-2026-02-05",
@@ -1056,6 +1056,14 @@
         "en": "https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-11-03.html"
       },
       "fetchedAt": "2026-11-17T00:32:10.240Z"
+    },
+    {
+      "meetingId": "rba-2026-12-08",
+      "bankCode": "rba",
+      "urls": {
+        "en": "https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-12-08.html"
+      },
+      "fetchedAt": "2026-12-22T00:32:30.641Z"
     },
     {
       "meetingId": "tcmb-2026-01-22",
