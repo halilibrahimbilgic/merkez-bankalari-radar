@@ -30,16 +30,8 @@ const CSP_REPORT_ONLY = [
 const nextConfig: NextConfig = {
   // Sürüm bilgisi sızdırmasın.
   poweredByHeader: false,
-  // Next'in statik "/" çıkışı bazen "/index" (ve dil bağlantısı "/en/index")
-  // üretiyor. Gerçek bir sayfa olmadığı için kalıcı yönlendirmeyle köke taşı.
-  // Next, permanent:true için 308 döndürür (yöntem korunur, arama motorları
-  // yönlendirmeyi önbelleğe alabilir).
-  async redirects() {
-    return [
-      { source: "/index", destination: "/", permanent: true },
-      { source: "/en/index", destination: "/en", permanent: true },
-    ];
-  },
+  // İki kök düzen olduğu için eşleşmeyen adresin 404'ü app/global-not-found.tsx'ten gelir.
+  experimental: { globalNotFound: true },
   // Asgari güvenlik başlıkları. CSP şimdilik yalnızca RAPOR modunda (CSP_REPORT_ONLY):
   // sayfayı kırmaz, ihlali tarayıcı konsoluna yazar. Zorlamaya geçmeden önce
   // gerçek tarayıcılarda (Vercel Analytics dahil) ihlal çıkmadığı görülmeli.

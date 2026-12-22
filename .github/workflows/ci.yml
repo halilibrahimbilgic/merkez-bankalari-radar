@@ -12,6 +12,19 @@ jobs:
   check:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    # Veritabanı testleri (tests/db) gerçek Postgres ister; her test dosyası
+    # kendi şemasını açıp düşürür.
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
       - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5.0.0
@@ -24,11 +37,20 @@ jobs:
       - run: npx tsc --noEmit
       - run: npm run lint
       - run: npm test
+      - run: npm run test:db
+        env:
+          TEST_DATABASE_URL: postgres://postgres:postgres@localhost:5432/postgres
       # Erişilebilirlik: siteyi derleyip gerçek tarayıcıda axe ile tara
       # (390 ve 1280 px; ciddi/kritik ihlal varsa kırmızı). Bkz. scripts/a11y-check.ts.
       - run: npx playwright install --with-deps chromium
+      # Hesap sayfaları (/giris, /kayit) yalnızca hesap veritabanı tanımlıyken
+      # derlenir; denetim onları da tarasın diye servis kabı gösterilir.
       - run: npx next build
+        env:
+          ACCOUNTS_DATABASE_URL: postgres://postgres:postgres@localhost:5432/postgres
       - name: Erişilebilirlik denetimi
+        env:
+          ACCOUNTS_DATABASE_URL: postgres://postgres:postgres@localhost:5432/postgres
         run: |
           npx next start -p 3000 &
           for i in $(seq 1 60); do curl -sf -o /dev/null http://localhost:3000/rss.xml && break; sleep 1; done

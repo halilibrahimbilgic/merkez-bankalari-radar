@@ -202,3 +202,20 @@ jobs:
           git commit -q -m "chore: haber ve karar verisini güncelle"
           git pull -q --rebase
           git push -q
+
+      # E-posta bildirimi (karar açıklanınca sonuç). Veri commit'inden SONRA: bağlantıya
+      # tıklayan okur dağıtımı bitmiş sayfayı görsün; adım kırılırsa veri yine
+      # commit'lenmiş olur ve iş kırmızı biter. ACCOUNTS_DATABASE_URL yoksa
+      # betik "atlandı" deyip yeşil çıkar. NOTIFY_SEND değişkeni "true" olana
+      # kadar deneme koşusudur: yalnızca sayıları yazar, e-posta göndermez.
+      # Veritabanı adresi dar yetkili roldür (db/roles/notifier.sql).
+      - name: E-posta bildirimleri
+        if: ${{ !cancelled() }}
+        env:
+          ACCOUNTS_DATABASE_URL: ${{ secrets.ACCOUNTS_DATABASE_URL }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          UNSUBSCRIBE_SECRET: ${{ secrets.UNSUBSCRIBE_SECRET }}
+          MAIL_FROM: ${{ vars.MAIL_FROM }}
+          MAIL_DRIVER: resend
+          NEXT_PUBLIC_SITE_URL: https://www.faizradar.com
+        run: npm run notify:send -- --kind=result ${{ vars.NOTIFY_SEND != 'true' && '--dry-run' || '' }}

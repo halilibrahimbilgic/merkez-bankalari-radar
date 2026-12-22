@@ -30,3 +30,39 @@ export function getPool(): Pool | null {
   });
   return pool;
 }
+
+/**
+ * Kullanıcı verisinin (hesap, takip, bildirim kuyruğu) havuzu — ayrı değişken:
+ * ACCOUNTS_DATABASE_URL. DATABASE_URL kullanılamaz, çünkü o tanımlanınca
+ * içerik de Postgres'ten okunur; üretimde içerik data/seed'den gelir ve hesap
+ * veritabanındaki içerik tabloları boştur — site boşalırdı.
+ *
+ * Tanımlı değilse hesap özelliği kapalıdır (null): sayfalar 404 verir, cron
+ * adımı atlanır. İçerik sayfaları bu havuza hiç dokunmaz; veritabanı
+ * ulaşılamaz olsa da takvim ve kararlar çalışır (BACKEND_SPEC.md §0).
+ */
+let accountsPool: Pool | null | undefined;
+
+/** Hesap özelliği açık mı — sayfalar kapalıyken 404 verir (bağlantı açmadan sorar). */
+export function accountsEnabled(): boolean {
+  return Boolean(process.env.ACCOUNTS_DATABASE_URL);
+}
+
+export function getAccountsPool(): Pool | null {
+  if (accountsPool !== undefined) return accountsPool;
+
+  const url = process.env.ACCOUNTS_DATABASE_URL;
+  if (!url) {
+    accountsPool = null;
+    return accountsPool;
+  }
+
+  accountsPool = new Pool({
+    connectionString: url,
+    // Sunucusuz ortamda her fonksiyon örneği kendi havuzunu açar; küçük tutulur
+    // ve sağlayıcının havuzlu (PgBouncer) adresi kullanılır.
+    max: 3,
+    ssl: url.includes("localhost") ? undefined : true,
+  });
+  return accountsPool;
+}
