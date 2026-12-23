@@ -1,16 +1,6 @@
 {
-  "fetchedAt": "2026-12-22T05:03:56.997Z",
+  "fetchedAt": "2026-12-23T05:03:50.355Z",
   "events": [
-    {
-      "id": "ecb-2026-12-21-n07x6z",
-      "bankCode": "ecb",
-      "at": "2026-12-21T11:30:00.000Z",
-      "timeTbd": false,
-      "kind": "speech",
-      "speaker": "Philip R. Lane",
-      "title": "Policy lecture by Mr Lane at Winter Workshop organised by Central Bank of Ireland in Dublin, Ireland",
-      "url": "https://www.centralbank.ie/events/2026/12/21/default-calendar/economics-winter-workshop---2026"
-    },
     {
       "id": "fed-2026-12-30-1vp5sqm",
       "bankCode": "fed",
