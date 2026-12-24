@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T17:04:26.639Z",
+  "fetchedAt": "2026-12-24T17:32:43.672Z",
   "statements": [
     {
       "meetingId": "boe-2025-12-18",
@@ -1312,7 +1312,32 @@
       "fetchedAt": "2026-12-09T19:02:15.160Z",
       "rate": 4.25,
       "rateLower": 4,
-      "previousId": "fed-2026-10-28"
+      "previousId": "fed-2026-10-28",
+      "summary": {
+        "headlineTr": "Fed politika faizi hedef aralığını oy birliğiyle 25 baz puan artırarak %4–4,25'e yükseltti ve önceki metindeki daha fazla bilgi bekleme ifadesini, bu adımın enflasyonun zamanında hedefe dönüşünü destekleyeceği vurgusuyla değiştirdi.",
+        "headlineEn": "The Fed unanimously raised the target range for the federal funds rate by 25 basis points to 4 to 4-1/4 percent, replacing the previous statement's wait-for-more-information language with a statement that today's action will support a timely return of inflation to target.",
+        "changesTr": [
+          "Komite, önceki toplantıda %3,75–4 aralığında sabit tuttuğu politika faizini 1/4 puan artırarak %4–4,25'e yükseltti.",
+          "\"Daha fazla bilgi birikiminin uygun politika duruşunu belirlemeye yardımcı olacağı\" ifadesi kaldırıldı; yerine \"bugünkü politika adımının enflasyonun zamanında %2 hedefine dönüşünü destekleyeceği\" ifadesi geldi.",
+          "Oylama 10–2'den 12–0'a döndü: önceki toplantıda artırım yönünde karşı oy kullanan Cook ve Hammack'ın muhalefet şerhi metinden çıktı.",
+          "Ekonomik faaliyet, istihdam ve enflasyon değerlendirmesi değişmedi: faaliyet güçlü hızla genişliyor, enflasyon yüksek seyrini koruyor."
+        ],
+        "changesEn": [
+          "The Committee raised the policy rate by 1/4 percentage point to 4 to 4-1/4 percent, after holding it at 3-3/4 to 4 percent at the previous meeting.",
+          "The phrase that \"the accumulation of more information will help the Committee determine the policy stance appropriate\" was removed and replaced with \"today's policy action will help support a timely return of inflation to the Committee's 2 percent goal.\"",
+          "The vote moved from 10–2 to 12–0: the dissent by Cook and Hammack, who had preferred a hike at the previous meeting, no longer appears.",
+          "The assessment of economic activity, employment and inflation was unchanged: activity is expanding at a strong pace and inflation remains elevated."
+        ],
+        "tone": "more-hawkish",
+        "toneReasonTr": "Metin bekle-gör dilinden (\"daha fazla bilgi birikimi\") fiilî sıkılaşmaya (\"bugünkü politika adımı\") geçti ve artırımı savunan azınlık görüşü komitenin ortak kararı oldu.",
+        "toneReasonEn": "The statement moved from wait-and-see language (\"the accumulation of more information\") to actual tightening (\"today's policy action\"), and the minority view favoring a hike became the Committee's unanimous decision.",
+        "score": 6,
+        "scoreReasonTr": "Oy birliğiyle 25 baz puanlık artırım, \"enflasyon yüksek seyrini koruyor\" ve \"fiyat istikrarını sağlayacak\" vurgusu şahin bir duruş gösteriyor, ancak metin ek artırım için açık bir yönlendirme içermiyor.",
+        "scoreReasonEn": "A unanimous 25 basis point hike with emphasis that \"inflation remains elevated\" and that the Committee \"will deliver price stability\" signals a hawkish stance, though the statement gives no explicit guidance toward further hikes.",
+        "model": "claude-code/opus",
+        "promptVersion": "2",
+        "summarizedAt": "2026-12-24T17:32:43.671Z"
+      }
     },
     {
       "meetingId": "rba-2025-12-09",
@@ -1626,7 +1651,34 @@
       "publishable": true,
       "fetchedAt": "2026-12-08T03:32:10.497Z",
       "rate": 4.85,
-      "previousId": "rba-2026-11-03"
+      "previousId": "rba-2026-11-03",
+      "summary": {
+        "headlineTr": "RBA nakit faiz hedefini oy birliğiyle %4,85'te sabit tuttu ve önceki metindeki \"ek sıkılaşma gerekli\" ifadesini finansal koşulların \"bir süre sıkı kalmasının uygun olduğu\" ifadesiyle değiştirdi.",
+        "headlineEn": "The RBA unanimously left the cash rate target unchanged at 4.85 per cent and replaced the previous statement's call for \"further tightening\" with a judgment that financial conditions should \"remain restrictive for a time.\"",
+        "changesTr": [
+          "Önceki toplantıdaki 25 baz puanlık artırımın ardından faiz %4,85'te sabit tutuldu; Kurul \"finansal koşullarda ek sıkılaşmanın gerekli olduğu\" yargısı yerine koşulların \"bir süre sıkı kalmasının uygun olduğunu\" belirtti.",
+          "\"Yüksek enflasyon beklentilerinin kalıcılaşma riskinin arttığı\" ve bazı beklenti ölçülerinin yükseldiği ifadeleri çıkarıldı; uzun süren yüksek enflasyonun beklentiler için yukarı yönlü risk oluşturduğu vurgusu korundu.",
+          "Enflasyonun 2027 sonunda %2–3 hedef bandının üst sınırına dönmesi bekleniyor; tahminin önceki döneme göre yukarı revize edildiği ve kapasite baskılarının sanıldığından sıkı olduğu ifadeleri kaldırıldı, işgücü maliyeti artışının hedefle uyumlu düzeyin üzerinde olduğu eklendi.",
+          "İşgücü piyasası değerlendirmesi zayıfladı: işsizlik oranı beklenenden biraz fazla yükseldi ve daha da artması öngörülüyor, işgücü talebi gevşemeye devam etti; sıkı finansal koşulların yurt içi faaliyeti baskıladığı belirtildi.",
+          "Karar 6'ya 3 oy çokluğundan oy birliğine döndü."
+        ],
+        "changesEn": [
+          "After a 25 basis point hike at the previous meeting, the rate was held at 4.85 per cent; the Board replaced its judgment that \"a further tightening in financial conditions is warranted\" with the view that it was appropriate for conditions \"to remain restrictive for a time.\"",
+          "The references to an \"increasing risk that higher inflation expectations will become embedded\" and to some measures of expectations having risen were removed, while the statement still says the extended period of elevated inflation presents upside risks to expectations.",
+          "Inflation is expected to return to the top of the 2–3 per cent target band in late 2027; language about the forecast being revised materially higher and capacity pressures being tighter than thought was dropped, and labour cost growth above levels consistent with the target was added.",
+          "The labour market assessment softened: the unemployment rate has risen a bit more than expected and is projected to rise further, labour demand has continued to ease, and restrictive financial conditions are said to be weighing on domestic activity.",
+          "The decision moved from a 6–3 majority to unanimous."
+        ],
+        "tone": "more-dovish",
+        "toneReasonTr": "\"Ek sıkılaşma gerekli\" yerine \"bir süre sıkı kalması uygun\" ifadesi, beklentilerin kalıcılaşma riskinin arttığı uyarısının çıkarılması ve işsizlikteki beklenenden fazla artışa vurgu metni gevşeme yönüne çekiyor.",
+        "toneReasonEn": "Replacing \"further tightening is warranted\" with \"remain restrictive for a time,\" dropping the warning of an increasing risk of embedded inflation expectations, and highlighting a larger-than-expected rise in unemployment shift the language in a dovish direction.",
+        "score": 4,
+        "scoreReasonTr": "Metin sabit tutmaya rağmen enflasyonun \"yüksek ve geniş tabanlı\" olduğunu, 2027'nin çoğunda %3'ün üzerinde kalacağını ve beklentiler için yukarı yönlü risk bulunduğunu vurgulayarak finansal koşulların bir süre sıkı kalması gerektiğini söylüyor; bu, gevşemeye direnen şahin bir duruş.",
+        "scoreReasonEn": "Despite the hold, the statement stresses that inflation is \"elevated and broadly based,\" will stay above 3 per cent for most of 2027 and poses upside risks to expectations, and says financial conditions should remain restrictive for a time — a hawkish stance resisting easing.",
+        "model": "claude-code/opus",
+        "promptVersion": "2",
+        "summarizedAt": "2026-12-24T17:32:43.672Z"
+      }
     },
     {
       "meetingId": "tcmb-2025-12-11",

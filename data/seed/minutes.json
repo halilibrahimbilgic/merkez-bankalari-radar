@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T17:05:20.044Z",
+  "fetchedAt": "2026-12-24T17:33:35.877Z",
   "minutes": [
     {
       "meetingId": "boe-2026-02-05",
@@ -1079,7 +1079,31 @@
       "urls": {
         "en": "https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-11-03.html"
       },
-      "fetchedAt": "2026-11-17T00:32:10.240Z"
+      "fetchedAt": "2026-11-17T00:32:10.240Z",
+      "summary": {
+        "headlineTr": "Üyelerin çoğu, enflasyon görünümünün daha da kötüleştiği ve risklerin yukarı yönlü kaldığı, mevcut faizin bunları karşılamaya açıkça yetmediği görüşüyle artırımı destekledi; üç üye ise sert bir yavaşlama riskine işaret ederek beklemeyi savundu.",
+        "headlineEn": "Most members backed the hike on the view that the inflation outlook had deteriorated further, risks remained to the upside and the current cash rate was not clearly sufficient, while three members favoured waiting, citing the risk of a sharper downturn.",
+        "pointsTr": [
+          "Personel enflasyon tahminini belirgin biçimde yükseltti: manşet ve çekirdek enflasyonun 2027 sonuna kadar yüzde 3'ün üzerinde kalması, hedef aralığın ortasına ancak 2028 ortasında dönmesi bekleniyor ve riskler hâlâ yukarı yönlü görülüyor.",
+          "NAIRU tahmini yükseltildi; bu nedenle 2026'daki kapasite baskılarının önceki değerlendirmeden daha güçlü olduğu, ekonominin 2027 ortasına kadar talep fazlasıyla çalışacağı değerlendirildi.",
+          "Çoğunluk; piyasa hizmetleri enflasyonu, güçlü birim işgücü maliyeti artışı, yaygın maliyet baskıları, petrol fiyatlarının yüksek kalma olasılığı ve orta vadeli enflasyon beklentilerinin yükselme riskini artırım gerekçesi olarak gösterdi; nötr faizin yükselmiş olabileceğini ve politikanın yeterince sıkı olmayabileceğini de vurguladı.",
+          "Azınlıktaki üç üye, Eylül'deki artırım dahil bu yılki 100 baz puanlık sıkılaşmanın etkisinin henüz görülmediğini, işsizliğin altı ayda yarım puan yükseldiğini ve konut piyasasındaki düşüşün daha sert bir daralmaya yol açabileceğini savundu.",
+          "İşsizlik oranının 2028 sonunda yüzde 5,1'e çıkması bekleniyor; GSYH büyümesinin ise veri merkezi yatırımlarına rağmen tahmin dönemi boyunca potansiyelin altında kalacağı öngörülüyor."
+        ],
+        "pointsEn": [
+          "Staff revised the inflation forecast significantly higher: headline and underlying inflation are expected to stay above 3 per cent until late 2027 and return to the midpoint of the target range only in mid-2028, with risks still seen to the upside.",
+          "The NAIRU estimate was raised, so capacity pressures in 2026 were judged greater than previously assessed and the economy is seen operating with excess demand until mid-2027.",
+          "The majority cited market services inflation, strong unit labour cost growth, broad-based cost pressures, the risk of persistently high oil prices and possible rises in medium-term inflation expectations, adding that a higher neutral rate meant policy might not be restrictive enough.",
+          "A minority of three members argued that the effects of this year's 100 basis points of tightening, including September's hike, were not yet visible, that unemployment had risen by half a percentage point in six months, and that the housing downturn could trigger a sharper contraction.",
+          "The unemployment rate is forecast to rise to 5.1 per cent by end-2028, while GDP growth is expected to stay below potential over the forecast period despite strong data centre investment."
+        ],
+        "score": 5,
+        "scoreReasonTr": "Çoğunluk, enflasyon risklerinin yukarı yönlü olduğunu ve politikayı yetersiz sıkı bırakmanın riskinin aşırı sıkılaştırmanın riskinden ağır bastığını belirterek para politikasının daha sıkı olması gerektiğine karar verdi; ancak üç üyenin karşı oyu ve beklemeye dönük görüşler puanı uç değerlerden uzak tutuyor.",
+        "scoreReasonEn": "The majority judged that inflation risks were to the upside and that the risk of leaving policy insufficiently restrictive outweighed that of over-tightening, concluding policy needed to be tighter, though three dissenting votes for a hold keep the score away from the extreme.",
+        "model": "claude-code/opus",
+        "promptVersion": "1",
+        "summarizedAt": "2026-12-24T17:33:35.876Z"
+      }
     },
     {
       "meetingId": "rba-2026-12-08",
@@ -1087,7 +1111,31 @@
       "urls": {
         "en": "https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-12-08.html"
       },
-      "fetchedAt": "2026-12-22T00:32:30.641Z"
+      "fetchedAt": "2026-12-22T00:32:30.641Z",
+      "summary": {
+        "headlineTr": "Kurul, Kasım'a kadarki sıkılaşmanın etkisini görmek için beklemeyi uygun buldu; 2027'de faizin her iki yönde de değişebileceğini, ancak enflasyonun hedefe dönmesi için politikanın bir süre sıkı kalması gerektiğini vurguladı.",
+        "headlineEn": "The Board saw merit in waiting to gauge the effect of this year's tightening, noting that policy could move in either direction in 2027 but would likely need to stay restrictive for a time to return inflation to target.",
+        "pointsTr": [
+          "Üyeler enflasyonun yüksek ve geniş tabanlı olduğunu, Ekim verisinin çekirdek enflasyon tahmininde yukarı yönlü risk işaret ettiğini ve personelin enflasyonun 2027 sonuna kadar yüzde 3'ün üzerinde kalmasını beklediğini belirtti.",
+          "İşsizlik oranı Ekim'de yüzde 4,9'a beklenenden hızlı yükseldi ve istihdam üst üste ikinci ay düştü; üyeler işgücü piyasasının artık büyük ölçüde tam istihdamla uyumlu göründüğünü, enflasyon–istihdam dengesinin kötüleştiğini değerlendirdi.",
+          "Üyeler mevcut faizin yeterli olabileceğine belli ölçüde güvendiklerini ama değerlendirmenin belirsiz olduğunu, para politikasının gecikmeli etkisi nedeniyle Eylül ve Kasım artırımlarının henüz çok az yansıdığını söyledi.",
+          "Riskler iki yönlü tartışıldı: konut piyasasındaki düşüş ve işgücü talebindeki zayıflama faaliyeti hızla yavaşlatabilir; Orta Doğu gerilimi, olası daha yüksek NAIRU, yaygın maliyet baskıları ve yükselen kısa-orta vadeli beklentiler ise enflasyonu uzatabilir.",
+          "Karar oybirliğiyle alındı; piyasalar Kasım'daki bölünmüş oy ve zayıf istihdam verisinin ardından 2027'de yaklaşık 50 baz puan indirim fiyatlıyordu, kurul ise enflasyon beklentilerinin, enflasyon uzun süre hedefin üzerinde kaldığında daha kalıcı hale gelebileceğine dikkat çekti."
+        ],
+        "pointsEn": [
+          "Members noted that inflation remained high and broadly based, that October data suggested upside risk to the underlying inflation forecast, and that staff expect inflation to remain above 3 per cent until late 2027.",
+          "The unemployment rate rose faster than expected to 4.9 per cent in October alongside a second monthly fall in employment; members judged the labour market now broadly consistent with full employment and the inflation–employment trade-off to have worsened.",
+          "Members expressed a degree of confidence that the current cash rate might be sufficient but said this was uncertain, noting that given policy lags very little of the September and November increases had yet been felt.",
+          "Risks were discussed on both sides: the housing downturn and softer labour demand could slow activity faster, while the Middle East conflict, a possibly higher NAIRU, pervasive cost pressures and rising short-to-medium-term expectations could keep inflation elevated longer.",
+          "The decision was unanimous; markets were pricing around 50 basis points of cuts in 2027 after November's split vote and weak jobs data, while the Board highlighted that expectations can become more persistent when inflation stays above target for an extended time."
+        ],
+        "score": 2,
+        "scoreReasonTr": "Kurul hem sıkılaşma hem gevşeme senaryolarını makul bulup her iki yöne hazır olduğunu söylese de enflasyonun hedefe dönmesine güven duymanın önemini ve politikanın bir süre sıkı kalması gerektiğini vurguladı.",
+        "scoreReasonEn": "Although the Board saw plausible scenarios for both tighter and looser policy and stood ready to move either way, it emphasised the need for confidence that inflation returns to target and that policy would likely need to remain restrictive for a time.",
+        "model": "claude-code/opus",
+        "promptVersion": "1",
+        "summarizedAt": "2026-12-24T17:33:35.877Z"
+      }
     },
     {
       "meetingId": "tcmb-2026-01-22",
