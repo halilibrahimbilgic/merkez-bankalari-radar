@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T17:33:35.877Z",
+  "fetchedAt": "2026-12-24T17:39:55.418Z",
   "minutes": [
     {
       "meetingId": "boe-2026-02-05",
@@ -679,7 +679,31 @@
       "urls": {
         "en": "https://www.ecb.europa.eu/press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html"
       },
-      "fetchedAt": "2026-11-26T12:32:11.917Z"
+      "fetchedAt": "2026-11-26T12:32:11.917Z",
+      "summary": {
+        "headlineTr": "Faiz sabit tutulsa da üyelerin büyük bir kısmı bu toplantıda artırımı destekleyebileceğini söyledi; Konsey, enflasyon görünümü belirgin biçimde iyileşmedikçe yeni bir artırımın büyük olasılıkla gerekeceğini iletme konusunda uzlaştı.",
+        "headlineEn": "Although rates were held, a large number of members said they could have supported a hike at this meeting, and the Council agreed to convey that another increase would likely be necessary unless the inflation outlook improved significantly.",
+        "pointsTr": [
+          "Kalabalık bir üye grubu, Eylül'den beri gelen verilerin sıkılaşmayı doğruladığını, %2,50'lik mevduat faizinin hâlâ nötr faiz tahminleri aralığında olduğunu ve beklemenin değerinin küçük olduğunu savundu; bu üyelere göre tek soru zamanlamaydı.",
+          "Bütün üyeler kararı, iletişimde önceden taahhüt vermeden ama \"yönün açık olduğu\" vurgulanması koşuluyla destekledi; Aralık projeksiyonları, ücret müzakereleri, üçüncü çeyrek büyümesi ve iki enflasyon verisi beklenecek.",
+          "Enerji fiyatları Eylül projeksiyonlarının olumsuz senaryosunun üzerine çıktı; manşet enflasyonun %4'ün üzerinde zirve yapabileceği, 2027'de olumsuz senaryoyu aşabileceği ve hedefe ancak 2028'den sonra dönebileceği endişesi dile getirildi.",
+          "İkinci tur etkileri henüz görülmese de girdi fiyatları, satış fiyatı beklentileri ve ara mal üretici fiyatları uyarı sinyali veriyor; tüketicilerin beş yıllık enflasyon beklentisi iki yılda %2,0'dan %2,5'e çıktı.",
+          "Büyüme riskleri aşağı yönlü: tüketim zayıflıyor, kredi standartları sıkılaşıp talep düşüyor; üyeler devlet tahvili makas açılmasından ve yapay zekâ kaynaklı bir hisse senedi düzeltmesinden endişe ediyor."
+        ],
+        "pointsEn": [
+          "A large number of members argued that data since September confirmed the case for tightening, that the 2.50% deposit rate still lay within the range of neutral rate estimates and that the option value of waiting was small; for them the only issue was timing.",
+          "All members backed the hold on condition that communication stressed, without pre-commitment, that the direction of travel was clear; December projections, wage negotiations, Q3 GDP and two inflation releases will be awaited.",
+          "Energy prices moved above the adverse scenario of the September projections; concerns were voiced that headline inflation could peak above 4%, exceed the adverse scenario in 2027 and return to target only after 2028.",
+          "Although second-round effects have not yet appeared, input prices, selling price expectations and intermediate producer prices are warning signs; consumers' five-year-ahead inflation expectations rose from 2.0% to 2.5% over two years.",
+          "Growth risks are to the downside: consumption is weakening, credit standards have tightened and loan demand has fallen; members are concerned about widening sovereign spreads and a possible AI-related equity correction."
+        ],
+        "score": 7,
+        "scoreReasonTr": "Kalabalık bir üye grubunun bu toplantıda artırımı destekleyebileceğini söylemesi, \"yönün açık olduğu\" ve görünüm belirgin iyileşmedikçe yeni artırımın büyük olasılıkla gerekeceği ifadeleri açık bir sıkılaşma sinyalidir; ölçülü hız vurgusu ve büyüme endişeleri puanı daha yukarı taşımıyor.",
+        "scoreReasonEn": "A large number of members saying they could have supported a hike now, and the statements that the direction of travel is clear and another hike is likely unless the outlook improves significantly, signal clear tightening; the emphasis on a measured pace and growth concerns keep the score from going higher.",
+        "model": "claude-code/opus",
+        "promptVersion": "1",
+        "summarizedAt": "2026-12-24T17:39:55.417Z"
+      }
     },
     {
       "meetingId": "fed-2026-01-28",
@@ -879,7 +903,31 @@
       "urls": {
         "en": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm"
       },
-      "fetchedAt": "2026-11-18T19:02:31.418Z"
+      "fetchedAt": "2026-11-18T19:02:31.418Z",
+      "summary": {
+        "headlineTr": "Neredeyse tüm katılımcılar, temel senaryolarında Eylül projeksiyonlarıyla uyumlu yeni faiz artırımlarının büyük olasılıkla uygun olacağını değerlendirdi; bekleme kararı ek bilgi toplamak içindi.",
+        "headlineEn": "Almost all participants judged that, under their baseline outlooks, further rate increases broadly consistent with the September projections would likely be appropriate; the hold was about gathering more information.",
+        "pointsTr": [
+          "Katılımcıların çoğu, yapay zekâ yatırım talebinin kalıcılığını, finansman koşullarını ve Eylül artırımının etkisini görmek için faizi sabit tutmayı destekledi; birkaçı bunu kıl payı bir karar olarak nitelendirdi.",
+          "Bazı katılımcılar 25 baz puanlık artırımı savundu ve mevcut duruşun yeterince sıkı olmadığını söyledi; iki üye (Cook ve Hammack) artırım yönünde karşı oy kullandı.",
+          "İki katılımcı, gelen enflasyon verileri olumsuz olursa bir sonraki toplantıda 25 baz puandan büyük artırımın düşünülebileceğini belirtti.",
+          "Enflasyon baskılarının geniş tabanlı olduğu, enerji fiyatları ve yapay zekâ yatırımlarının fiyatları yükselttiği değerlendirildi; büyük çoğunluk riskleri yukarı yönlü gördü, bazıları uzun süren yüksek enflasyonun beklentilere yerleşmesinden endişe etti.",
+          "İşgücü piyasası istikrarlı ve azami istihdama yakın görüldü; finansal istikrar tartışmasında neredeyse tüm katılımcılar yapay zekâ yatırımlarının getirisinin hayal kırıklığı yaratması ve hızla büyüyen opak yapay zekâ borcuyla ilgili riskleri ele aldı."
+        ],
+        "pointsEn": [
+          "Most participants supported holding rates to assess the durability of AI-related investment demand, financing conditions and the transmission of the September hike; a few called it a close call.",
+          "Some participants favored a 25 basis point increase, judging the current stance not sufficiently restrictive; two members (Cook and Hammack) dissented in favor of a hike.",
+          "A couple of participants noted that an increase of more than 25 basis points could warrant consideration at the next meeting if incoming inflation data were unfavorable.",
+          "Inflation pressures were judged broad based, with energy prices and the AI buildout pushing prices up; the vast majority saw upside risks, and some worried that prolonged above-target inflation could become entrenched in expectations.",
+          "The labor market was seen as stable and close to maximum employment; in the financial stability discussion almost all participants addressed risks from disappointing AI investment returns and rapidly growing, opaque AI-related debt."
+        ],
+        "score": 7,
+        "scoreReasonTr": "Neredeyse tüm katılımcıların yeni artırımları büyük olasılıkla uygun görmesi, bazılarının hemen artırım istemesi, iki karşı oy ve 25 baz puandan büyük adımın gündeme gelebileceği ifadesi açık bir sıkılaşma sinyalidir.",
+        "scoreReasonEn": "Almost all participants seeing further hikes as likely appropriate, some favoring an immediate hike, two dissents and mention of a possible move larger than 25 basis points are a clear tightening signal.",
+        "model": "claude-code/opus",
+        "promptVersion": "1",
+        "summarizedAt": "2026-12-24T17:39:55.418Z"
+      }
     },
     {
       "meetingId": "rba-2026-02-03",
