@@ -1,6 +1,21 @@
 {
-  "fetchedAt": "2026-12-24T17:03:03.844Z",
+  "fetchedAt": "2026-12-24T18:02:35.455Z",
   "items": [
+    {
+      "id": "6d9af5e7fd8a",
+      "sourceKey": "marketwatch",
+      "sourceName": "MarketWatch",
+      "kind": "media",
+      "url": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-24T17:59:00.000Z",
+      "titleOriginal": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
+      "titleTr": "ABD'de dizel yaz aylarından sonra ilk kez galon başına 5 doların altına indi",
+      "summaryTr": "ABD'de perakende dizel fiyatı yaz aylarından bu yana ilk kez galon başına 5 doların altına geriledi. Haberde, benzin fiyatları ile dizel stoklarının arttığı bir dönemde gelen bu düşüşün enflasyon endişelerini hafiflettiği belirtildi.",
+      "titleEn": "US diesel falls below $5 a gallon for first time since summer",
+      "summaryEn": "The U.S. retail diesel price dropped below $5 a gallon for the first time since the summer. The report says the decline eased inflation fears, even as gasoline prices and diesel stockpiles rose.",
+      "important": false,
+      "processedAt": "2026-12-24T18:02:35.455Z"
+    },
     {
       "id": "db7422b0b5a3",
       "sourceKey": "aa-ekonomi",
