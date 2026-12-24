@@ -1,6 +1,21 @@
 {
-  "fetchedAt": "2026-12-24T18:02:35.455Z",
+  "fetchedAt": "2026-12-24T19:32:05.077Z",
   "items": [
+    {
+      "id": "b0f1228b0d8b",
+      "sourceKey": "aa-ekonomi",
+      "sourceName": "Anadolu Ajansı",
+      "kind": "media",
+      "url": "https://www.aa.com.tr/tr/ekonomi/bakan-simsek-eldeki-imkanlari-buyuk-oranda-emeklilerimiz-icin-seferber-edecegiz/4170392",
+      "publishedAt": "2026-12-24T19:11:24.000Z",
+      "titleOriginal": "Bakan Şimşek: Eldeki imkanları büyük oranda emeklilerimiz için seferber edeceğiz",
+      "titleTr": "Şimşek: İmkanları büyük oranda emekliler için seferber edeceğiz",
+      "summaryTr": "Hazine ve Maliye Bakanı Mehmet Şimşek, eldeki imkanların büyük oranda emekliler için kullanılacağını söyledi. Şimşek, ilkesel kararın alındığını, düzenlemenin kapsayıcı olacağını ve bütün emeklileri içereceğini belirtti.",
+      "titleEn": "Şimşek: We will mobilize available resources largely for pensioners",
+      "summaryEn": "Treasury and Finance Minister Mehmet Şimşek said available resources will be largely directed to pensioners. He said a decision in principle has been made and that the measure will be inclusive, covering all pensioners.",
+      "important": true,
+      "processedAt": "2026-12-24T19:32:05.077Z"
+    },
     {
       "id": "6d9af5e7fd8a",
       "sourceKey": "marketwatch",
