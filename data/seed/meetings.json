@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T05:01:22.140Z",
+  "fetchedAt": "2026-12-24T05:01:53.531Z",
   "meetings": [
     {
       "id": "fed-2021-01-27",
@@ -1070,15 +1070,6 @@
       "previousRate": 1.25
     },
     {
-      "id": "tcmb-2027-01-21",
-      "bankCode": "tcmb",
-      "meetingAt": "2027-01-21T11:00:00.000Z",
-      "timeTbd": false,
-      "type": "rate_decision",
-      "status": "scheduled",
-      "sourceUrl": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Takvim"
-    },
-    {
       "id": "boj-2027-01-22",
       "bankCode": "boj",
       "meetingAt": "2027-01-22T03:00:00.000Z",
@@ -1142,15 +1133,6 @@
       "sourceUrl": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
     },
     {
-      "id": "tcmb-2027-03-18",
-      "bankCode": "tcmb",
-      "meetingAt": "2027-03-18T11:00:00.000Z",
-      "timeTbd": false,
-      "type": "rate_decision",
-      "status": "scheduled",
-      "sourceUrl": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Takvim"
-    },
-    {
       "id": "boe-2027-03-18",
       "bankCode": "boe",
       "meetingAt": "2027-03-18T12:00:00.000Z",
@@ -1176,15 +1158,6 @@
       "type": "rate_decision",
       "status": "scheduled",
       "sourceUrl": "https://www.rba.gov.au/schedules-events/board-meeting-schedules.html"
-    },
-    {
-      "id": "tcmb-2027-04-22",
-      "bankCode": "tcmb",
-      "meetingAt": "2027-04-22T11:00:00.000Z",
-      "timeTbd": false,
-      "type": "rate_decision",
-      "status": "scheduled",
-      "sourceUrl": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Takvim"
     },
     {
       "id": "boj-2027-04-28",
@@ -1241,15 +1214,6 @@
       "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     },
     {
-      "id": "tcmb-2027-06-10",
-      "bankCode": "tcmb",
-      "meetingAt": "2027-06-10T11:00:00.000Z",
-      "timeTbd": false,
-      "type": "rate_decision",
-      "status": "scheduled",
-      "sourceUrl": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Takvim"
-    },
-    {
       "id": "ecb-2027-06-10",
       "bankCode": "ecb",
       "meetingAt": "2027-06-10T12:15:00.000Z",
@@ -1293,15 +1257,6 @@
       "type": "rate_decision",
       "status": "scheduled",
       "sourceUrl": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
-    },
-    {
-      "id": "tcmb-2027-07-22",
-      "bankCode": "tcmb",
-      "meetingAt": "2027-07-22T11:00:00.000Z",
-      "timeTbd": false,
-      "type": "rate_decision",
-      "status": "scheduled",
-      "sourceUrl": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Takvim"
     },
     {
       "id": "ecb-2027-07-22",
@@ -1358,15 +1313,6 @@
       "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     },
     {
-      "id": "tcmb-2027-09-16",
-      "bankCode": "tcmb",
-      "meetingAt": "2027-09-16T11:00:00.000Z",
-      "timeTbd": false,
-      "type": "rate_decision",
-      "status": "scheduled",
-      "sourceUrl": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Takvim"
-    },
-    {
       "id": "boe-2027-09-16",
       "bankCode": "boe",
       "meetingAt": "2027-09-16T11:00:00.000Z",
@@ -1392,15 +1338,6 @@
       "type": "rate_decision",
       "status": "scheduled",
       "sourceUrl": "https://www.rba.gov.au/schedules-events/board-meeting-schedules.html"
-    },
-    {
-      "id": "tcmb-2027-10-21",
-      "bankCode": "tcmb",
-      "meetingAt": "2027-10-21T11:00:00.000Z",
-      "timeTbd": false,
-      "type": "rate_decision",
-      "status": "scheduled",
-      "sourceUrl": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Takvim"
     },
     {
       "id": "fed-2027-10-27",
@@ -1457,15 +1394,6 @@
       "sourceUrl": "https://www.rba.gov.au/schedules-events/board-meeting-schedules.html"
     },
     {
-      "id": "tcmb-2027-12-16",
-      "bankCode": "tcmb",
-      "meetingAt": "2027-12-16T11:00:00.000Z",
-      "timeTbd": false,
-      "type": "rate_decision",
-      "status": "scheduled",
-      "sourceUrl": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Takvim"
-    },
-    {
       "id": "boe-2027-12-16",
       "bankCode": "boe",
       "meetingAt": "2027-12-16T12:00:00.000Z",
@@ -1491,15 +1419,6 @@
       "type": "rate_decision",
       "status": "scheduled",
       "sourceUrl": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
-    },
-    {
-      "id": "tcmb-2028-01-20",
-      "bankCode": "tcmb",
-      "meetingAt": "2028-01-20T11:00:00.000Z",
-      "timeTbd": false,
-      "type": "rate_decision",
-      "status": "scheduled",
-      "sourceUrl": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Takvim"
     },
     {
       "id": "boe-2028-02-03",
@@ -1538,15 +1457,6 @@
       "sourceUrl": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
     },
     {
-      "id": "tcmb-2028-03-16",
-      "bankCode": "tcmb",
-      "meetingAt": "2028-03-16T11:00:00.000Z",
-      "timeTbd": false,
-      "type": "rate_decision",
-      "status": "scheduled",
-      "sourceUrl": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Takvim"
-    },
-    {
       "id": "ecb-2028-03-23",
       "bankCode": "ecb",
       "meetingAt": "2028-03-23T13:15:00.000Z",
@@ -1563,15 +1473,6 @@
       "type": "rate_decision",
       "status": "scheduled",
       "sourceUrl": "https://www.rba.gov.au/schedules-events/board-meeting-schedules.html"
-    },
-    {
-      "id": "tcmb-2028-04-27",
-      "bankCode": "tcmb",
-      "meetingAt": "2028-04-27T11:00:00.000Z",
-      "timeTbd": false,
-      "type": "rate_decision",
-      "status": "scheduled",
-      "sourceUrl": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Takvim"
     },
     {
       "id": "boe-2028-04-27",
@@ -1608,15 +1509,6 @@
       "type": "rate_decision",
       "status": "scheduled",
       "sourceUrl": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
-    },
-    {
-      "id": "tcmb-2028-06-15",
-      "bankCode": "tcmb",
-      "meetingAt": "2028-06-15T11:00:00.000Z",
-      "timeTbd": false,
-      "type": "rate_decision",
-      "status": "scheduled",
-      "sourceUrl": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Takvim"
     },
     {
       "id": "boe-2028-06-15",
