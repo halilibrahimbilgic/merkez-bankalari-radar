@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T00:32:30.643Z",
+  "fetchedAt": "2026-12-24T17:05:20.044Z",
   "minutes": [
     {
       "meetingId": "boe-2026-02-05",
@@ -231,7 +231,31 @@
       "urls": {
         "en": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
       },
-      "fetchedAt": "2026-12-17T12:02:04.815Z"
+      "fetchedAt": "2026-12-17T12:02:04.815Z",
+      "summary": {
+        "headlineTr": "Faiz 5'e karşı 4 oyla sabit tutuldu; sabit tutmayı destekleyen çoğunluk da Şubat'ta yeni bir artırımın mümkün olduğunu söyledi.",
+        "headlineEn": "Bank Rate was held by a 5–4 vote, and even the majority that backed the hold said a further increase as soon as February was possible.",
+        "pointsTr": [
+          "Beş üye (Bailey, Breeden, Dhingra, Ramsden, Taylor) enerji fiyatlarındaki düşüşün enflasyon zirvesini %5'ten %4 civarına indirdiğini ve ikincil etkilerin henüz görülmediğini belirterek arka arkaya artırımı gereksiz buldu; dört üye (Greene, Lombardelli, Mann, Pill) para politikasının yeterince sıkı olmadığını savunarak %4,25'e artırım istedi.",
+          "Çoğunluk Şubat Enflasyon Raporu'na kadar ücret anlaşmaları ve fiyatlama davranışı hakkında daha fazla kanıt beklemeyi tercih etti; Ramsden en az bir artırımın daha muhtemelen gerekeceğini, Taylor ise mevcut verilerle artırım için gerekçe görmediğini söyledi.",
+          "Komite, enerji dışı hizmet enflasyonunun 2027'nin ilk yarısında hedefle uyumlu düzeyin üzerinde kalacağı öngörüsüyle temel dezenflasyonun durmuş olabileceğini, ancak bunu enerji şokunun etkisinden ayırmanın giderek zorlaştığını tartıştı.",
+          "Yapay zekâ yatırımlarıyla beklenenden güçlü seyreden büyümenin enflasyona etkisinin, yatırımın verimliliği talepten önce artırıp artırmamasına bağlı olduğu vurgulandı; artırım yanlıları talebin arzdan önce gelip atıl kapasiteyi daraltacağı görüşündeydi.",
+          "Kasım'da TÜFE %3,6 ile beklentinin 0,3 puan altında kaldı; banka personeli enflasyonun 2027 ortasında çeyreklik bazda %4 civarında zirve yapmasını bekliyor."
+        ],
+        "pointsEn": [
+          "Five members (Bailey, Breeden, Dhingra, Ramsden, Taylor) judged a back-to-back increase unnecessary because lower energy prices had cut the projected inflation peak from around 5% to around 4% and second-round effects had yet to appear; four members (Greene, Lombardelli, Mann, Pill) argued policy was not sufficiently restrictive and voted to raise Bank Rate to 4.25%.",
+          "The majority preferred to wait for fuller evidence on pay settlements and pricing ahead of the February Report; Ramsden said at least one more increase was probably needed, while Taylor saw no case for a rate increase on current evidence.",
+          "The Committee discussed whether underlying disinflation had stalled, with services inflation excluding energy effects projected to stay above target-consistent rates through the first half of 2027, but noted it was increasingly hard to separate this from the energy shock.",
+          "Members stressed that the inflationary impact of stronger-than-expected, AI-driven growth depended on whether productivity gains kept pace with demand; those favouring a hike judged demand would come before supply and reduce spare capacity.",
+          "CPI inflation was 3.6% in November, 0.3 percentage points below expectations, and staff now expect inflation to peak at around 4% on a quarterly basis in mid-2027."
+        ],
+        "score": 5,
+        "scoreReasonTr": "Dört üyenin artırım oyu, çoğunluğun da Şubat'ta artırımın mümkün olduğunu ve Ramsden'in en az bir artırımın daha muhtemel olduğunu söylemesi, düşen enerji fiyatlarına rağmen sıkılaşma eğiliminin baskın olduğunu gösteriyor.",
+        "scoreReasonEn": "Four votes for a hike, the majority's view that an increase as soon as February was possible, and Ramsden's call that at least one more rise was probable show a dominant tightening bias despite lower energy prices.",
+        "model": "claude-code/opus",
+        "promptVersion": "1",
+        "summarizedAt": "2026-12-24T17:05:20.044Z"
+      }
     },
     {
       "meetingId": "boj-2026-01-23",
@@ -1303,7 +1327,31 @@
         "tr": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Basin/2026/DUY2026-55",
         "en": "https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu/Announcements/Press+Releases/2026/ANO2026-55"
       },
-      "fetchedAt": "2026-12-17T11:02:08.615Z"
+      "fetchedAt": "2026-12-17T11:02:08.615Z",
+      "summary": {
+        "headlineTr": "Kurul, küresel risk iştahındaki bozulma nedeniyle bir hafta vadeli repo ihalelerine ara vererek fonlamayı %39'luk gecelik borç verme faizinden yaptığını belirtti ve enflasyonun ana eğilimindeki düşüşe rağmen yukarı yönlü risklere karşı ihtiyatlı duruşunu vurguladı.",
+        "headlineEn": "The Committee noted that it had suspended one-week repo auctions amid deteriorating global risk appetite, funding at the 39% overnight lending rate, and stressed its cautious stance against upside risks despite a falling underlying inflation trend.",
+        "pointsTr": [
+          "27 Kasım'dan itibaren bir hafta vadeli repo ihalelerine geçici olarak ara verildi ve fonlama gecelik borç verme faiz oranından (%39) yapılmaya başlandı; aynı dönemde brüt rezervler 21,9 milyar dolar azalarak 140,2 milyar dolara geriledi ve 3,5 milyar dolar net portföy çıkışı oldu.",
+          "Enflasyonun ana eğiliminin Nisan'daki %2,6'dan Kasım'da %1,7'ye gerilediği, zayıf talep koşullarının arz şoklarının fiyatlara yansımasını sınırladığı ve Aralık'ta yıllık enflasyonun düşmesinin beklendiği belirtildi.",
+          "Yıllık enflasyon Kasım'da işlenmemiş gıda kaynaklı 0,3 puan artışla %30,1'e yükseldi; hizmet enflasyonu %36 civarında ataletini korurken enflasyon beklentileri ve fiyatlama davranışları risk unsuru olmaya devam ediyor.",
+          "İç talebin dezenflasyonist seviyelerde kaldığı, sanayi üretiminin ana eğiliminde zayıflığın sürdüğü ve işsizlik oranının %8,3'e yükseldiği değerlendirildi.",
+          "Kurul, enflasyon görünümünde belirgin ve kalıcı bir bozulma olursa duruşu sıkılaştıracağını, kredi ve mevduat piyasalarında beklenmedik gelişmelere ilave makroihtiyati adımlarla karşılık vereceğini yineledi."
+        ],
+        "pointsEn": [
+          "One-week repo auctions were temporarily suspended from 27 November, with funding provided at the overnight lending rate (39%); over the same period gross reserves fell by $21.9 billion to $140.2 billion and net portfolio outflows reached $3.5 billion.",
+          "The underlying inflation trend was said to have eased from 2.6% in April to 1.7% in November, with weak demand limiting the pass-through of supply shocks, and annual inflation is expected to decline in December.",
+          "Annual inflation rose 0.3 points to 30.1% in November on unprocessed food, while services inflation remains sticky at around 36% and inflation expectations and pricing behaviour continue to pose risks.",
+          "Domestic demand was judged to remain at disinflationary levels, the underlying trend in industrial production stayed weak, and unemployment rose to 8.3%.",
+          "The Committee reiterated it would tighten if the inflation outlook deteriorated significantly and persistently, and would support transmission with additional macroprudential steps if credit and deposit markets deviated from expectations."
+        ],
+        "score": 4,
+        "scoreReasonTr": "Repo ihalelerine ara verilerek fonlamanın %39'dan yapılması, \"sıkı para politikası duruşu\", \"yukarı yönlü risklere karşı ihtiyatlı duruş\" ve bozulma halinde sıkılaştırma vurgusu, gerileyen ana eğilim ve zayıf talep tespitine rağmen şahin bir duruşa işaret ediyor.",
+        "scoreReasonEn": "Suspending repo auctions to fund at 39%, the \"tight monetary policy stance\", the \"cautious stance against upside risks\" and the pledge to tighten on deterioration point to a hawkish stance despite the easing underlying trend and weak demand.",
+        "model": "claude-code/opus",
+        "promptVersion": "1",
+        "summarizedAt": "2026-12-24T17:05:20.044Z"
+      }
     }
   ]
 }

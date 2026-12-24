@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T16:02:10.153Z",
+  "fetchedAt": "2026-12-24T17:04:26.639Z",
   "statements": [
     {
       "meetingId": "boe-2025-12-18",
@@ -311,7 +311,34 @@
       "publishable": false,
       "fetchedAt": "2026-12-17T12:01:59.561Z",
       "rate": 4,
-      "previousId": "boe-2026-11-05"
+      "previousId": "boe-2026-11-05",
+      "summary": {
+        "headlineTr": "BoE, Kasım'daki artırımın ardından Bank Rate'i 5-4 oyla yüzde 4'te sabit tuttu ve dört üye artırım isterken, Şubat gibi erken bir tarihte yeni bir artırımın mümkün olduğunu açıkça yazdı.",
+        "headlineEn": "Following November's hike, the BoE held Bank Rate at 4% by a 5-4 vote, with four members wanting a hike, and explicitly stated that a further increase as soon as February is possible.",
+        "changesTr": [
+          "İleriye dönük yönlendirme \"para politikası önceden belirlenmiş bir patikada değil\" ifadesinden, kanıtların art arda bir artırımı haklı çıkarmadığı ancak Şubat gibi erken bir tarihte yeni bir artırımın mümkün olduğu ifadesine değişti.",
+          "TÜFE enflasyonunun gelecek yıl ortasında zirve beklentisi yaklaşık yüzde 5'ten yaklaşık yüzde 4'e indirildi; küresel enerji fiyatlarının son toplantıdan bu yana düştüğü ama çatışma öncesinin üzerinde kaldığı belirtiliyor.",
+          "Kasım'da TÜFE enflasyonu yüzde 3,6, hizmet enflasyonu yüzde 3,7 ile bir önceki aya göre değişmedi; temel enflasyon göstergelerinin yüksek kalmaya devam ettiği ekleniyor.",
+          "Enerji fiyatları yüksek kaldıkça enflasyonist baskının birikeceği ve faaliyetteki dayanıklılığın ikincil etkileri olası kılabileceği belirtilirken, bu dayanıklılığın ne kadarının arz gücünü yansıttığının belirsiz olduğu ekleniyor.",
+          "Oy dağılımı 8–1'den (bir üye 0,5 puan artırım istedi) 5-4'e döndü: dört üye 0,25 puan artırımla yüzde 4,25 yönünde oy kullandı."
+        ],
+        "changesEn": [
+          "Forward guidance changed from \"monetary policy is not on a pre-set path\" to saying the evidence does not justify a back-to-back increase but that a further increase as soon as February is possible.",
+          "The expected mid-next-year peak in CPI inflation was lowered from around 5% to around 4%, with global energy prices said to have fallen since the previous meeting while remaining above pre-conflict levels.",
+          "CPI inflation was 3.6% and services inflation 3.7% in November, both unchanged on the month, and indicators of underlying inflation are said to remain elevated.",
+          "The statement says pipeline inflationary pressure will build the longer energy prices stay high and that resilient activity could make knock-on effects more likely, while noting it is unclear how much that resilience reflects stronger supply.",
+          "The vote moved from 8–1 (one member wanting a 0.5 point hike) to 5-4, with four members voting for a 0.25 point increase to 4.25%."
+        ],
+        "tone": "mixed",
+        "toneReasonTr": "Enerji fiyatlarının düşmesi ve enflasyon zirvesinin yüzde 5'ten yüzde 4'e indirilmesi güvercin yönde, \"Şubat gibi erken bir tarihte artırım mümkün\" yönlendirmesi ve dört üyenin artırım oyu şahin yönde.",
+        "toneReasonEn": "Lower energy prices and the cut in the expected inflation peak from 5% to 4% point dovish, while the \"further increase as soon as February is possible\" guidance and four votes for a hike point hawkish.",
+        "score": 5,
+        "scoreReasonTr": "Faiz sabit tutulsa da kurulun neredeyse yarısı artırım istedi, metin Şubat'ta yeni bir artırıma açıkça kapı aralıyor ve yüksek temel enflasyona ve kalıcı baskı riskine odaklanıyor.",
+        "scoreReasonEn": "Although rates were held, nearly half the Committee wanted a hike, the statement explicitly opens the door to another increase in February and focuses on elevated underlying inflation and the risk of persistent pressures.",
+        "model": "claude-code/opus",
+        "promptVersion": "2",
+        "summarizedAt": "2026-12-24T17:04:26.637Z"
+      }
     },
     {
       "meetingId": "boj-2025-12-19",
@@ -611,7 +638,34 @@
       "publishable": false,
       "fetchedAt": "2026-12-18T04:02:05.534Z",
       "rate": 1.5,
-      "previousId": "boj-2026-10-30"
+      "previousId": "boj-2026-10-30",
+      "summary": {
+        "headlineTr": "BoJ politika faizini 7-2 oyla yüzde 1,25'ten yüzde 1,5'e yükseltti ve önceki kısa metinden farklı olarak, faiz artırımlarını sürdüreceğini ve temel enflasyonun yüzde 2'nin üzerine sapma riskini vurgulayan kapsamlı bir değerlendirme yayımladı.",
+        "headlineEn": "The BoJ raised its policy rate from 1.25 percent to 1.5 percent by a 7-2 vote and, unlike the previous short statement, published a full assessment stressing that it will continue to raise the policy rate and that underlying inflation risks deviating above 2 percent.",
+        "changesTr": [
+          "Metin, temel TÜFE enflasyonu yüzde 2 hedefiyle genel olarak uyumluyken ve finansal koşullar gevşekken Banka'nın politika faizini artırmaya ve parasal gevşekliğin derecesini ayarlamaya devam edeceğini söylüyor.",
+          "Orta ve uzun vadeli enflasyon beklentilerinin yükselip temel enflasyonun yüzde 2 hedefinin üzerine sapma riskine dikkat çekiliyor; çekirdek TÜFE'nin yakın zamanda yaklaşık yüzde 2,5 olduğu ve yüzde 2'nin belirgin üzerine hızlanmasının beklendiği belirtiliyor.",
+          "Ekonominin Orta Doğu'daki durumun etkisiyle kısmen zayıflık gösterse de ılımlı toparlandığı, küresel yapay zekâ talebi ve hükümet önlemleriyle ılımlı büyümenin sürmesinin beklendiği yazılıyor; faiz değişikliğinden sonra da finansal koşulların gevşek kalacağı ifade ediliyor.",
+          "Oy dağılımı 8-1'den 7-2'ye döndü: önceki toplantıda bir üye artırım önerirken, bu kez iki üye geçmiş artırımların gecikmeli etkilerini incelemek için faizin sabit tutulmasını savunarak karşı oy verdi.",
+          "Tamamlayıcı mevduat imkânı faizi yüzde 1,5'e, temel kredi faizi yüzde 1,75'e çıkarıldı; önceki metindeki ETF satış hızı kararı bu metinde yer almıyor."
+        ],
+        "changesEn": [
+          "The statement says the Bank will continue to raise the policy interest rate and adjust the degree of monetary accommodation, given that underlying CPI inflation is generally consistent with the 2 percent target and financial conditions are accommodative.",
+          "It highlights the risk that medium- to long-term inflation expectations rise and underlying inflation deviates above the 2 percent target, noting core CPI recently at around 2.5 percent and expected to accelerate clearly above 2 percent.",
+          "The economy is described as recovering moderately despite some weakness linked to the Middle East situation, with moderate growth expected on global AI-related demand and government measures, and financial conditions expected to stay accommodative after the rate change.",
+          "The vote shifted from 8-1 to 7-2: previously one member proposed a hike, whereas now two members dissented in favour of holding to examine the lagged effects of past hikes.",
+          "The complementary deposit facility rate was raised to 1.5 percent and the basic loan rate to 1.75 percent; the previous statement's ETF sales pace decision does not appear in this text."
+        ],
+        "tone": "more-hawkish",
+        "toneReasonTr": "Önceki metinde ileriye dönük yönlendirme yokken yeni metin \"politika faizini artırmaya devam edecek\" diyor ve temel enflasyonun yüzde 2'nin üzerine sapma riskini vurguluyor; iki güvercin karşı oy bu yönü kısmen dengeliyor.",
+        "toneReasonEn": "Whereas the previous statement carried no forward guidance, the new one says the Bank \"will continue to raise the policy interest rate\" and stresses the risk of underlying inflation overshooting 2 percent, partly offset by two dovish dissents.",
+        "score": 5,
+        "scoreReasonTr": "Faiz artırımı, artırımların süreceği mesajı ve yukarı yönlü enflasyon riski vurgusu şahin; ancak ayarlamanın zamanlaması ve hızının veriye bağlı olması, finansal koşulların gevşek kalacağı ifadesi ve iki karşı oy puanı ılımlı tutuyor.",
+        "scoreReasonEn": "The hike, the message that hikes will continue and the emphasis on upside inflation risk are hawkish, but data-dependent timing and pace, the expectation that financial conditions stay accommodative and two dissents keep the score moderate.",
+        "model": "claude-code/opus",
+        "promptVersion": "2",
+        "summarizedAt": "2026-12-24T17:04:26.638Z"
+      }
     },
     {
       "meetingId": "ecb-2025-12-18",
@@ -921,7 +975,34 @@
       "publishable": true,
       "fetchedAt": "2026-12-17T13:32:02.585Z",
       "rate": 2.75,
-      "previousId": "ecb-2026-10-29"
+      "previousId": "ecb-2026-10-29",
+      "summary": {
+        "headlineTr": "ECB üç temel faizi 25 baz puan artırarak mevduat faizini yüzde 2,75'e çıkardı ve Mart'ta başlayan enerji şokunun daha kalıcı olduğunu, enflasyon patikasının yukarı revize edildiğini belirtti.",
+        "headlineEn": "The ECB raised its three key rates by 25 basis points, taking the deposit facility rate to 2.75%, saying the energy shock that began in March has proved more persistent and revising the inflation path up.",
+        "changesTr": [
+          "Enerji şokunun son aylarda daha kalıcı olduğu ve özellikle yakın vadede daha güçlü enflasyonist baskı yaratmasının beklendiği belirtiliyor; artırımın daha geniş enflasyona geçişi sınırlamaya ve uzun vadeli beklentileri çapalı tutmaya yardım edeceği yazılıyor.",
+          "Yeni projeksiyonlar manşet enflasyonu 2026 ve 2027'de yüzde 3,1, 2028'de yüzde 2,3, 2029'da yüzde 2,0; enerji ve gıda hariç enflasyonu 2027'de yüzde 2,8 olarak öngörüyor ve patika Eylül'e göre yukarı revize edildi.",
+          "Enflasyon üzerindeki risklerin hâlâ yukarı yönlü olmakla birlikte daha dengeli hâle geldiği, büyüme risklerinin özellikle yakın vadede aşağı yönlü kaldığı belirtiliyor.",
+          "Ekonominin küresel yapay zekâ yatırımları ile altyapı ve savunma harcamalarının desteğiyle daha yavaş da olsa büyümeye devam ettiği ekleniyor; büyüme 2026'da yüzde 1,1, sonraki yıllarda yüzde 1,4 öngörülüyor.",
+          "Veriye bağlı, toplantı bazlı yaklaşım ve belirli bir faiz patikası taahhüdünde bulunmama ifadesi değişmedi; ana refinansman faizi yüzde 2,90'a, marjinal borç verme faizi yüzde 3,15'e çıkarıldı."
+        ],
+        "changesEn": [
+          "The energy shock is said to have proved more persistent in recent months and is expected to generate stronger inflationary pressures, especially in the near term; the hike is meant to help contain pass-through to broader inflation and keep longer-term expectations anchored.",
+          "New projections see headline inflation at 3.1% in 2026 and 2027, 2.3% in 2028 and 2.0% in 2029, with inflation excluding energy and food at 2.8% in 2027, a path revised up from September.",
+          "Risks to inflation are still described as to the upside but more balanced, while risks to growth remain to the downside, particularly in the near term.",
+          "The economy is said to have kept growing, albeit more slowly, supported by the global AI buildout and infrastructure and defence spending, with growth projected at 1.1% in 2026 and 1.4% in subsequent years.",
+          "The data-dependent, meeting-by-meeting approach with no pre-commitment to a rate path is unchanged; the main refinancing rate rises to 2.90% and the marginal lending rate to 3.15%."
+        ],
+        "tone": "more-hawkish",
+        "toneReasonTr": "Metin sabit tutmadan artırıma geçerken enerji şokunun \"daha kalıcı\" olduğunu ve \"daha güçlü enflasyonist baskı\" beklendiğini söylüyor; enflasyon risklerinin \"daha dengeli\" hâle gelmesi bunu kısmen yumuşatıyor.",
+        "toneReasonEn": "Moving from a hold to a hike, the statement says the energy shock has proved \"more persistent\" and expects \"stronger inflationary pressures\", partly softened by inflation risks having become \"more balanced\".",
+        "score": 4,
+        "scoreReasonTr": "Faiz artırımı ve yukarı revize edilen enflasyon projeksiyonları şahin; ancak enflasyon risklerinin daha dengeli olduğu, büyüme risklerinin aşağı yönlü kaldığı ve belirli bir patika taahhüdü verilmediği vurgusu ek artırım sinyalini sınırlıyor.",
+        "scoreReasonEn": "The hike and upward-revised inflation projections are hawkish, but more balanced inflation risks, downside growth risks and the explicit absence of a pre-committed path limit any signal of further hikes.",
+        "model": "claude-code/opus",
+        "promptVersion": "2",
+        "summarizedAt": "2026-12-24T17:04:26.639Z"
+      }
     },
     {
       "meetingId": "fed-2025-12-10",
@@ -1871,7 +1952,32 @@
       "publishable": true,
       "fetchedAt": "2026-12-10T11:02:14.331Z",
       "rate": 36,
-      "previousId": "tcmb-2026-10-22"
+      "previousId": "tcmb-2026-10-22",
+      "summary": {
+        "headlineTr": "TCMB, Ekim'deki 100 baz puanlık indirimin ardından politika faizini yüzde 36'da sabit tuttu ve küresel finansal piyasalarda artan belirsizliği yeni bir risk unsuru olarak ekledi.",
+        "headlineEn": "Following October's 100 basis point cut, the CBRT held its policy rate at 36% and added rising uncertainty in global financial markets as a new risk factor.",
+        "changesTr": [
+          "Küresel finansal piyasalarda belirsizliğin arttığı ve risk iştahının zayıfladığı ifadesi eklendi; bu unsurların enflasyon görünümüne etkilerinin yakından takip edildiği belirtiliyor.",
+          "Enerji fiyatlarının kısmen gerilediği belirtilirken, süregelen jeopolitik gerilimlerin enflasyon görünümü üzerindeki yukarı yönlü riskleri canlı tuttuğu vurgulanıyor.",
+          "İç talepteki zayıf seyrin \"devam ettiği\" yerine \"belirginleştiği\" yazıldı; ana eğilimdeki gerilemeyi teyit eden göstergeler arasından \"öncü göstergeler\" çıkarıldı.",
+          "Sıkı duruşun fiyat istikrarı sağlanana kadar süreceği, adımların toplantı bazlı ve ihtiyatlı belirleneceği ve belirgin bozulmada sıkılaştırılacağı yönündeki yönlendirme değişmedi; gecelik borç verme ve borçlanma faizleri yüzde 39 ve yüzde 34,5'te sabit tutuldu."
+        ],
+        "changesEn": [
+          "A new sentence says uncertainty in global financial markets has increased and risk appetite has weakened, with its effects on the inflation outlook being closely monitored.",
+          "Energy prices are now said to have partly eased, while ongoing geopolitical tensions keep upside risks to the inflation outlook alive.",
+          "Weakness in domestic demand is described as having \"become more pronounced\" rather than \"continuing\", and \"leading indicators\" were dropped from the evidence confirming the decline in the underlying trend.",
+          "Guidance that the tight stance will be maintained until price stability, that steps will be set meeting by meeting with a cautious approach, and that policy will be tightened in case of significant deterioration is unchanged; the overnight lending and borrowing rates were held at 39% and 34.5%."
+        ],
+        "tone": "mixed",
+        "toneReasonTr": "İç talepteki zayıflığın \"belirginleşmesi\" ve enerji fiyatlarının kısmen gerilemesi güvercin yönde, indirim yerine sabit tutma ve küresel belirsizlik ile zayıflayan risk iştahına yapılan yeni vurgu ihtiyatlı yönde.",
+        "toneReasonEn": "More pronounced weakness in domestic demand and partly easing energy prices point dovish, while the pause after a cut and the new emphasis on global uncertainty and weaker risk appetite point to caution.",
+        "score": 3,
+        "scoreReasonTr": "Faiz sabit tutuldu; metin sıkı duruşun fiyat istikrarı sağlanana kadar süreceğini, yukarı yönlü risklere karşı ihtiyatlı olunduğunu ve bozulma halinde sıkılaştırma yapılacağını vurgularken ana eğilimdeki gerilemeyi ve zayıf talebi de not ediyor.",
+        "scoreReasonEn": "Rates were held; the statement stresses that the tight stance will continue until price stability, caution against upside risks and tightening in case of deterioration, while also noting the decline in the underlying trend and weak demand.",
+        "model": "claude-code/opus",
+        "promptVersion": "2",
+        "summarizedAt": "2026-12-24T17:04:26.639Z"
+      }
     }
   ]
 }
