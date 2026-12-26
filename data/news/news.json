@@ -1,6 +1,36 @@
 {
-  "fetchedAt": "2026-12-25T14:32:24.769Z",
+  "fetchedAt": "2026-12-26T08:32:28.384Z",
   "items": [
+    {
+      "id": "0485fd7ef169",
+      "sourceKey": "aa-ekonomi",
+      "sourceName": "Anadolu Ajansı",
+      "kind": "media",
+      "url": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-gelecek-hafta-abd-merkez-bankasinin-toplanti-tutanaklari-takip-edilecek/4171560",
+      "publishedAt": "2026-12-26T08:18:49.000Z",
+      "titleOriginal": "Küresel piyasalarda gelecek hafta ABD Merkez Bankasının toplantı tutanakları takip edilecek",
+      "titleTr": "Gelecek hafta piyasalarda Fed toplantı tutanakları izlenecek",
+      "summaryTr": "Küresel piyasalar, ABD ile Çin arasındaki ticaret anlaşmasının uzatılmasıyla risk iştahının artmasının etkisiyle pozitif seyrediyor. Gelecek hafta Fed'in FOMC toplantı tutanakları takip edilecek.",
+      "titleEn": "Fed meeting minutes in focus for markets next week",
+      "summaryEn": "Global markets are trending positive as the extension of the US-China trade deal lifts risk appetite. Next week, attention turns to the minutes of the Fed's FOMC meeting.",
+      "important": false,
+      "processedAt": "2026-12-26T08:32:28.384Z"
+    },
+    {
+      "id": "8aeb75b24641",
+      "sourceKey": "aa-ekonomi",
+      "sourceName": "Anadolu Ajansı",
+      "kind": "media",
+      "url": "https://www.aa.com.tr/tr/ekonomi/fedin-2026da-faiz-artirimlarina-donmesinin-ardindan-2027de-de-siki-durusunu-surdurmesi-bekleniyor/4171536",
+      "publishedAt": "2026-12-26T08:06:54.000Z",
+      "titleOriginal": "Fed'in 2026'da faiz artırımlarına dönmesinin ardından 2027'de de sıkı duruşunu sürdürmesi bekleniyor",
+      "titleTr": "Fed'in 2027'de de sıkı duruşunu sürdürmesi bekleniyor",
+      "summaryTr": "Fed, 2026'nın ikinci yarısında enflasyon ve istihdam hedefleri arasında denge kurmaya çalışırken faiz artırımlarına döndü. 2027'de de faiz artışlarının sürmesi bekleniyor.",
+      "titleEn": "Fed expected to keep tight stance in 2027",
+      "summaryEn": "The Fed returned to rate hikes in the second half of 2026 while balancing its inflation and employment goals. Further rate increases are expected to continue in 2027.",
+      "important": true,
+      "processedAt": "2026-12-26T08:32:28.384Z"
+    },
     {
       "id": "b0f1228b0d8b",
       "sourceKey": "aa-ekonomi",
