@@ -1,6 +1,21 @@
 {
-  "fetchedAt": "2026-12-26T08:32:28.384Z",
+  "fetchedAt": "2026-12-26T09:32:27.827Z",
   "items": [
+    {
+      "id": "db9b26e0292d",
+      "sourceKey": "aa-economy",
+      "sourceName": "Anadolu Agency",
+      "kind": "media",
+      "url": "https://www.aa.com.tr/en/economy/persistent-inflation-keeps-fed-on-track-for-further-rate-hikes-in-2027/4171606",
+      "publishedAt": "2026-12-26T09:16:49.000Z",
+      "titleOriginal": "Persistent inflation keeps Fed on track for further rate hikes in 2027",
+      "titleTr": "Kalıcı enflasyon Fed'i 2027'de yeni faiz artırımları yolunda tutuyor",
+      "summaryTr": "Anadolu Ajansı'na göre 2026 sonlarındaki iki çeyrek puanlık artırımın ardından güçlü talep ve hızlı yapay zekâ yatırımları, ABD'de para politikasının gelecek yıl da sıkılaşma ihtimalini masada tutuyor.",
+      "titleEn": "Persistent inflation keeps Fed on track for further rate hikes in 2027",
+      "summaryEn": "Anadolu Agency reports that after two quarter-point hikes in late 2026, strong demand and rapid AI investment keep further US monetary tightening on the table next year.",
+      "important": true,
+      "processedAt": "2026-12-26T09:32:27.827Z"
+    },
     {
       "id": "0485fd7ef169",
       "sourceKey": "aa-ekonomi",
