@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T05:04:40.659Z",
+  "fetchedAt": "2026-12-26T05:02:06.176Z",
   "rates": [
     {
       "bankCode": "fed",
@@ -17,7 +17,7 @@
     {
       "bankCode": "boe",
       "rate": 4,
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "sourceUrl": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
     },
     {
