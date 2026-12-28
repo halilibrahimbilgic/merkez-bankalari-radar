@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T17:39:55.418Z",
+  "fetchedAt": "2026-12-28T00:03:05.995Z",
   "minutes": [
     {
       "meetingId": "boe-2026-02-05",
@@ -479,6 +479,38 @@
         "model": "claude-code/opus",
         "promptVersion": "1",
         "summarizedAt": "2026-11-10T00:03:08.962Z"
+      }
+    },
+    {
+      "meetingId": "boj-2026-12-18",
+      "bankCode": "boj",
+      "urls": {
+        "en": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf"
+      },
+      "fetchedAt": "2026-12-28T00:02:33.434Z",
+      "summary": {
+        "headlineTr": "BoJ kurul üyelerinin çoğu, finansal koşulların sıkılaştırıcı bölgeden hâlâ epey uzak olduğunu ve yen zayıflığının fiyatlara yukarı yönlü risk oluşturduğunu belirterek faiz artırımlarının sürmesi gerektiğini savundu; ancak bazı üyeler bu toplantıda beklemeyi tercih ederdi.",
+        "headlineEn": "Most BoJ board members argued that rate hikes should continue, saying financial conditions remain considerably far from the restrictive zone and yen weakness poses upside risks to prices, though some members would have preferred to wait at this meeting.",
+        "pointsTr": [
+          "Üyeler, yenin değer kaybıyla döviz kurunun fiyatlara etkisinin arttığını, fiyatlarda daha fazla yukarı sapma endişesi bulunduğunu ve artırımı ertelemenin önemli risk taşıyacağını vurguladı.",
+          "Görüşlerden biri, ücret artışlarının sürme olasılığı güçlenip tüketimde iyileşme görülene ve önceki artırımların gecikmeli etkileri izlenene kadar faizin sabit tutulmasını; bir diğeri ABD'de seçim sonrası yapay zekâ altyapı yatırımlarında durgunluk riski ve düşen hisse fiyatları nedeniyle mevcut politikanın korunmasını önerdi.",
+          "İleriye dönük olarak, temel TÜFE'nin %2 hedefiyle genel olarak uyumlu olduğu ve finansal koşulların gevşek kaldığı belirtilerek, bir sonraki toplantıdan itibaren artırımların zamanlaması ve hızı konusunda önyargısız, toplantı bazında karar verilmesi gerektiği ifade edildi; %1,5'in üzerine çıkarken finansal koşulların gevşeklik derecesinin ayrıntılı değerlendirileceği not edildi.",
+          "Enerji fiyatları nedeniyle çekirdek TÜFE yükselirken enerji hariç TÜFE'nin gerilediği, gelecek baharda yürürlüğe girmesi beklenen tüketim vergisi indiriminin hanehalkının karşılaştığı enflasyonu düşürebileceği ve bunun enflasyon beklentilerine etkisinin yakından izlenmesi gerektiği belirtildi.",
+          "Bir üye, varlık fiyatlarındaki artışın durması ve piyasa oynaklığının yükselmesi karşısında toparlanma ivmesi değişirse faiz indirimi dahil çevik adımlar atılması gerekebileceğini söyledi; tüketimin ise ivmeden yoksun ama dirençli olduğu değerlendirildi."
+        ],
+        "pointsEn": [
+          "Members stressed that, with the yen depreciating, the impact of exchange rates on prices is increasing, there are concerns over a further upward deviation in prices, and holding off on a hike would entail considerable risk.",
+          "One opinion favored keeping the rate unchanged until the likelihood of continued wage hikes increases, consumption improves, and the lagged effects of previous hikes are examined; another favored maintaining policy due to the risk of stagnation in US AI infrastructure investment after the midterm elections and declining stock prices.",
+          "Looking ahead, with underlying CPI inflation generally consistent with the 2 percent target and financial conditions accommodative, members said decisions from the next meeting onward should be made meeting by meeting without preconceptions on timing and pace, noting that raising the rate beyond 1.5 percent would require a granular assessment of the degree of accommodation.",
+          "Members noted that core CPI rose due to energy prices while CPI excluding energy declined, and that the consumption tax cut expected next spring may lower the inflation rate faced by households, requiring close monitoring of its effect on inflation expectations.",
+          "One member said that, given a pause in asset price increases and higher market volatility, the Bank may need nimble responses, including lowering the policy rate, if recovery momentum shifts; consumption was assessed as lacking momentum but resilient."
+        ],
+        "score": 4,
+        "scoreReasonTr": "Çoğunluk, finansal koşulların \"sıkılaştırıcı bölgeden hâlâ epey uzak\" olduğunu, yen kaynaklı fiyat risklerini ve \"faiz artırımına devam edilmesi\" gerektiğini vurgularken, azınlığın beklemeyi önermesi ve önyargısız, toplantı bazında karar vurgusu puanı sınırlıyor.",
+        "scoreReasonEn": "The majority stressed that financial conditions are \"considerably far from the restrictive zone,\" cited yen-driven price risks, and said the Bank should \"continue to raise the policy interest rate,\" while a minority favoring a pause and the emphasis on meeting-by-meeting decisions without preconceptions temper the score.",
+        "model": "claude-code/opus",
+        "promptVersion": "1",
+        "summarizedAt": "2026-12-28T00:03:05.995Z"
       }
     },
     {

@@ -1,6 +1,22 @@
 {
-  "fetchedAt": "2026-12-27T08:32:12.106Z",
+  "fetchedAt": "2026-12-28T00:02:31.979Z",
   "items": [
+    {
+      "id": "f0c29afaaf55",
+      "sourceKey": "boj",
+      "sourceName": "Bank of Japan",
+      "kind": "official",
+      "bankCode": "boj",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+      "publishedAt": "2026-12-27T23:50:00.000Z",
+      "titleOriginal": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
+      "titleTr": "BoJ, 17-18 Aralık para politikası toplantısının görüş özetini yayımladı",
+      "summaryTr": "Japonya Merkez Bankası (BoJ), 17-18 Aralık 2026 tarihli Para Politikası Toplantısı'nda dile getirilen görüşlerin özetini yayımladı.",
+      "titleEn": "BoJ publishes summary of opinions from December 17-18 policy meeting",
+      "summaryEn": "The Bank of Japan released the summary of opinions expressed at its Monetary Policy Meeting held on December 17 and 18, 2026.",
+      "important": true,
+      "processedAt": "2026-12-28T00:02:31.979Z"
+    },
     {
       "id": "577d2d0573e5",
       "sourceKey": "ft",
