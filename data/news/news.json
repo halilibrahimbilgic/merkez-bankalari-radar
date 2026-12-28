@@ -1,6 +1,21 @@
 {
-  "fetchedAt": "2026-12-28T00:02:31.979Z",
+  "fetchedAt": "2026-12-28T01:35:56.887Z",
   "items": [
+    {
+      "id": "1209ce042c28",
+      "sourceKey": "aa-ekonomi",
+      "sourceName": "Anadolu Ajansı",
+      "kind": "media",
+      "url": "https://www.aa.com.tr/tr/ekonomi/trump-fedi-abdnin-en-buyuk-ve-en-tehlikeli-dusmani-olarak-nitelendirdi/4172834",
+      "publishedAt": "2026-12-28T01:25:08.000Z",
+      "titleOriginal": "Trump, Fed'i ABD'nin \"en büyük ve en tehlikeli düşmanı\" olarak nitelendirdi",
+      "titleTr": "Trump: Fed ABD'nin \"en büyük ve en tehlikeli düşmanı\"",
+      "summaryTr": "ABD Başkanı Donald Trump, ABD'nin dünyadaki en düşük faiz oranına sahip olması gerektiğini savundu. Trump, Fed'i ülkenin \"en büyük ve en tehlikeli düşmanı\" diye niteledi.",
+      "titleEn": "Trump calls the Fed America's \"biggest and most dangerous enemy\"",
+      "summaryEn": "US President Donald Trump argued that the US should have the lowest interest rates in the world. He described the Fed as the country's \"biggest and most dangerous enemy.\"",
+      "important": true,
+      "processedAt": "2026-12-28T01:35:56.887Z"
+    },
     {
       "id": "f0c29afaaf55",
       "sourceKey": "boj",
