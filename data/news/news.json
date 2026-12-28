@@ -1,6 +1,21 @@
 {
-  "fetchedAt": "2026-12-28T03:02:28.891Z",
+  "fetchedAt": "2026-12-28T08:02:34.377Z",
   "items": [
+    {
+      "id": "c008ac281c69",
+      "sourceKey": "aa-economy",
+      "sourceName": "Anadolu Agency",
+      "kind": "media",
+      "url": "https://www.aa.com.tr/en/economy/trump-calls-fed-us-biggest-and-most-dangerous-enemy-over-interest-rates/4172999",
+      "publishedAt": "2026-12-28T07:56:19.000Z",
+      "titleOriginal": "Trump calls Fed US’ ‘biggest and most dangerous enemy’ over interest rates",
+      "titleTr": "Trump: Fed, ABD'nin en büyük ve en tehlikeli düşmanı",
+      "summaryTr": "ABD Başkanı Trump, faiz giderlerinin savunma harcamalarını aştığını öne sürdü ve dünyanın en düşük borçlanma maliyetlerini talep etti. Açıklamalarında faiz politikası nedeniyle Fed'i hedef aldı.",
+      "titleEn": "Trump calls Fed US' 'biggest and most dangerous enemy' over rates",
+      "summaryEn": "US President Trump claimed interest expenses exceed military spending and demanded the world's lowest borrowing costs. He targeted the Fed over its interest rate policy.",
+      "important": true,
+      "processedAt": "2026-12-28T08:02:34.377Z"
+    },
     {
       "id": "f065e3148aa8",
       "sourceKey": "cnbc-finance",
@@ -1101,6 +1116,7 @@
     "e66b6a15babd": "2026-12-25",
     "4d645f7c0dfe": "2026-12-25",
     "e3cb8d330577": "2026-12-26",
-    "0acd2971faa7": "2026-12-27"
+    "0acd2971faa7": "2026-12-27",
+    "6bf2a1fc800f": "2026-12-28"
   }
 }
