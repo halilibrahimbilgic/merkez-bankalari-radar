@@ -1,6 +1,21 @@
 {
-  "fetchedAt": "2026-12-28T11:32:18.555Z",
+  "fetchedAt": "2026-12-28T15:32:30.810Z",
   "items": [
+    {
+      "id": "4832fa3c4a89",
+      "sourceKey": "marketwatch",
+      "sourceName": "MarketWatch",
+      "kind": "media",
+      "url": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-28T15:01:00.000Z",
+      "titleOriginal": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
+      "titleTr": "Goldman Sachs'ın 2027 Fed öngörüsü: iki artırım, ardından sürpriz indirim",
+      "summaryTr": "Goldman Sachs, Fed'in 2027 sonuna kadar bir faiz indirimi yapacağını bekliyor. Banka, işgücü ve konut piyasaları konusunda ise daha az iyimser.",
+      "titleEn": "Goldman Sachs' 2027 Fed outlook: two hikes, then a surprise cut",
+      "summaryEn": "Goldman Sachs expects the Fed to fit in a rate cut by the end of 2027. The bank is less upbeat about the labor and housing markets.",
+      "important": false,
+      "processedAt": "2026-12-28T15:32:30.810Z"
+    },
     {
       "id": "8df02ce3f51f",
       "sourceKey": "aa-economy",
