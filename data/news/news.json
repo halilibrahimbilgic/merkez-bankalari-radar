@@ -1,6 +1,21 @@
 {
-  "fetchedAt": "2026-12-28T15:32:30.810Z",
+  "fetchedAt": "2026-12-28T21:02:47.187Z",
   "items": [
+    {
+      "id": "5478d7640c67",
+      "sourceKey": "marketwatch",
+      "sourceName": "MarketWatch",
+      "kind": "media",
+      "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-28T20:59:00.000Z",
+      "titleOriginal": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+      "titleTr": "Trump Fed'i ABD'nin en büyük düşmanı olarak nitelendirdi",
+      "summaryTr": "MarketWatch'a göre Başkan Trump, ABD için en büyük tehlikenin Fed olduğunu söyledi. Haberde Wall Street'in Trump'ın saldırılarını dikkate almadığı ve Demokratların Fed üzerinde nüfuz kurma girişimlerini engelleme sözü verdiği belirtiliyor.",
+      "titleEn": "Trump calls the Fed America's biggest enemy",
+      "summaryEn": "According to MarketWatch, President Trump says the Fed is the biggest danger to the U.S. The report says Wall Street has tuned out his attacks and Democrats vow to block any moves to exert influence over the Fed.",
+      "important": false,
+      "processedAt": "2026-12-28T21:02:47.187Z"
+    },
     {
       "id": "4832fa3c4a89",
       "sourceKey": "marketwatch",
