@@ -1,6 +1,21 @@
 {
-  "fetchedAt": "2026-12-28T08:02:34.377Z",
+  "fetchedAt": "2026-12-28T08:32:30.467Z",
   "items": [
+    {
+      "id": "44b5eb1d2800",
+      "sourceKey": "aa-ekonomi",
+      "sourceName": "Anadolu Ajansı",
+      "kind": "media",
+      "url": "https://www.aa.com.tr/tr/ekonomi/kuresel-ekonomi-2027ye-yapay-zeka-yatirimlarinin-destegi-ve-yuksek-faiz-baskisiyla-giriyor/4173029",
+      "publishedAt": "2026-12-28T08:06:30.000Z",
+      "titleOriginal": "Küresel ekonomi 2027'ye yapay zeka yatırımlarının desteği ve yüksek faiz baskısıyla giriyor",
+      "titleTr": "Küresel ekonomi 2027'ye yapay zekâ yatırımları ve yüksek faiz baskısıyla giriyor",
+      "summaryTr": "Ekonomistler, küresel ekonominin 2027'de yapay zekâ yatırımlarının desteğiyle dayanıklılığını koruyacağını öngörüyor. Yüksek enerji maliyetleri, sıkı para politikası ve artan borç yükünün bu dayanıklılığı sınayacağı belirtiliyor.",
+      "titleEn": "Global economy enters 2027 backed by AI investment but under pressure from high rates",
+      "summaryEn": "Economists expect the global economy to stay resilient in 2027 thanks to AI investment. High energy costs, tight monetary policy and rising debt are expected to test that resilience.",
+      "important": false,
+      "processedAt": "2026-12-28T08:32:30.467Z"
+    },
     {
       "id": "c008ac281c69",
       "sourceKey": "aa-economy",
@@ -1117,6 +1132,7 @@
     "4d645f7c0dfe": "2026-12-25",
     "e3cb8d330577": "2026-12-26",
     "0acd2971faa7": "2026-12-27",
-    "6bf2a1fc800f": "2026-12-28"
+    "6bf2a1fc800f": "2026-12-28",
+    "6d13035fd784": "2026-12-28"
   }
 }
