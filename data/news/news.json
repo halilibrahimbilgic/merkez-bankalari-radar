@@ -1,6 +1,21 @@
 {
-  "fetchedAt": "2026-12-28T08:32:30.467Z",
+  "fetchedAt": "2026-12-28T10:02:35.390Z",
   "items": [
+    {
+      "id": "8df02ce3f51f",
+      "sourceKey": "aa-economy",
+      "sourceName": "Anadolu Agency",
+      "kind": "media",
+      "url": "https://www.aa.com.tr/en/economy/global-markets-open-final-week-of-2026-mostly-lower-as-us-chip-bill-becomes-law-fueling-tensions-with-china/4173227",
+      "publishedAt": "2026-12-28T09:44:18.000Z",
+      "titleOriginal": "Global markets open final week of 2026 mostly lower as US chip bill becomes law, fueling tensions with China",
+      "titleTr": "Küresel piyasalar 2026'nın son haftasına çoğunlukla düşüşle başladı",
+      "summaryTr": "Trump'ın çip ihracatı yasasının imzalamadan yasalaşmasına izin vermesi ABD-Çin teknoloji gerginliğini yeniden canlandırdı. Teknoloji hisselerindeki satış Asya borsalarını aşağı çekti; piyasalar Fed toplantı tutanaklarını bekliyor.",
+      "titleEn": "Global markets open final week of 2026 mostly lower",
+      "summaryEn": "Trump let the chip export bill become law without his signature, reviving US-China tech tensions. A tech selloff dragged Asian equities lower ahead of the Fed meeting minutes.",
+      "important": false,
+      "processedAt": "2026-12-28T10:02:35.390Z"
+    },
     {
       "id": "44b5eb1d2800",
       "sourceKey": "aa-ekonomi",
