@@ -1,6 +1,36 @@
 {
-  "fetchedAt": "2026-12-29T12:32:34.948Z",
+  "fetchedAt": "2026-12-29T13:02:44.062Z",
   "items": [
+    {
+      "id": "75fe86319d49",
+      "sourceKey": "aa-economy",
+      "sourceName": "Anadolu Agency",
+      "kind": "media",
+      "url": "https://www.aa.com.tr/en/economy/economists-expect-turkiyes-annual-inflation-to-fall-below-30-in-december/4174686",
+      "publishedAt": "2026-12-29T12:38:14.000Z",
+      "titleOriginal": "Economists expect Türkiye's annual inflation to fall below 30% in December",
+      "titleTr": "Ekonomistler Aralık'ta Türkiye'de yıllık enflasyonun %30'un altına inmesini bekliyor",
+      "summaryTr": "Anadolu Ajansı anketine göre ekonomistler Aralık'ta tüketici fiyatlarının aylık %0,75 artmasını bekliyor. Bu oran 2026'nın en yavaş aylık artışı olacak.",
+      "titleEn": "Economists expect Türkiye's annual inflation to fall below 30% in December",
+      "summaryEn": "According to an Anadolu survey, economists project consumer prices to rise 0.75% month-on-month in December. That would be the slowest monthly increase of 2026.",
+      "important": true,
+      "processedAt": "2026-12-29T13:02:44.062Z"
+    },
+    {
+      "id": "0346b3815319",
+      "sourceKey": "marketwatch",
+      "sourceName": "MarketWatch",
+      "kind": "media",
+      "url": "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-29T12:36:00.000Z",
+      "titleOriginal": "How weak U.S. Treasury auctions are leading global bond markets lower",
+      "titleTr": "Zayıf ABD Hazine ihaleleri küresel tahvil piyasalarını aşağı çekiyor",
+      "summaryTr": "MarketWatch'a göre tahvil piyasaları için zor bir yıl geçiyor: büyük teknoloji şirketlerinden gelen güçlü talep, rekor devlet açıkları ve artan enflasyon baskılarıyla çakışıyor.",
+      "titleEn": "How weak U.S. Treasury auctions are leading global bond markets lower",
+      "summaryEn": "According to MarketWatch, it has been a difficult year for bond markets, with surging demand from hyperscalers colliding with record government deficits and mounting inflationary pressures.",
+      "important": true,
+      "processedAt": "2026-12-29T13:02:44.062Z"
+    },
     {
       "id": "bad7b922ed5f",
       "sourceKey": "marketwatch",
