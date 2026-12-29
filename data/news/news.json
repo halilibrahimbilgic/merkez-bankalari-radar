@@ -1,6 +1,36 @@
 {
-  "fetchedAt": "2026-12-29T11:02:27.007Z",
+  "fetchedAt": "2026-12-29T12:32:34.948Z",
   "items": [
+    {
+      "id": "bad7b922ed5f",
+      "sourceKey": "marketwatch",
+      "sourceName": "MarketWatch",
+      "kind": "media",
+      "url": "https://www.marketwatch.com/story/wall-street-took-the-cuba-strikes-in-stride-what-would-it-take-for-a-market-shock-to-tip-the-u-s-into-recession-1e13546a?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-29T12:28:00.000Z",
+      "titleOriginal": "Wall Street took the Cuba strikes in stride. What would it take for a market shock to tip the U.S. into recession?",
+      "titleTr": "Küba saldırılarına Wall Street sakin tepki verdi; resesyon eşiği tartışılıyor",
+      "summaryTr": "MarketWatch, 10 yıllık ABD tahvil faizinin yüzde 5'in üzerinde olduğu bir ortamda ekonomist Mark Zandi'nin ekonominin ne kadar daha şok kaldırabileceğine dair bir rakam verdiğini aktardı.",
+      "titleEn": "Wall Street shrugs off Cuba strikes; recession threshold in focus",
+      "summaryEn": "MarketWatch reports that with the 10-year U.S. Treasury yield above 5%, economist Mark Zandi put a number on how much more of a market shock the economy can absorb.",
+      "important": false,
+      "processedAt": "2026-12-29T12:32:34.948Z"
+    },
+    {
+      "id": "f5ca5a43da6d",
+      "sourceKey": "aa-ekonomi",
+      "sourceName": "Anadolu Ajansı",
+      "kind": "media",
+      "url": "https://www.aa.com.tr/tr/ekonomi/aa-finansin-aralik-ayi-enflasyon-beklenti-anketi-sonuclandi/4174649",
+      "publishedAt": "2026-12-29T12:15:46.000Z",
+      "titleOriginal": "AA Finans'ın aralık ayı Enflasyon Beklenti Anketi sonuçlandı",
+      "titleTr": "AA Finans anketi: Aralıkta aylık enflasyonun yüzde 0,75 olması bekleniyor",
+      "summaryTr": "AA Finans Enflasyon Beklenti Anketi'ne katılan ekonomistler, aralık ayında TÜFE'nin aylık bazda yüzde 0,75 artacağını tahmin etti.",
+      "titleEn": "AA Finans survey: monthly inflation expected at 0.75% in December",
+      "summaryEn": "Economists polled in the AA Finans Inflation Expectation Survey forecast that Turkey's consumer price index will rise 0.75% month-on-month in December.",
+      "important": true,
+      "processedAt": "2026-12-29T12:32:34.948Z"
+    },
     {
       "id": "199258f42022",
       "sourceKey": "aa-economy",
