@@ -1,6 +1,21 @@
 {
-  "fetchedAt": "2026-12-29T06:52:13.828Z",
+  "fetchedAt": "2026-12-29T07:02:28.749Z",
   "items": [
+    {
+      "id": "199258f42022",
+      "sourceKey": "aa-economy",
+      "sourceName": "Anadolu Agency",
+      "kind": "media",
+      "url": "https://www.aa.com.tr/en/economy/odds-of-january-fed-rate-hike-climb-to-89-as-inflation-concerns-persist/4174182",
+      "publishedAt": "2026-12-29T07:00:21.000Z",
+      "titleOriginal": "Odds of January Fed rate hike climb to 89% as inflation concerns persist",
+      "titleTr": "Ocak'ta Fed faiz artırımı ihtimali enflasyon endişeleriyle %89'a çıktı",
+      "summaryTr": "Tahmin piyasalarındaki yatırımcılar, ABD Merkez Bankası'nın 2027'ye çeyrek puanlık yeni bir faiz artırımıyla başlamasını giderek daha fazla bekliyor. Ocak ayı artırım ihtimali %89'a yükseldi.",
+      "titleEn": "Odds of January Fed rate hike climb to 89% as inflation concerns persist",
+      "summaryEn": "Traders on prediction markets increasingly expect the US central bank to start 2027 with another quarter-point rate hike. The odds of a January hike have risen to 89%.",
+      "important": true,
+      "processedAt": "2026-12-29T07:02:28.749Z"
+    },
     {
       "id": "5478d7640c67",
       "sourceKey": "marketwatch",
