@@ -1,6 +1,21 @@
 {
-  "fetchedAt": "2026-12-30T14:02:45.499Z",
+  "fetchedAt": "2026-12-30T17:02:59.323Z",
   "items": [
+    {
+      "id": "d349ebfbb3c7",
+      "sourceKey": "marketwatch",
+      "sourceName": "MarketWatch",
+      "kind": "media",
+      "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-30T16:41:00.000Z",
+      "titleOriginal": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one.",
+      "titleTr": "Fed tutanakları Aralık oylaması ve sonraki adım için ipucu verebilir",
+      "summaryTr": "MarketWatch'a göre Fed yetkilileri Aralık'ta enflasyonu dizginlemek için faizi ne kadar yükseltmeleri gerekebileceği konusunda daha sert bir tutum benimsedi. Haber, yetkililerin kamuoyuna yansıttıklarından daha fazla endişeli olup olmadığını sorguluyor.",
+      "titleEn": "Fed minutes may offer clues on the December vote and the next one",
+      "summaryEn": "MarketWatch reports that Fed officials took a more aggressive stance in December on how high they may need to raise rates to tame inflation. The piece asks whether they were even more worried than they let on.",
+      "important": false,
+      "processedAt": "2026-12-30T17:02:59.323Z"
+    },
     {
       "id": "e077ecc0ec81",
       "sourceKey": "aa-economy",
