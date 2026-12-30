@@ -1,6 +1,21 @@
 {
-  "fetchedAt": "2026-12-30T13:02:42.929Z",
+  "fetchedAt": "2026-12-30T14:02:45.499Z",
   "items": [
+    {
+      "id": "e077ecc0ec81",
+      "sourceKey": "aa-economy",
+      "sourceName": "Anadolu Agency",
+      "kind": "media",
+      "url": "https://www.aa.com.tr/en/features/turkiye-puts-inflation-fight-sustainable-growth-and-trade-diplomacy-at-heart-of-2027-economic-agenda/4175916",
+      "publishedAt": "2026-12-30T13:45:17.000Z",
+      "titleOriginal": "Türkiye puts inflation fight, sustainable growth and trade diplomacy at heart of 2027 economic agenda",
+      "titleTr": "Türkiye 2027 için yüzde 21 enflasyon ve yüzde 4,2 büyüme hedefliyor",
+      "summaryTr": "Anadolu Ajansı'na göre hükümet 2027'de yüzde 21 enflasyon ve yüzde 4,2 ekonomik büyüme hedefliyor. Ankara ayrıca ticaret bağlarını genişletmeyi ve AB'nin yeni menşe kurallarına dahil edilmeyi amaçlıyor.",
+      "titleEn": "Türkiye targets 21% inflation and 4.2% growth for 2027",
+      "summaryEn": "According to Anadolu Agency, the government targets 21% inflation and 4.2% economic growth in 2027. Ankara also seeks to expand trade ties and be included in the EU's new rules of origin.",
+      "important": true,
+      "processedAt": "2026-12-30T14:02:45.499Z"
+    },
     {
       "id": "6412b96ae11f",
       "sourceKey": "marketwatch",
