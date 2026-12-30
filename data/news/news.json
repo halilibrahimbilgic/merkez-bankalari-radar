@@ -1,6 +1,21 @@
 {
-  "fetchedAt": "2026-12-30T10:02:08.421Z",
+  "fetchedAt": "2026-12-30T12:02:55.601Z",
   "items": [
+    {
+      "id": "6412b96ae11f",
+      "sourceKey": "marketwatch",
+      "sourceName": "MarketWatch",
+      "kind": "media",
+      "url": "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-30T11:47:00.000Z",
+      "titleOriginal": "The Fed may be finished hiking sooner than markets think. Why this strategist sees a dovish pivot coming.",
+      "titleTr": "Stratejist Tom Lee: Fed 2027'de nötre geçip gevşemeye başlayabilir",
+      "summaryTr": "Tom Lee, Fed'in 2027'de nötr bir duruşa geçeceğini, ardından para politikasını gevşetmeye başlayacağını öngördü. MarketWatch, stratejistin Fed'in artırım döngüsünü piyasaların düşündüğünden erken bitirebileceğini savunduğunu aktardı.",
+      "titleEn": "Strategist Tom Lee sees Fed turning neutral in 2027, then easing",
+      "summaryEn": "Tom Lee forecast that the Federal Reserve will become neutral in 2027 before starting to loosen monetary policy. MarketWatch reports the strategist argues the Fed may finish hiking sooner than markets expect.",
+      "important": false,
+      "processedAt": "2026-12-30T12:02:55.601Z"
+    },
     {
       "id": "d1cf2eb8daec",
       "sourceKey": "aa-economy",
