@@ -1,6 +1,21 @@
 {
-  "fetchedAt": "2026-12-30T21:02:28.188Z",
+  "fetchedAt": "2026-12-30T21:14:15.794Z",
   "items": [
+    {
+      "id": "36e8a290c90d",
+      "sourceKey": "ft",
+      "sourceName": "Financial Times",
+      "kind": "media",
+      "url": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-30T20:50:05.000Z",
+      "titleOriginal": "US stocks slip after Fed minutes hint at further rate rises",
+      "titleTr": "Fed tutanakları ek faiz artışı sinyali verdi, ABD hisseleri geriledi",
+      "summaryTr": "Financial Times'a göre Fed tutanaklarının daha fazla faiz artışına işaret etmesinin ardından ABD hisseleri düştü. Yıl sonunun durgun işlem ortamında yüksek borçlanma maliyetleri endişesiyle teknoloji hisselerinde satış baskısı oluştu.",
+      "titleEn": "US stocks slip after Fed minutes hint at further rate rises",
+      "summaryEn": "US stocks fell after Fed minutes pointed to further rate rises, according to the Financial Times. Tech shares saw selling pressure on worries over high borrowing costs in thin year-end trading.",
+      "important": true,
+      "processedAt": "2026-12-30T21:14:15.794Z"
+    },
     {
       "id": "5ff04d93f389",
       "sourceKey": "aa-ekonomi",
