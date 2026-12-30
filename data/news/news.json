@@ -1,6 +1,21 @@
 {
-  "fetchedAt": "2026-12-30T19:32:41.871Z",
+  "fetchedAt": "2026-12-30T21:02:28.188Z",
   "items": [
+    {
+      "id": "5ff04d93f389",
+      "sourceKey": "aa-ekonomi",
+      "sourceName": "Anadolu Ajansı",
+      "kind": "media",
+      "url": "https://www.aa.com.tr/tr/ekonomi/fed-tutanaklari-yetkililerin-cogunun-ilave-faiz-artislari-ongordugunu-gosterdi/4176281",
+      "publishedAt": "2026-12-30T20:48:58.000Z",
+      "titleOriginal": "Fed tutanakları yetkililerin çoğunun ilave faiz artışları öngördüğünü gösterdi",
+      "titleTr": "Fed tutanakları: Yetkililerin çoğu ilave faiz artışı öngörüyor",
+      "summaryTr": "Fed'in son toplantısına ilişkin tutanaklara göre yetkililerin neredeyse tamamı ek faiz artışları bekliyor. Birkaç yetkili ise 25 baz puandan büyük artışlara açık.",
+      "titleEn": "Fed minutes: Most officials foresee further rate hikes",
+      "summaryEn": "Minutes of the Fed's latest meeting show nearly all officials expect additional rate increases. A few officials are open to hikes larger than 25 basis points.",
+      "important": true,
+      "processedAt": "2026-12-30T21:02:28.188Z"
+    },
     {
       "id": "d74b11132790",
       "sourceKey": "cnbc-finance",
