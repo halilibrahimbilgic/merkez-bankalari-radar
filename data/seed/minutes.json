@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T00:03:05.995Z",
+  "fetchedAt": "2026-12-30T19:03:16.380Z",
   "minutes": [
     {
       "meetingId": "boe-2026-02-05",
@@ -959,6 +959,38 @@
         "model": "claude-code/opus",
         "promptVersion": "1",
         "summarizedAt": "2026-12-24T17:39:55.418Z"
+      }
+    },
+    {
+      "meetingId": "fed-2026-12-09",
+      "bankCode": "fed",
+      "urls": {
+        "en": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+      },
+      "fetchedAt": "2026-12-30T19:02:45.976Z",
+      "summary": {
+        "headlineTr": "Neredeyse tüm katılımcılar temel senaryolarında federal fon faizinde yeni artırımların uygun olacağını değerlendirdi; çoğu, enflasyonu düşürmedeki ilerlemenin durduğunu ve enflasyonun yerleşme riskini vurguladı.",
+        "headlineEn": "Almost all participants judged that further increases in the federal funds rate would likely be appropriate under their baseline outlooks, with most saying progress on lowering inflation had stalled amid a risk of entrenchment.",
+        "pointsTr": [
+          "Katılımcıların çoğu enflasyonun %2 hedefine inmesindeki ilerlemenin durduğunu, çoğunluğu enflasyonun geniş tabanlı olduğunu vurguladı; neredeyse tamamı enflasyon risklerini yüksek ve yukarı yönlü gördü.",
+          "Birçok katılımcı, firmaların fiyatlama davranışı kalıcı maliyet baskılarına göre değiştiği için yüksek enflasyonun yerleşebileceğinden endişe etti; firmaların fiyatlama gücünün güçlü talep ve artan kâr marjlarıyla yüksek olduğu belirtildi.",
+          "Kararı tüm katılımcılar destekledi, ancak birkaç katılımcı bu toplantıda 50 baz puanlık artırımda da fayda gördü; birkaçı da enflasyon ikna edici ilerleme göstermezse 25 baz puandan büyük artırımların uygun olabileceğini söyledi.",
+          "Birkaç katılımcı güçlü yatırım talebi ve verimlilik artışı nedeniyle nötr faiz tahminini yükselttiğini belirtti; finansal koşullar sıkılaşmış olsa da yorum yapanların hiçbiri koşulları genel olarak kısıtlayıcı görmedi.",
+          "İşgücü piyasası istikrarlı ve azami istihdama yakın değerlendirildi; aşağı yönlü riskler arasında yapay zekâ yatırımlarının yeniden değerlendirilmesi, piyasa oynaklığı, jeopolitik gelişmeler ve siber güvenlik olayları sayıldı."
+        ],
+        "pointsEn": [
+          "Most participants assessed that progress on lowering inflation toward the 2 percent goal had stalled, a majority emphasized that inflation was broad based, and almost all viewed inflation risks as elevated and tilted to the upside.",
+          "Many participants worried that elevated inflation may be becoming entrenched as firms' price-setting behavior shifted in response to persistent cost pressures, noting high pricing power amid robust demand and rising markups.",
+          "All participants supported the decision, but a couple saw some merit in a 50 basis point increase at this meeting, and a couple judged that increases larger than 25 basis points could become appropriate if inflation failed to show convincing progress.",
+          "Several participants said they had raised their estimates of the neutral rate in response to strong investment demand and productivity growth; although financial conditions had tightened, none of those commenting viewed them as restrictive overall.",
+          "The labor market was seen as stable and close to maximum employment, while downside risks cited included a reassessment of AI-related investment, financial market volatility, geopolitical developments and cybersecurity incidents."
+        ],
+        "score": 8,
+        "scoreReasonTr": "Neredeyse tüm katılımcıların yeni artırımları uygun görmesi, enflasyondaki ilerlemenin durduğu ve yerleşme riski vurgusu, nötr faiz tahminlerinin yükseltilmesi ve bazı üyelerin 50 baz puanlık artırımda fayda görmesi açık bir sıkılaşma sinyalidir.",
+        "scoreReasonEn": "Almost all participants judging further increases likely appropriate, the view that progress on inflation had stalled with a risk of entrenchment, higher neutral-rate estimates and a couple seeing merit in a 50 basis point hike signal clear further tightening.",
+        "model": "claude-code/opus",
+        "promptVersion": "1",
+        "summarizedAt": "2026-12-30T19:03:16.379Z"
       }
     },
     {

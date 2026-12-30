@@ -1,6 +1,37 @@
 {
-  "fetchedAt": "2026-12-30T17:02:59.323Z",
+  "fetchedAt": "2026-12-30T19:02:44.850Z",
   "items": [
+    {
+      "id": "7ab7ee4c48c8",
+      "sourceKey": "fed-press",
+      "sourceName": "Federal Reserve",
+      "kind": "official",
+      "bankCode": "fed",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "publishedAt": "2026-12-30T19:00:00.000Z",
+      "titleOriginal": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "titleTr": "Fed'in 8-9 Aralık 2026 toplantısının tutanakları yayımlandı",
+      "summaryTr": "Federal Reserve, Federal Açık Piyasa Komitesi'nin 8-9 Aralık 2026 tarihli toplantısının tutanaklarını yayımladı.",
+      "titleEn": "Fed releases minutes of its December 8-9, 2026 FOMC meeting",
+      "summaryEn": "The Federal Reserve published the minutes of the Federal Open Market Committee's December 8-9, 2026 meeting.",
+      "important": true,
+      "processedAt": "2026-12-30T19:02:44.850Z"
+    },
+    {
+      "id": "646d86f0a6de",
+      "sourceKey": "marketwatch",
+      "sourceName": "MarketWatch",
+      "kind": "media",
+      "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-30T18:34:00.000Z",
+      "titleOriginal": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
+      "titleTr": "ABD 10 yıllık tahvil faizi 2001'den beri ilk kez yılı %5'in üzerinde kapatmaya yakın",
+      "summaryTr": "MarketWatch'a göre 10 yıllık ABD tahvil faizi yılı 2001'den bu yana ilk kez %5'in üzerinde bitirmeye doğru gidiyor. 10 ve 30 yıllık tahvil faizleri bu ay alışılmadık uzunlukta bir yükseliş serisi yaşadı.",
+      "titleEn": "10-year Treasury yield on track to end year above 5% for first time since 2001",
+      "summaryEn": "MarketWatch reports the 10-year Treasury yield is headed for a year-end close above 5% for the first time since 2001. Both 10- and 30-year yields have posted an unusually long run of increases this month.",
+      "important": true,
+      "processedAt": "2026-12-30T19:02:44.850Z"
+    },
     {
       "id": "d349ebfbb3c7",
       "sourceKey": "marketwatch",
