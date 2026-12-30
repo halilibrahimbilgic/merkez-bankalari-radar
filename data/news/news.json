@@ -1,6 +1,21 @@
 {
-  "fetchedAt": "2026-12-30T06:32:08.117Z",
+  "fetchedAt": "2026-12-30T09:02:20.148Z",
   "items": [
+    {
+      "id": "d1cf2eb8daec",
+      "sourceKey": "aa-economy",
+      "sourceName": "Anadolu Agency",
+      "kind": "media",
+      "url": "https://www.aa.com.tr/en/economy/global-markets-volatile-ahead-of-fed-minutes-amid-ai-code-breach-dragging-tech-stocks/4175536",
+      "publishedAt": "2026-12-30T08:57:51.000Z",
+      "titleOriginal": "Global markets volatile ahead of Fed minutes amid AI code breach dragging tech stocks",
+      "titleTr": "Küresel piyasalar Fed tutanakları öncesinde dalgalı",
+      "summaryTr": "Anadolu Ajansı'na göre küresel piyasalar Fed toplantı tutanaklarının açıklanması öncesinde dalgalı seyrediyor. Yapay zekâ modellerine yönelik siber saldırı haberleri ve ABD'li yasa koyucuların şubatta yapay zekâ yöneticileri için duruşma planlaması teknoloji hisselerini düşürdü.",
+      "titleEn": "Global markets volatile ahead of Fed minutes",
+      "summaryEn": "Anadolu Agency reports global markets are volatile ahead of the release of Fed minutes. News of cyberattacks on AI models and US lawmakers scheduling a February hearing for AI executives pushed tech stocks lower.",
+      "important": false,
+      "processedAt": "2026-12-30T09:02:20.148Z"
+    },
     {
       "id": "1776d306543f",
       "sourceKey": "aa-ekonomi",
