@@ -1,6 +1,21 @@
 {
-  "fetchedAt": "2026-12-30T21:14:15.794Z",
+  "fetchedAt": "2026-12-30T22:02:32.814Z",
   "items": [
+    {
+      "id": "c129e450045f",
+      "sourceKey": "aa-economy",
+      "sourceName": "Anadolu Agency",
+      "kind": "media",
+      "url": "https://www.aa.com.tr/en/economy/us-stocks-fall-sharply-as-fed-signals-further-rate-hikes/4176323",
+      "publishedAt": "2026-12-30T21:54:23.000Z",
+      "titleOriginal": "US stocks fall sharply as Fed signals further rate hikes",
+      "titleTr": "ABD borsaları Fed'in faiz artırımı sinyaliyle sert düştü",
+      "summaryTr": "Dow Jones yaklaşık 500 puan gerileyerek 50.000'in altında kapandı; S&P 500 ve Nasdaq da düştü. Avrupa endeksleri hafif yükselirken petrol ve altın geriledi.",
+      "titleEn": "US stocks fall sharply as Fed signals further rate hikes",
+      "summaryEn": "The Dow slid nearly 500 points to close below 50,000, with the S&P 500 and Nasdaq also lower. European indexes edged higher while oil and gold retreated.",
+      "important": true,
+      "processedAt": "2026-12-30T22:02:32.814Z"
+    },
     {
       "id": "36e8a290c90d",
       "sourceKey": "ft",
