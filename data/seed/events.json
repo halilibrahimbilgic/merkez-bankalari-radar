@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T13:15:55.451Z",
+  "fetchedAt": "2026-12-30T05:02:06.972Z",
   "events": [
     {
       "id": "fed-2026-12-30-1vp5sqm",
@@ -18,6 +18,15 @@
       "kind": "cpi",
       "title": "CPI",
       "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release"
+    },
+    {
+      "id": "boe-cpi-2027-01-20",
+      "bankCode": "boe",
+      "at": "2027-01-20T07:00:00.000Z",
+      "timeTbd": false,
+      "kind": "cpi",
+      "title": "CPI",
+      "url": "https://www.ons.gov.uk/releasecalendar"
     }
   ]
 }
