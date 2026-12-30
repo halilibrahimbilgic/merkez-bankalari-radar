@@ -1,6 +1,21 @@
 {
-  "fetchedAt": "2026-12-30T02:02:09.654Z",
+  "fetchedAt": "2026-12-30T06:32:08.117Z",
   "items": [
+    {
+      "id": "1776d306543f",
+      "sourceKey": "aa-ekonomi",
+      "sourceName": "Anadolu Ajansı",
+      "kind": "media",
+      "url": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-gozler-fedin-toplanti-tutanaklarina-cevrildi/4175270",
+      "publishedAt": "2026-12-30T06:19:28.000Z",
+      "titleOriginal": "Küresel piyasalarda gözler Fed'in toplantı tutanaklarına çevrildi",
+      "titleTr": "Küresel piyasalarda gözler Fed tutanaklarında",
+      "summaryTr": "Anadolu Ajansı'na göre küresel piyasalar artan jeopolitik ve ticari gerilimler, yapay zeka sektörüne yönelik siber saldırı endişeleri ve tahvillerdeki satış baskısıyla dalgalı seyrediyor. Yatırımcıların dikkati Fed'in FOMC toplantı tutanaklarında.",
+      "titleEn": "Global markets turn their attention to Fed meeting minutes",
+      "summaryEn": "Anadolu Agency reports that global markets are choppy amid rising geopolitical and trade tensions, concerns over cyberattacks on the AI sector, and growing selling pressure in bond markets. Investors are focused on the Fed's FOMC minutes.",
+      "important": true,
+      "processedAt": "2026-12-30T06:32:08.117Z"
+    },
     {
       "id": "ced58c135892",
       "sourceKey": "aa-economy",
