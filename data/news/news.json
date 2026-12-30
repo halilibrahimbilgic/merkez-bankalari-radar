@@ -1,6 +1,21 @@
 {
-  "fetchedAt": "2026-12-30T19:02:44.850Z",
+  "fetchedAt": "2026-12-30T19:32:41.871Z",
   "items": [
+    {
+      "id": "d74b11132790",
+      "sourceKey": "cnbc-finance",
+      "sourceName": "CNBC",
+      "kind": "media",
+      "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+      "publishedAt": "2026-12-30T19:30:33.000Z",
+      "titleOriginal": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+      "titleTr": "Fed tutanakları: yetkililer yeni faiz artırımları görüyor, bazıları daha büyük adıma açık",
+      "summaryTr": "Fed, 8-9 Aralık toplantısının tutanaklarını yayımladı. CNBC'nin aktardığına göre yetkililer önümüzdeki dönemde daha fazla faiz artırımı bekliyor, bir kısmı ise daha büyük adımlara açık.",
+      "titleEn": "Fed minutes: officials see more rate hikes ahead, some open to bigger moves",
+      "summaryEn": "The Fed released minutes from its Dec. 8-9 meeting. According to CNBC, officials expect further rate hikes, with some open to larger moves.",
+      "important": true,
+      "processedAt": "2026-12-30T19:32:41.871Z"
+    },
     {
       "id": "7ab7ee4c48c8",
       "sourceKey": "fed-press",
