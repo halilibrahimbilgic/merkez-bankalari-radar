@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T09:02:20.148Z",
+  "fetchedAt": "2026-12-30T09:32:05.141Z",
   "items": [
     {
       "id": "d1cf2eb8daec",
@@ -15,6 +15,21 @@
       "summaryEn": "Anadolu Agency reports global markets are volatile ahead of the release of Fed minutes. News of cyberattacks on AI models and US lawmakers scheduling a February hearing for AI executives pushed tech stocks lower.",
       "important": false,
       "processedAt": "2026-12-30T09:02:20.148Z"
+    },
+    {
+      "id": "b2b7dc78e268",
+      "sourceKey": "aa-ekonomi",
+      "sourceName": "Anadolu Ajansı",
+      "kind": "media",
+      "url": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-2027-ekonomi-ajandasinda-dezenflasyon-ve-ticaret-diplomasisi-one-cikacak/4175506",
+      "publishedAt": "2026-12-30T08:35:31.000Z",
+      "titleOriginal": "Türkiye'nin 2027 ekonomi ajandasında dezenflasyon ve ticaret diplomasisi öne çıkacak",
+      "titleTr": "Türkiye'nin 2027 ajandasında dezenflasyon ve ticaret diplomasisi öne çıkacak",
+      "summaryTr": "Anadolu Ajansı'na göre ekonomi gündemi yıla enflasyon ve ihracat rakamlarıyla başlayacak. Yıl boyunca sürdürülebilir büyüme ve ticaret diplomasisi adımları takip edilecek.",
+      "titleEn": "Disinflation and trade diplomacy to lead Turkey's 2027 economic agenda",
+      "summaryEn": "According to Anadolu Agency, the economic agenda will start the year with inflation and export figures. Steps on sustainable growth and trade diplomacy will be closely watched through the year.",
+      "important": false,
+      "processedAt": "2026-12-30T09:32:05.141Z"
     },
     {
       "id": "1776d306543f",
