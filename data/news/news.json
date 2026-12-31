@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T22:02:32.814Z",
+  "fetchedAt": "2026-12-31T06:02:39.485Z",
   "items": [
     {
       "id": "c129e450045f",
@@ -1393,38 +1393,6 @@
       "summaryEn": "The Bank of Japan published the results of its November 2026 bond market survey.",
       "important": false,
       "processedAt": "2026-12-04T00:33:07.966Z"
-    },
-    {
-      "id": "7bfa5df5c882",
-      "sourceKey": "boj",
-      "sourceName": "Bank of Japan",
-      "kind": "official",
-      "bankCode": "boj",
-      "url": "https://www.boj.or.jp/en/intl_finance/cooperate/coop261201a.pdf",
-      "publishedAt": "2026-12-01T05:00:00.000Z",
-      "titleOriginal": "Renewal of Bilateral Swap Arrangement between Japan and Korea",
-      "titleTr": "Japonya ve Kore arasındaki ikili swap anlaşması yenilendi",
-      "summaryTr": "Japonya Merkez Bankası, Japonya ile Kore arasındaki ikili swap anlaşmasının yenilendiğini duyurdu.",
-      "titleEn": "Renewal of Bilateral Swap Arrangement between Japan and Korea",
-      "summaryEn": "The Bank of Japan announced the renewal of the bilateral swap arrangement between Japan and Korea.",
-      "important": false,
-      "processedAt": "2026-12-04T00:33:07.966Z"
-    },
-    {
-      "id": "7a7169071341",
-      "sourceKey": "boj",
-      "sourceName": "Bank of Japan",
-      "kind": "official",
-      "bankCode": "boj",
-      "url": "https://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx",
-      "publishedAt": "2026-12-01T04:00:00.000Z",
-      "titleOriginal": "Sources of Changes in Current Account Balances and Market Operations (Nov.)",
-      "titleTr": "BoJ: Cari hesap bakiyelerindeki değişimin kaynakları ve piyasa işlemleri (kasım)",
-      "summaryTr": "Japonya Merkez Bankası, kasım ayına ilişkin cari hesap bakiyelerindeki değişimin kaynaklarını ve piyasa işlemlerini yayımladı.",
-      "titleEn": "Sources of Changes in Current Account Balances and Market Operations (Nov.)",
-      "summaryEn": "The Bank of Japan published the sources of changes in current account balances and market operations for November.",
-      "important": false,
-      "processedAt": "2026-12-04T00:33:07.966Z"
     }
   ],
   "rejected": {
@@ -1461,6 +1429,8 @@
     "1ebf90009e8d": "2026-12-29",
     "d1cb0a3c53fe": "2026-12-30",
     "dd43c0f11025": "2026-12-30",
-    "a333bec66934": "2026-12-30"
+    "a333bec66934": "2026-12-30",
+    "7c9272b2aaad": "2026-12-31",
+    "80954f334cad": "2026-12-31"
   }
 }
