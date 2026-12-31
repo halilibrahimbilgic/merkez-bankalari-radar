@@ -1,6 +1,21 @@
 {
-  "fetchedAt": "2026-12-31T06:02:39.485Z",
+  "fetchedAt": "2026-12-31T06:32:30.454Z",
   "items": [
+    {
+      "id": "71a8cae62151",
+      "sourceKey": "aa-ekonomi",
+      "sourceName": "Anadolu Ajansı",
+      "kind": "media",
+      "url": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-yilin-son-islem-gununde-yon-arayisi-one-cikiyor/4176402",
+      "publishedAt": "2026-12-31T06:12:10.000Z",
+      "titleOriginal": "Küresel piyasalarda yılın son işlem gününde yön arayışı öne çıkıyor",
+      "titleTr": "Küresel piyasalar yılın son işlem gününde yön arıyor",
+      "summaryTr": "Anadolu Ajansına göre küresel piyasalar, Fed'in faiz artırımlarına devam edeceği beklentisi, jeopolitik ve ticari gerilimler ile siber saldırı riskleri arasında yılın son işlem gününde yön arayışını sürdürüyor.",
+      "titleEn": "Global markets seek direction on final trading day of the year",
+      "summaryEn": "Anadolu Agency reports that global markets are still looking for direction on the year's last trading day, shaped by expectations of further Fed rate hikes, geopolitical and trade tensions, and cyberattack risks.",
+      "important": false,
+      "processedAt": "2026-12-31T06:32:30.454Z"
+    },
     {
       "id": "c129e450045f",
       "sourceKey": "aa-economy",
