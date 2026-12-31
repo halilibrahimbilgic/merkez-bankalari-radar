@@ -1,6 +1,21 @@
 {
-  "fetchedAt": "2026-12-31T07:32:23.582Z",
+  "fetchedAt": "2026-12-31T09:02:38.755Z",
   "items": [
+    {
+      "id": "36d10e4b2345",
+      "sourceKey": "aa-economy",
+      "sourceName": "Anadolu Agency",
+      "kind": "media",
+      "url": "https://www.aa.com.tr/en/economy/global-markets-struggle-for-direction-on-final-trading-day-of-2026-amid-rate-hike-fears-geopolitical-tensions/4176668",
+      "publishedAt": "2026-12-31T08:40:29.000Z",
+      "titleOriginal": "Global markets struggle for direction on final trading day of 2026 amid rate hike fears, geopolitical tensions",
+      "titleTr": "Küresel piyasalar 2026'nın son işlem gününde yön arıyor",
+      "summaryTr": "Anadolu Ajansı'na göre piyasalar faiz artırımı endişeleri ve jeopolitik gerginlikler arasında yön bulmakta zorlanıyor. Dolar endeksi Mart 2025'ten bu yana ilk kez 107'nin üzerine çıktı; yatırımcılar gelecek yıl için Fed'den iki faiz artırımı fiyatlıyor.",
+      "titleEn": "Global markets struggle for direction on final trading day of 2026",
+      "summaryEn": "Anadolu Agency reports markets are lacking direction amid rate hike fears and geopolitical tensions. The US dollar index rose above 107 for the first time since March 2025, as investors price in two Fed rate hikes next year.",
+      "important": true,
+      "processedAt": "2026-12-31T09:02:38.755Z"
+    },
     {
       "id": "bce9fa6cce93",
       "sourceKey": "aa-economy",
@@ -1390,22 +1405,6 @@
       "titleEn": "Euro zone inflation eases from three-year high — but rate hike still likely",
       "summaryEn": "Euro zone inflation eased from a three-year high after an energy price shock tied to the Iran war, but a rate hike is still seen as likely.",
       "important": true,
-      "processedAt": "2026-12-04T00:33:07.966Z"
-    },
-    {
-      "id": "b2dafaa91340",
-      "sourceKey": "ecb",
-      "sourceName": "ECB",
-      "kind": "official",
-      "bankCode": "ecb",
-      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
-      "publishedAt": "2026-12-01T08:00:00.000Z",
-      "titleOriginal": "Piero Cipollone: Interview with The Banker",
-      "titleTr": "Cipollone, The Banker'a röportaj verdi",
-      "summaryTr": "ECB Yönetim Konseyi üyesi Piero Cipollone, The Banker dergisine bir röportaj verdi.",
-      "titleEn": "Piero Cipollone: Interview with The Banker",
-      "summaryEn": "ECB Executive Board member Piero Cipollone gave an interview to The Banker.",
-      "important": false,
       "processedAt": "2026-12-04T00:33:07.966Z"
     }
   ],
