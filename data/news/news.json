@@ -1,6 +1,21 @@
 {
-  "fetchedAt": "2026-12-31T17:02:40.936Z",
+  "fetchedAt": "2026-12-31T21:32:07.451Z",
   "items": [
+    {
+      "id": "9d1eb2c5c858",
+      "sourceKey": "aa-economy",
+      "sourceName": "Anadolu Agency",
+      "kind": "media",
+      "url": "https://www.aa.com.tr/en/economy/us-stocks-fall-nearly-1-to-close-out-2026/4177531",
+      "publishedAt": "2026-12-31T21:20:02.000Z",
+      "titleOriginal": "US stocks fall nearly 1% to close out 2026",
+      "titleTr": "ABD borsaları 2026'ı yaklaşık %1 düşüşle kapattı",
+      "summaryTr": "Anadolu Ajansı'na göre Dow 444 puan düşerken S&P 500 ve Nasdaq yaklaşık %1 geriledi. Düşüşte yükselen petrol fiyatlarının ve Fed tutanaklarındaki şahin tonun etkili olduğu belirtildi.",
+      "titleEn": "US stocks fall nearly 1% to close out 2026",
+      "summaryEn": "Anadolu Agency reports the Dow fell 444 points while the S&P 500 and Nasdaq slid nearly 1%. Surging oil prices and hawkish Fed minutes were cited as weighing on the market.",
+      "important": true,
+      "processedAt": "2026-12-31T21:32:07.451Z"
+    },
     {
       "id": "166537f79345",
       "sourceKey": "marketwatch",
@@ -1476,6 +1491,7 @@
     "80954f334cad": "2026-12-31",
     "acb277fea677": "2026-12-31",
     "39914065b15a": "2026-12-31",
-    "de9f9e310f63": "2026-12-31"
+    "de9f9e310f63": "2026-12-31",
+    "9e50dace0535": "2026-12-31"
   }
 }
