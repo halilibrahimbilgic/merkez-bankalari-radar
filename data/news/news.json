@@ -1,6 +1,21 @@
 {
-  "fetchedAt": "2026-12-31T06:32:30.454Z",
+  "fetchedAt": "2026-12-31T07:32:23.582Z",
   "items": [
+    {
+      "id": "bce9fa6cce93",
+      "sourceKey": "aa-economy",
+      "sourceName": "Anadolu Agency",
+      "kind": "media",
+      "url": "https://www.aa.com.tr/en/economy/oil-prices-surge-over-4-as-iran-reports-7-tanker-fires-trump-reportedly-weighs-fresh-strikes/4176491",
+      "publishedAt": "2026-12-31T07:25:04.000Z",
+      "titleOriginal": "Oil prices surge over 4% as Iran reports 7 tanker fires, Trump reportedly weighs fresh strikes",
+      "titleTr": "Petrol fiyatları %4'ten fazla yükseldi, Brent 87 doların üzerinde",
+      "summaryTr": "Anadolu Ajansı'na göre İran'ın 7 tankerde yangın bildirmesi ve Hürmüz Boğazı'ndaki gerilimin artması üzerine Brent petrol varil başına 87 doların üzerine çıktı. Haberde Trump'ın yeni saldırıları değerlendirdiği de aktarılıyor.",
+      "titleEn": "Oil prices jump over 4%, Brent above $87",
+      "summaryEn": "Per Anadolu Agency, Brent crude rose above $87 a barrel as Iran reported fires on 7 tankers and tensions in the Strait of Hormuz escalated. Trump is also reportedly weighing fresh strikes.",
+      "important": false,
+      "processedAt": "2026-12-31T07:32:23.582Z"
+    },
     {
       "id": "71a8cae62151",
       "sourceKey": "aa-ekonomi",
@@ -1390,22 +1405,6 @@
       "summaryTr": "ECB Yönetim Konseyi üyesi Piero Cipollone, The Banker dergisine bir röportaj verdi.",
       "titleEn": "Piero Cipollone: Interview with The Banker",
       "summaryEn": "ECB Executive Board member Piero Cipollone gave an interview to The Banker.",
-      "important": false,
-      "processedAt": "2026-12-04T00:33:07.966Z"
-    },
-    {
-      "id": "f262b8b32d70",
-      "sourceKey": "boj",
-      "sourceName": "Bank of Japan",
-      "kind": "official",
-      "bankCode": "boj",
-      "url": "https://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf",
-      "publishedAt": "2026-12-01T07:00:00.000Z",
-      "titleOriginal": "Bond Market Survey (November 2026)",
-      "titleTr": "BoJ: Kasım 2026 tahvil piyasası anketi",
-      "summaryTr": "Japonya Merkez Bankası, kasım ayına ilişkin tahvil piyasası anketinin sonuçlarını yayımladı.",
-      "titleEn": "Bond Market Survey (November 2026)",
-      "summaryEn": "The Bank of Japan published the results of its November 2026 bond market survey.",
       "important": false,
       "processedAt": "2026-12-04T00:33:07.966Z"
     }
