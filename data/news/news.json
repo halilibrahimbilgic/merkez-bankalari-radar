@@ -1,6 +1,21 @@
 {
-  "fetchedAt": "2026-12-31T09:02:38.755Z",
+  "fetchedAt": "2026-12-31T10:32:24.162Z",
   "items": [
+    {
+      "id": "c38f16b8594c",
+      "sourceKey": "aa-economy",
+      "sourceName": "Anadolu Agency",
+      "kind": "media",
+      "url": "https://www.aa.com.tr/en/economy/oil-prices-extend-gains-to-over-5-as-iran-reports-7-tanker-fires-in-strait-of-hormuz/4176887",
+      "publishedAt": "2026-12-31T10:24:55.000Z",
+      "titleOriginal": "Oil prices extend gains to over 5% as Iran reports 7 tanker fires in Strait of Hormuz",
+      "titleTr": "Petrol fiyatları %5'ten fazla yükseldi, Brent 89 dolara çıktı",
+      "summaryTr": "Anadolu Ajansı'na göre İran'ın Hürmüz Boğazı'nda 7 tanker yangını bildirmesinin ardından petrol fiyatları %5'in üzerinde arttı. Haberde, ABD Başkanı Trump'ın İran'a yeni askeri saldırıları değerlendirdiği iddiasının arz endişelerini artırdığı belirtildi.",
+      "titleEn": "Oil prices jump over 5%, Brent hits $89 a barrel",
+      "summaryEn": "Anadolu Agency reports oil prices rose more than 5% after Iran reported 7 tanker fires in the Strait of Hormuz. Reports that Trump is weighing fresh military strikes on Iran added to supply concerns.",
+      "important": false,
+      "processedAt": "2026-12-31T10:32:24.162Z"
+    },
     {
       "id": "36d10e4b2345",
       "sourceKey": "aa-economy",
