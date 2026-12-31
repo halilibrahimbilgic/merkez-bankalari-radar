@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T05:02:12.788Z",
+  "fetchedAt": "2026-12-31T12:51:38.778Z",
   "events": [
     {
       "id": "fed-2026-12-30-1vp5sqm",
@@ -9,6 +9,16 @@
       "kind": "minutes",
       "title": "FOMC Minutes",
       "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+    },
+    {
+      "id": "tcmb-cpi-2027-01-04",
+      "bankCode": "tcmb",
+      "at": "2027-01-04T07:00:00.000Z",
+      "timeTbd": false,
+      "kind": "cpi",
+      "title": "CPI Aralık 2026",
+      "period": "Aralık 2026",
+      "url": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi"
     },
     {
       "id": "rba-cpi-2027-01-06",
