@@ -1,6 +1,36 @@
 {
-  "fetchedAt": "2026-12-31T13:02:42.913Z",
+  "fetchedAt": "2026-12-31T17:02:40.936Z",
   "items": [
+    {
+      "id": "166537f79345",
+      "sourceKey": "marketwatch",
+      "sourceName": "MarketWatch",
+      "kind": "media",
+      "url": "https://www.marketwatch.com/story/three-big-things-that-will-shape-the-u-s-economy-in-2027-3e4d2133?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-31T16:52:00.000Z",
+      "titleOriginal": "Three big things that will shape the U.S. economy in 2027",
+      "titleTr": "2027'de ABD ekonomisini şekillendirecek üç büyük konu",
+      "summaryTr": "MarketWatch, enflasyonun yavaşlayıp yavaşlamayacağı, yapay zekâ patlamasının bitip bitmediği ve \"az işe alım, az işten çıkarma\" işgücü piyasasının nasıl seyredeceği sorularını ele alıyor.",
+      "titleEn": "Three big things that will shape the U.S. economy in 2027",
+      "summaryEn": "MarketWatch looks at whether inflation will slow, whether the AI boom is over, and how the \"low-hire, low-fire\" labor market will evolve.",
+      "important": false,
+      "processedAt": "2026-12-31T17:02:40.936Z"
+    },
+    {
+      "id": "62fa89274c05",
+      "sourceKey": "ft",
+      "sourceName": "Financial Times",
+      "kind": "media",
+      "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-31T16:30:17.000Z",
+      "titleOriginal": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+      "titleTr": "Trump İran'a yeni saldırıları değerlendirirken petrol ve tahvil faizleri yükseldi",
+      "summaryTr": "Financial Times'a göre ABD'de kısa vadeli borçlanma maliyetleri iki yılı aşkın sürenin en yüksek seviyesine çıktı. Yükselen ham petrol fiyatları, Fed'in faiz artıracağı yönündeki beklentileri güçlendirdi.",
+      "titleEn": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+      "summaryEn": "According to the Financial Times, US short-term borrowing costs hit their highest level in more than two years. Rising crude prices strengthened bets that the Fed will raise rates.",
+      "important": true,
+      "processedAt": "2026-12-31T17:02:40.936Z"
+    },
     {
       "id": "a7e6eb33d3fd",
       "sourceKey": "aa-ekonomi",
@@ -1445,6 +1475,7 @@
     "7c9272b2aaad": "2026-12-31",
     "80954f334cad": "2026-12-31",
     "acb277fea677": "2026-12-31",
-    "39914065b15a": "2026-12-31"
+    "39914065b15a": "2026-12-31",
+    "de9f9e310f63": "2026-12-31"
   }
 }
