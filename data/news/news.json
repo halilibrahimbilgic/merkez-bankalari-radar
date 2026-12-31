@@ -1,6 +1,21 @@
 {
-  "fetchedAt": "2026-12-31T11:02:30.677Z",
+  "fetchedAt": "2026-12-31T12:02:45.145Z",
   "items": [
+    {
+      "id": "a7e6eb33d3fd",
+      "sourceKey": "aa-ekonomi",
+      "sourceName": "Anadolu Ajansı",
+      "kind": "media",
+      "url": "https://www.aa.com.tr/tr/ekonomi/merkez-bankasi-rezervleri-146-4-milyar-dolar-oldu/4176980",
+      "publishedAt": "2026-12-31T11:48:24.000Z",
+      "titleOriginal": "Merkez Bankası rezervleri 146,4 milyar dolar oldu",
+      "titleTr": "TCMB rezervleri 146,4 milyar dolara yükseldi",
+      "summaryTr": "TCMB'nin toplam rezervleri 25 Aralık haftasında bir önceki haftaya göre yaklaşık 3,2 milyar dolar artarak 146 milyar 442 milyon dolar oldu.",
+      "titleEn": "Turkish central bank reserves rise to $146.4 billion",
+      "summaryEn": "The central bank's total reserves rose by about $3.18 billion in the week of 25 December from the prior week, reaching $146.442 billion.",
+      "important": false,
+      "processedAt": "2026-12-31T12:02:45.145Z"
+    },
     {
       "id": "c38f16b8594c",
       "sourceKey": "aa-economy",
@@ -1405,21 +1420,6 @@
       "titleEn": "Bank of England speech: where could we be really wrong?",
       "summaryEn": "The Bank of England published a speech given at the Society of Professional Economists Annual Conference on where forecasts could be seriously wrong.",
       "important": false,
-      "processedAt": "2026-12-04T00:33:07.966Z"
-    },
-    {
-      "id": "d97ff33b2535",
-      "sourceKey": "cnbc-economy",
-      "sourceName": "CNBC",
-      "kind": "media",
-      "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
-      "publishedAt": "2026-12-01T11:23:18.000Z",
-      "titleOriginal": "Euro zone inflation eases from three-year high — but rate hike still looms",
-      "titleTr": "Euro bölgesinde enflasyon üç yılın zirvesinden geriledi, faiz artırımı beklentisi sürüyor",
-      "summaryTr": "İran savaşına bağlı enerji şokunun etkilediği Euro bölgesinde enflasyon üç yılın zirvesinden geriledi; buna karşın piyasalarda faiz artırımı beklentisi korunuyor.",
-      "titleEn": "Euro zone inflation eases from three-year high — but rate hike still likely",
-      "summaryEn": "Euro zone inflation eased from a three-year high after an energy price shock tied to the Iran war, but a rate hike is still seen as likely.",
-      "important": true,
       "processedAt": "2026-12-04T00:33:07.966Z"
     }
   ],
