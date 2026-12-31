@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T12:02:45.145Z",
+  "fetchedAt": "2026-12-31T13:02:42.913Z",
   "items": [
     {
       "id": "a7e6eb33d3fd",
@@ -1405,22 +1405,6 @@
       "summaryEn": "The Bank of Japan published monetary base data for November.",
       "important": false,
       "processedAt": "2026-12-04T00:33:07.966Z"
-    },
-    {
-      "id": "446a9f2991de",
-      "sourceKey": "boe-speeches",
-      "sourceName": "Bank of England",
-      "kind": "official",
-      "bankCode": "boe",
-      "url": "https://www.bankofengland.co.uk/speech/2026/december/sarah-breeden-speech-at-the-society-of-professional-economists-annual-conference",
-      "publishedAt": "2026-12-01T13:00:00.000Z",
-      "titleOriginal": "Sparks catching and damp squibs: where could we be really wrong? – speech by Sarah Breeden",
-      "titleTr": "İngiltere Merkez Bankası'ndan tahminlerin nerede yanılabileceğine dair konuşma",
-      "summaryTr": "İngiltere Merkez Bankası, Profesyonel Ekonomistler Derneği'nin yıllık konferansında yapılan, tahminlerin nerede ciddi biçimde yanılabileceğini ele alan bir konuşma yayımladı.",
-      "titleEn": "Bank of England speech: where could we be really wrong?",
-      "summaryEn": "The Bank of England published a speech given at the Society of Professional Economists Annual Conference on where forecasts could be seriously wrong.",
-      "important": false,
-      "processedAt": "2026-12-04T00:33:07.966Z"
     }
   ],
   "rejected": {
@@ -1460,6 +1444,7 @@
     "a333bec66934": "2026-12-30",
     "7c9272b2aaad": "2026-12-31",
     "80954f334cad": "2026-12-31",
-    "acb277fea677": "2026-12-31"
+    "acb277fea677": "2026-12-31",
+    "39914065b15a": "2026-12-31"
   }
 }
