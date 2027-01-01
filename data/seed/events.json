@@ -1,15 +1,6 @@
 {
-  "fetchedAt": "2026-12-31T12:51:38.778Z",
+  "fetchedAt": "2027-01-01T05:02:15.791Z",
   "events": [
-    {
-      "id": "fed-2026-12-30-1vp5sqm",
-      "bankCode": "fed",
-      "at": "2026-12-30T19:00:00.000Z",
-      "timeTbd": false,
-      "kind": "minutes",
-      "title": "FOMC Minutes",
-      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
-    },
     {
       "id": "tcmb-cpi-2027-01-04",
       "bankCode": "tcmb",
@@ -21,6 +12,28 @@
       "url": "https://www.tuik.gov.tr/Kurumsal/Veri_Takvimi"
     },
     {
+      "id": "fed-2027-01-04-v91p0w",
+      "bankCode": "fed",
+      "at": "2027-01-04T13:00:00.000Z",
+      "timeTbd": false,
+      "kind": "discussion",
+      "speaker": "Michael S. Barr",
+      "role": "Governor",
+      "title": "At the 2027 Allied Social Science Associations Meeting, hosted by the American Economic Association (AEA), Washington, D.C.",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+    },
+    {
+      "id": "fed-2027-01-04-15uguck",
+      "bankCode": "fed",
+      "at": "2027-01-04T19:30:00.000Z",
+      "timeTbd": false,
+      "kind": "discussion",
+      "speaker": "Lisa D. Cook",
+      "role": "Governor",
+      "title": "At the National Association for Business Economics (NABE) Panel: \"The AI-Augmented Economist: How Generative AI Is Transforming the Practice of Economics,\" Washington, D.C.",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+    },
+    {
       "id": "rba-cpi-2027-01-06",
       "bankCode": "rba",
       "at": "2027-01-06T00:30:00.000Z",
@@ -30,6 +43,39 @@
       "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release"
     },
     {
+      "id": "fed-2027-01-06-o12rtf",
+      "bankCode": "fed",
+      "at": "2027-01-06T14:25:00.000Z",
+      "timeTbd": false,
+      "kind": "speech",
+      "speaker": "Philip N. Jefferson",
+      "role": "Vice Chair",
+      "title": "At the Federal Reserve Day-After Conference on Financial Markets and Institutions, Washington, D.C.",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+    },
+    {
+      "id": "fed-2027-01-06-1asem21",
+      "bankCode": "fed",
+      "at": "2027-01-06T22:00:00.000Z",
+      "timeTbd": false,
+      "kind": "discussion",
+      "speaker": "Michelle W. Bowman",
+      "role": "Vice Chair for Supervision",
+      "title": "At the California Bankers Association’s 2027 Bank Presidents Seminar (virtual)",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+    },
+    {
+      "id": "fed-2027-01-07-o12rtf",
+      "bankCode": "fed",
+      "at": "2027-01-07T17:00:00.000Z",
+      "timeTbd": false,
+      "kind": "speech",
+      "speaker": "Philip N. Jefferson",
+      "role": "Vice Chair",
+      "title": "At the Senior Loan Officer Opinion Survey (SLOOS) 60th Anniversary Conference, Washington, D.C.",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+    },
+    {
       "id": "boe-cpi-2027-01-20",
       "bankCode": "boe",
       "at": "2027-01-20T07:00:00.000Z",
@@ -37,6 +83,15 @@
       "kind": "cpi",
       "title": "CPI",
       "url": "https://www.ons.gov.uk/releasecalendar"
+    },
+    {
+      "id": "boj-cpi-2027-01-21",
+      "bankCode": "boj",
+      "at": "2027-01-21T23:30:00.000Z",
+      "timeTbd": false,
+      "kind": "cpi",
+      "title": "CPI",
+      "url": "https://www.stat.go.jp/english/data/cpi/1582.html"
     }
   ]
 }
