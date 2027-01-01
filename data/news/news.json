@@ -1,6 +1,21 @@
 {
-  "fetchedAt": "2027-01-01T08:32:21.007Z",
+  "fetchedAt": "2027-01-01T09:02:35.261Z",
   "items": [
+    {
+      "id": "1b64a75ca3f8",
+      "sourceKey": "aa-ekonomi",
+      "sourceName": "Anadolu Ajansı",
+      "kind": "media",
+      "url": "https://www.aa.com.tr/tr/ekonomi/memurun-gozu-aralik-ayi-enflasyonunda/4177778",
+      "publishedAt": "2027-01-01T08:24:46.000Z",
+      "titleOriginal": "Memurun gözü aralık ayı enflasyonunda",
+      "titleTr": "Memur ve emeklilerin gözü aralık enflasyonunda",
+      "summaryTr": "Asgari ücretin açıklanmasının ardından devlet memurları, sözleşmeliler ve emekliler maaş artışını belirleyecek aralık ayı enflasyonuna odaklandı.",
+      "titleEn": "Civil servants and pensioners await December inflation",
+      "summaryEn": "After the minimum wage announcement, civil servants, contract workers and pensioners are focusing on the December inflation figure that will shape their pay raises.",
+      "important": false,
+      "processedAt": "2027-01-01T09:02:35.261Z"
+    },
     {
       "id": "f98e28667284",
       "sourceKey": "aa-ekonomi",
@@ -1338,38 +1353,6 @@
       "summaryEn": "ECB Chief Economist Philip R. Lane published a speech comparing the euro yield curve in 2026 with 2019.",
       "important": false,
       "processedAt": "2026-12-04T00:32:34.454Z"
-    },
-    {
-      "id": "2a3f2e8cd0d1",
-      "sourceKey": "ecb",
-      "sourceName": "ECB",
-      "kind": "official",
-      "bankCode": "ecb",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
-      "publishedAt": "2026-12-02T09:00:00.000Z",
-      "titleOriginal": "ECB publishes new digital euro progress report",
-      "titleTr": "ECB, dijital euro ilerleme raporunu yayımladı",
-      "summaryTr": "ECB, dijital euro projesine ilişkin yeni ilerleme raporunu kamuoyuyla paylaştı.",
-      "titleEn": "ECB publishes new digital euro progress report",
-      "summaryEn": "The ECB published a new progress report on its digital euro project.",
-      "important": false,
-      "processedAt": "2026-12-04T00:32:34.454Z"
-    },
-    {
-      "id": "0c0585e4737c",
-      "sourceKey": "ecb",
-      "sourceName": "ECB",
-      "kind": "official",
-      "bankCode": "ecb",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
-      "publishedAt": "2026-12-02T08:40:00.000Z",
-      "titleOriginal": "Christine Lagarde: Why financial literacy matters for Europe’s future",
-      "titleTr": "Lagarde: Finansal okuryazarlık Avrupa'nın geleceği için neden önemli",
-      "summaryTr": "ECB Başkanı Christine Lagarde, finansal okuryazarlığın Avrupa'nın geleceği açısından önemine ilişkin bir konuşma yayımladı.",
-      "titleEn": "Christine Lagarde: Why financial literacy matters for Europe's future",
-      "summaryEn": "ECB President Christine Lagarde published a speech on why financial literacy matters for Europe's future.",
-      "important": false,
-      "processedAt": "2026-12-04T00:32:34.454Z"
     }
   ],
   "rejected": {
@@ -1398,6 +1381,7 @@
     "acb277fea677": "2026-12-31",
     "39914065b15a": "2026-12-31",
     "de9f9e310f63": "2026-12-31",
-    "9e50dace0535": "2026-12-31"
+    "9e50dace0535": "2026-12-31",
+    "54ad2506ccb6": "2027-01-01"
   }
 }
