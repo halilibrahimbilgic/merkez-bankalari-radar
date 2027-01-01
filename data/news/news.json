@@ -1,6 +1,21 @@
 {
-  "fetchedAt": "2027-01-01T12:02:27.812Z",
+  "fetchedAt": "2027-01-01T13:32:17.605Z",
   "items": [
+    {
+      "id": "d4155fd4fd4c",
+      "sourceKey": "aa-ekonomi",
+      "sourceName": "Anadolu Ajansı",
+      "kind": "media",
+      "url": "https://www.aa.com.tr/tr/ekonomi/bakan-simsek-2027de-onceliklerimiz-yatirimi-istihdami-uretimi-ve-ihracati-desteklemek/4178046",
+      "publishedAt": "2027-01-01T13:04:58.000Z",
+      "titleOriginal": "Bakan Şimşek: 2027'de önceliklerimiz yatırımı, istihdamı, üretimi ve ihracatı desteklemek",
+      "titleTr": "Şimşek: 2027'de öncelik yatırım, istihdam, üretim ve ihracat",
+      "summaryTr": "Hazine ve Maliye Bakanı Şimşek, 2027'deki önceliklerini emeklilerin alım gücünü iyileştirmek, sosyal konut projelerini hızlandırmak ve yatırım, istihdam, üretim ile ihracatı desteklemek olarak sıraladı.",
+      "titleEn": "Turkey's Simsek: 2027 priorities are investment, jobs, production and exports",
+      "summaryEn": "Finance Minister Simsek said Turkey's 2027 priorities are improving pensioners' purchasing power, speeding up social housing projects, and supporting investment, employment, production and exports.",
+      "important": true,
+      "processedAt": "2027-01-01T13:32:17.605Z"
+    },
     {
       "id": "1b64a75ca3f8",
       "sourceKey": "aa-ekonomi",
